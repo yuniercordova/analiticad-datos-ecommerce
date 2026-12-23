@@ -1,0 +1,1392 @@
+﻿holded_doc_id,doc_type,doc_number,doc_date,status,holded_contact_id,reference_text,base_imponible_eur,iva_21_eur,total_doc_eur
+HLD-TK-00001,salesreceipt_ticket,T2025-00001,2025-01-01,posted,CONT-1,Pedido Shopify #NS-1001,95.04,19.96,115.0
+HLD-TK-00002,salesreceipt_ticket,T2025-00002,2025-01-01,posted,CONT-2,Pedido Shopify #NS-1002,95.04,19.96,115.0
+HLD-TK-00003,salesreceipt_ticket,T2025-00003,2025-01-01,posted,CONT-3,Pedido Shopify #NS-1003,95.04,19.96,115.0
+HLD-TK-00004,salesreceipt_ticket,T2025-00004,2025-01-01,posted,CONT-4,Pedido Shopify #NS-1004,99.17,20.83,120.0
+HLD-TK-00005,salesreceipt_ticket,T2025-00005,2025-01-01,posted,CONT-5,Pedido Shopify #NS-1005,95.04,19.96,115.0
+HLD-TK-00006,salesreceipt_ticket,T2025-00006,2025-01-01,posted,CONT-6,Pedido Shopify #NS-1006,107.44,22.56,130.0
+HLD-TK-00007,salesreceipt_ticket,T2025-00007,2025-01-01,posted,CONT-7,Pedido Shopify #NS-1007,95.04,19.96,115.0
+HLD-TK-00008,salesreceipt_ticket,T2025-00008,2025-01-01,posted,CONT-8,Pedido Shopify #NS-1008,95.04,19.96,115.0
+HLD-TK-00009,salesreceipt_ticket,T2025-00009,2025-01-01,posted,CONT-9,Pedido Shopify #NS-1009,181.82,38.18,220.0
+HLD-TK-00010,salesreceipt_ticket,T2025-00010,2025-01-02,posted,CONT-10,Pedido Shopify #NS-1010,86.78,18.22,105.0
+HLD-TK-00011,salesreceipt_ticket,T2025-00011,2025-01-02,posted,CONT-11,Pedido Shopify #NS-1011,86.78,18.22,105.0
+HLD-TK-00012,salesreceipt_ticket,T2025-00012,2025-01-02,posted,CONT-12,Pedido Shopify #NS-1012,95.04,19.96,115.0
+HLD-TK-00013,salesreceipt_ticket,T2025-00013,2025-01-03,posted,CONT-13,Pedido Shopify #NS-1013,86.78,18.22,105.0
+HLD-RC-00001,creditnote,R2025-00001,2025-01-14,posted,CONT-13,Abono #NS-1013,-86.78,-18.22,-105.0
+HLD-TK-00014,salesreceipt_ticket,T2025-00014,2025-01-03,posted,CONT-14,Pedido Shopify #NS-1014,95.04,19.96,115.0
+HLD-TK-00015,salesreceipt_ticket,T2025-00015,2025-01-03,posted,CONT-15,Pedido Shopify #NS-1015,95.04,19.96,115.0
+HLD-TK-00016,salesreceipt_ticket,T2025-00016,2025-01-04,posted,CONT-16,Pedido Shopify #NS-1016,181.82,38.18,220.0
+HLD-TK-00017,salesreceipt_ticket,T2025-00017,2025-01-04,posted,CONT-17,Pedido Shopify #NS-1017,132.23,27.77,160.0
+HLD-TK-00018,salesreceipt_ticket,T2025-00018,2025-01-04,posted,CONT-18,Pedido Shopify #NS-1018,82.64,17.36,100.0
+HLD-TK-00019,salesreceipt_ticket,T2025-00019,2025-01-05,posted,CONT-20,Pedido Shopify #NS-1020,181.82,38.18,220.0
+HLD-TK-00020,salesreceipt_ticket,T2025-00020,2025-01-05,posted,CONT-21,Pedido Shopify #NS-1021,99.17,20.83,120.0
+HLD-TK-00021,salesreceipt_ticket,T2025-00021,2025-01-06,posted,CONT-22,Pedido Shopify #NS-1022,86.78,18.22,105.0
+HLD-TK-00022,salesreceipt_ticket,T2025-00022,2025-01-06,posted,CONT-23,Pedido Shopify #NS-1023,95.04,19.96,115.0
+HLD-TK-00023,salesreceipt_ticket,T2025-00023,2025-01-06,posted,CONT-24,Pedido Shopify #NS-1024,107.44,22.56,130.0
+HLD-TK-00024,salesreceipt_ticket,T2025-00024,2025-01-06,posted,CONT-25,Pedido Shopify #NS-1025,95.04,19.96,115.0
+HLD-TK-00025,salesreceipt_ticket,T2025-00025,2025-01-06,posted,CONT-26,Pedido Shopify #NS-1026,95.04,19.96,115.0
+HLD-TK-00026,salesreceipt_ticket,T2025-00026,2025-01-07,posted,CONT-27,Pedido Shopify #NS-1027,86.78,18.22,105.0
+HLD-TK-00027,salesreceipt_ticket,T2025-00027,2025-01-07,posted,CONT-28,Pedido Shopify #NS-1028,107.44,22.56,130.0
+HLD-TK-00028,salesreceipt_ticket,T2025-00028,2025-01-07,posted,CONT-29,Pedido Shopify #NS-1029,132.23,27.77,160.0
+HLD-TK-00029,salesreceipt_ticket,T2025-00029,2025-01-08,posted,CONT-30,Pedido Shopify #NS-1030,82.64,17.36,100.0
+HLD-TK-00030,salesreceipt_ticket,T2025-00030,2025-01-08,posted,CONT-31,Pedido Shopify #NS-1031,107.44,22.56,130.0
+HLD-TK-00031,salesreceipt_ticket,T2025-00031,2025-01-08,posted,CONT-32,Pedido Shopify #NS-1032,95.04,19.96,115.0
+HLD-TK-00032,salesreceipt_ticket,T2025-00032,2025-01-08,posted,CONT-33,Pedido Shopify #NS-1033,107.44,22.56,130.0
+HLD-TK-00033,salesreceipt_ticket,T2025-00033,2025-01-08,posted,CONT-34,Pedido Shopify #NS-1034,181.82,38.18,220.0
+HLD-TK-00034,salesreceipt_ticket,T2025-00034,2025-01-08,posted,CONT-35,Pedido Shopify #NS-1035,107.44,22.56,130.0
+HLD-RC-00002,creditnote,R2025-00002,2025-01-20,posted,CONT-35,Abono #NS-1035,-107.44,-22.56,-130.0
+HLD-TK-00035,salesreceipt_ticket,T2025-00035,2025-01-08,posted,CONT-36,Pedido Shopify #NS-1036,107.44,22.56,130.0
+HLD-TK-00036,salesreceipt_ticket,T2025-00036,2025-01-08,posted,CONT-37,Pedido Shopify #NS-1037,132.23,27.77,160.0
+HLD-TK-00037,salesreceipt_ticket,T2025-00037,2025-01-08,posted,CONT-38,Pedido Shopify #NS-1038,132.23,27.77,160.0
+HLD-TK-00038,salesreceipt_ticket,T2025-00038,2025-01-09,posted,CONT-39,Pedido Shopify #NS-1039,95.04,19.96,115.0
+HLD-TK-00039,salesreceipt_ticket,T2025-00039,2025-01-10,posted,CONT-40,Pedido Shopify #NS-1040,107.44,22.56,130.0
+HLD-TK-00040,salesreceipt_ticket,T2025-00040,2025-01-10,posted,CONT-41,Pedido Shopify #NS-1041,95.04,19.96,115.0
+HLD-TK-00041,salesreceipt_ticket,T2025-00041,2025-01-10,posted,CONT-42,Pedido Shopify #NS-1042,82.64,17.36,100.0
+HLD-TK-00042,salesreceipt_ticket,T2025-00042,2025-01-10,posted,CONT-43,Pedido Shopify #NS-1043,132.23,27.77,160.0
+HLD-TK-00043,salesreceipt_ticket,T2025-00043,2025-01-10,posted,CONT-44,Pedido Shopify #NS-1044,86.78,18.22,105.0
+HLD-TK-00044,salesreceipt_ticket,T2025-00044,2025-01-10,posted,CONT-45,Pedido Shopify #NS-1045,95.04,19.96,115.0
+HLD-RC-00003,creditnote,R2025-00003,2025-01-30,posted,CONT-45,Abono #NS-1045,-95.04,-19.96,-115.0
+HLD-TK-00045,salesreceipt_ticket,T2025-00045,2025-01-10,posted,CONT-46,Pedido Shopify #NS-1046,95.04,19.96,115.0
+HLD-TK-00046,salesreceipt_ticket,T2025-00046,2025-01-11,posted,CONT-47,Pedido Shopify #NS-1047,107.44,22.56,130.0
+HLD-TK-00047,salesreceipt_ticket,T2025-00047,2025-01-11,posted,CONT-48,Pedido Shopify #NS-1048,95.04,19.96,115.0
+HLD-TK-00048,salesreceipt_ticket,T2025-00048,2025-01-11,posted,CONT-49,Pedido Shopify #NS-1049,95.04,19.96,115.0
+HLD-TK-00049,salesreceipt_ticket,T2025-00049,2025-01-11,posted,CONT-50,Pedido Shopify #NS-1050,132.23,27.77,160.0
+HLD-TK-00050,salesreceipt_ticket,T2025-00050,2025-01-11,posted,CONT-51,Pedido Shopify #NS-1051,95.04,19.96,115.0
+HLD-RC-00004,creditnote,R2025-00004,2025-01-21,posted,CONT-51,Abono #NS-1051,-95.04,-19.96,-115.0
+HLD-TK-00051,salesreceipt_ticket,T2025-00051,2025-01-12,posted,CONT-52,Pedido Shopify #NS-1052,86.78,18.22,105.0
+HLD-RC-00005,creditnote,R2025-00005,2025-01-30,posted,CONT-52,Abono #NS-1052,-86.78,-18.22,-105.0
+HLD-TK-00052,salesreceipt_ticket,T2025-00052,2025-01-12,posted,CONT-53,Pedido Shopify #NS-1053,95.04,19.96,115.0
+HLD-TK-00053,salesreceipt_ticket,T2025-00053,2025-01-13,posted,CONT-54,Pedido Shopify #NS-1054,107.44,22.56,130.0
+HLD-TK-00054,salesreceipt_ticket,T2025-00054,2025-01-13,posted,CONT-55,Pedido Shopify #NS-1055,132.23,27.77,160.0
+HLD-TK-00055,salesreceipt_ticket,T2025-00055,2025-01-13,posted,CONT-56,Pedido Shopify #NS-1056,95.04,19.96,115.0
+HLD-TK-00056,salesreceipt_ticket,T2025-00056,2025-01-14,posted,CONT-57,Pedido Shopify #NS-1057,95.04,19.96,115.0
+HLD-TK-00057,salesreceipt_ticket,T2025-00057,2025-01-14,posted,CONT-58,Pedido Shopify #NS-1058,95.04,19.96,115.0
+HLD-TK-00058,salesreceipt_ticket,T2025-00058,2025-01-14,posted,CONT-59,Pedido Shopify #NS-1059,82.64,17.36,100.0
+HLD-TK-00059,salesreceipt_ticket,T2025-00059,2025-01-15,posted,CONT-60,Pedido Shopify #NS-1060,95.04,19.96,115.0
+HLD-TK-00060,salesreceipt_ticket,T2025-00060,2025-01-15,posted,CONT-61,Pedido Shopify #NS-1061,82.64,17.36,100.0
+HLD-TK-00061,salesreceipt_ticket,T2025-00061,2025-01-15,posted,CONT-40,Pedido Shopify #NS-1062,107.44,22.56,130.0
+HLD-TK-00062,salesreceipt_ticket,T2025-00062,2025-01-16,posted,CONT-62,Pedido Shopify #NS-1063,95.04,19.96,115.0
+HLD-TK-00063,salesreceipt_ticket,T2025-00063,2025-01-16,posted,CONT-63,Pedido Shopify #NS-1064,95.04,19.96,115.0
+HLD-TK-00064,salesreceipt_ticket,T2025-00064,2025-01-16,posted,CONT-64,Pedido Shopify #NS-1065,95.04,19.96,115.0
+HLD-TK-00065,salesreceipt_ticket,T2025-00065,2025-01-17,posted,CONT-65,Pedido Shopify #NS-1066,95.04,19.96,115.0
+HLD-TK-00066,salesreceipt_ticket,T2025-00066,2025-01-17,posted,CONT-66,Pedido Shopify #NS-1067,132.23,27.77,160.0
+HLD-TK-00067,salesreceipt_ticket,T2025-00067,2025-01-17,posted,CONT-36,Pedido Shopify #NS-1068,95.04,19.96,115.0
+HLD-TK-00068,salesreceipt_ticket,T2025-00068,2025-01-17,posted,CONT-67,Pedido Shopify #NS-1069,82.64,17.36,100.0
+HLD-RC-00006,creditnote,R2025-00006,2025-01-27,posted,CONT-67,Abono #NS-1069,-82.64,-17.36,-100.0
+HLD-TK-00069,salesreceipt_ticket,T2025-00069,2025-01-19,posted,CONT-68,Pedido Shopify #NS-1070,95.04,19.96,115.0
+HLD-TK-00070,salesreceipt_ticket,T2025-00070,2025-01-19,posted,CONT-69,Pedido Shopify #NS-1071,132.23,27.77,160.0
+HLD-RC-00007,creditnote,R2025-00007,2025-01-30,posted,CONT-69,Abono #NS-1071,-132.23,-27.77,-160.0
+HLD-TK-00071,salesreceipt_ticket,T2025-00071,2025-01-19,posted,CONT-70,Pedido Shopify #NS-1072,86.78,18.22,105.0
+HLD-TK-00072,salesreceipt_ticket,T2025-00072,2025-01-20,posted,CONT-71,Pedido Shopify #NS-1073,99.17,20.83,120.0
+HLD-TK-00073,salesreceipt_ticket,T2025-00073,2025-01-20,posted,CONT-72,Pedido Shopify #NS-1074,95.04,19.96,115.0
+HLD-TK-00074,salesreceipt_ticket,T2025-00074,2025-01-20,posted,CONT-15,Pedido Shopify #NS-1075,86.78,18.22,105.0
+HLD-TK-00075,salesreceipt_ticket,T2025-00075,2025-01-20,posted,CONT-73,Pedido Shopify #NS-1076,95.04,19.96,115.0
+HLD-RC-00008,creditnote,R2025-00008,2025-02-09,posted,CONT-73,Abono #NS-1076,-95.04,-19.96,-115.0
+HLD-TK-00076,salesreceipt_ticket,T2025-00076,2025-01-21,posted,CONT-44,Pedido Shopify #NS-1077,82.64,17.36,100.0
+HLD-TK-00077,salesreceipt_ticket,T2025-00077,2025-01-21,posted,CONT-74,Pedido Shopify #NS-1078,86.78,18.22,105.0
+HLD-TK-00078,salesreceipt_ticket,T2025-00078,2025-01-22,posted,CONT-75,Pedido Shopify #NS-1079,95.04,19.96,115.0
+HLD-TK-00079,salesreceipt_ticket,T2025-00079,2025-01-22,posted,CONT-76,Pedido Shopify #NS-1080,107.44,22.56,130.0
+HLD-TK-00080,salesreceipt_ticket,T2025-00080,2025-01-22,posted,CONT-77,Pedido Shopify #NS-1081,99.17,20.83,120.0
+HLD-TK-00081,salesreceipt_ticket,T2025-00081,2025-01-22,posted,CONT-78,Pedido Shopify #NS-1082,82.64,17.36,100.0
+HLD-TK-00082,salesreceipt_ticket,T2025-00082,2025-01-22,posted,CONT-79,Pedido Shopify #NS-1083,181.82,38.18,220.0
+HLD-TK-00083,salesreceipt_ticket,T2025-00083,2025-01-24,posted,CONT-80,Pedido Shopify #NS-1084,181.82,38.18,220.0
+HLD-TK-00084,salesreceipt_ticket,T2025-00084,2025-01-24,posted,CONT-25,Pedido Shopify #NS-1085,95.04,19.96,115.0
+HLD-TK-00085,salesreceipt_ticket,T2025-00085,2025-01-24,posted,CONT-81,Pedido Shopify #NS-1086,95.04,19.96,115.0
+HLD-TK-00086,salesreceipt_ticket,T2025-00086,2025-01-24,posted,CONT-82,Pedido Shopify #NS-1087,107.44,22.56,130.0
+HLD-TK-00087,salesreceipt_ticket,T2025-00087,2025-01-25,posted,CONT-83,Pedido Shopify #NS-1088,132.23,27.77,160.0
+HLD-TK-00088,salesreceipt_ticket,T2025-00088,2025-01-25,posted,CONT-84,Pedido Shopify #NS-1089,107.44,22.56,130.0
+HLD-TK-00089,salesreceipt_ticket,T2025-00089,2025-01-26,posted,CONT-14,Pedido Shopify #NS-1090,181.82,38.18,220.0
+HLD-TK-00090,salesreceipt_ticket,T2025-00090,2025-01-26,posted,CONT-7,Pedido Shopify #NS-1091,86.78,18.22,105.0
+HLD-TK-00091,salesreceipt_ticket,T2025-00091,2025-01-26,posted,CONT-85,Pedido Shopify #NS-1092,95.04,19.96,115.0
+HLD-TK-00092,salesreceipt_ticket,T2025-00092,2025-01-26,posted,CONT-86,Pedido Shopify #NS-1094,95.04,19.96,115.0
+HLD-TK-00093,salesreceipt_ticket,T2025-00093,2025-01-27,posted,CONT-87,Pedido Shopify #NS-1095,82.64,17.36,100.0
+HLD-TK-00094,salesreceipt_ticket,T2025-00094,2025-01-27,posted,CONT-88,Pedido Shopify #NS-1096,107.44,22.56,130.0
+HLD-TK-00095,salesreceipt_ticket,T2025-00095,2025-01-27,posted,CONT-89,Pedido Shopify #NS-1097,99.17,20.83,120.0
+HLD-TK-00096,salesreceipt_ticket,T2025-00096,2025-01-27,posted,CONT-90,Pedido Shopify #NS-1098,132.23,27.77,160.0
+HLD-TK-00097,salesreceipt_ticket,T2025-00097,2025-01-27,posted,CONT-91,Pedido Shopify #NS-1099,95.04,19.96,115.0
+HLD-TK-00098,salesreceipt_ticket,T2025-00098,2025-01-27,posted,CONT-77,Pedido Shopify #NS-1100,95.04,19.96,115.0
+HLD-TK-00099,salesreceipt_ticket,T2025-00099,2025-01-28,posted,CONT-62,Pedido Shopify #NS-1101,132.23,27.77,160.0
+HLD-TK-00100,salesreceipt_ticket,T2025-00100,2025-01-28,posted,CONT-92,Pedido Shopify #NS-1102,82.64,17.36,100.0
+HLD-TK-00101,salesreceipt_ticket,T2025-00101,2025-01-28,posted,CONT-93,Pedido Shopify #NS-1103,95.04,19.96,115.0
+HLD-TK-00102,salesreceipt_ticket,T2025-00102,2025-01-28,posted,CONT-46,Pedido Shopify #NS-1104,95.04,19.96,115.0
+HLD-TK-00103,salesreceipt_ticket,T2025-00103,2025-01-28,posted,CONT-89,Pedido Shopify #NS-1106,99.17,20.83,120.0
+HLD-TK-00104,salesreceipt_ticket,T2025-00104,2025-01-28,posted,CONT-95,Pedido Shopify #NS-1107,132.23,27.77,160.0
+HLD-RC-00009,creditnote,R2025-00009,2025-02-17,posted,CONT-95,Abono #NS-1107,-132.23,-27.77,-160.0
+HLD-TK-00105,salesreceipt_ticket,T2025-00105,2025-01-28,posted,CONT-30,Pedido Shopify #NS-1108,95.04,19.96,115.0
+HLD-RC-00010,creditnote,R2025-00010,2025-02-06,posted,CONT-30,Abono #NS-1108,-95.04,-19.96,-115.0
+HLD-TK-00106,salesreceipt_ticket,T2025-00106,2025-01-29,posted,CONT-96,Pedido Shopify #NS-1109,95.04,19.96,115.0
+HLD-TK-00107,salesreceipt_ticket,T2025-00107,2025-01-29,posted,CONT-97,Pedido Shopify #NS-1110,82.64,17.36,100.0
+HLD-TK-00108,salesreceipt_ticket,T2025-00108,2025-01-29,posted,CONT-59,Pedido Shopify #NS-1111,132.23,27.77,160.0
+HLD-TK-00109,salesreceipt_ticket,T2025-00109,2025-01-30,posted,CONT-98,Pedido Shopify #NS-1112,107.44,22.56,130.0
+HLD-TK-00110,salesreceipt_ticket,T2025-00110,2025-01-30,posted,CONT-85,Pedido Shopify #NS-1113,99.17,20.83,120.0
+HLD-TK-00111,salesreceipt_ticket,T2025-00111,2025-01-31,posted,CONT-25,Pedido Shopify #NS-1114,95.04,19.96,115.0
+HLD-TK-00112,salesreceipt_ticket,T2025-00112,2025-01-31,posted,CONT-99,Pedido Shopify #NS-1115,107.44,22.56,130.0
+HLD-TK-00113,salesreceipt_ticket,T2025-00113,2025-02-01,posted,CONT-100,Pedido Shopify #NS-1116,107.44,22.56,130.0
+HLD-TK-00114,salesreceipt_ticket,T2025-00114,2025-02-01,posted,CONT-99,Pedido Shopify #NS-1117,132.23,27.77,160.0
+HLD-TK-00115,salesreceipt_ticket,T2025-00115,2025-02-01,posted,CONT-101,Pedido Shopify #NS-1118,86.78,18.22,105.0
+HLD-TK-00116,salesreceipt_ticket,T2025-00116,2025-02-02,posted,CONT-102,Pedido Shopify #NS-1119,95.04,19.96,115.0
+HLD-TK-00117,salesreceipt_ticket,T2025-00117,2025-02-02,posted,CONT-59,Pedido Shopify #NS-1120,107.44,22.56,130.0
+HLD-TK-00118,salesreceipt_ticket,T2025-00118,2025-02-02,posted,CONT-103,Pedido Shopify #NS-1121,99.17,20.83,120.0
+HLD-TK-00119,salesreceipt_ticket,T2025-00119,2025-02-03,posted,CONT-48,Pedido Shopify #NS-1123,107.44,22.56,130.0
+HLD-TK-00120,salesreceipt_ticket,T2025-00120,2025-02-03,posted,CONT-104,Pedido Shopify #NS-1124,99.17,20.83,120.0
+HLD-RC-00011,creditnote,R2025-00011,2025-02-19,posted,CONT-104,Abono #NS-1124,-99.17,-20.83,-120.0
+HLD-TK-00121,salesreceipt_ticket,T2025-00121,2025-02-04,posted,CONT-105,Pedido Shopify #NS-1125,95.04,19.96,115.0
+HLD-TK-00122,salesreceipt_ticket,T2025-00122,2025-02-04,posted,CONT-106,Pedido Shopify #NS-1126,95.04,19.96,115.0
+HLD-TK-00123,salesreceipt_ticket,T2025-00123,2025-02-04,posted,CONT-107,Pedido Shopify #NS-1127,95.04,19.96,115.0
+HLD-TK-00124,salesreceipt_ticket,T2025-00124,2025-02-05,posted,CONT-108,Pedido Shopify #NS-1128,107.44,22.56,130.0
+HLD-TK-00125,salesreceipt_ticket,T2025-00125,2025-02-05,posted,CONT-109,Pedido Shopify #NS-1129,95.04,19.96,115.0
+HLD-TK-00126,salesreceipt_ticket,T2025-00126,2025-02-06,posted,CONT-110,Pedido Shopify #NS-1130,99.17,20.83,120.0
+HLD-TK-00127,salesreceipt_ticket,T2025-00127,2025-02-06,posted,CONT-111,Pedido Shopify #NS-1131,107.44,22.56,130.0
+HLD-TK-00128,salesreceipt_ticket,T2025-00128,2025-02-07,posted,CONT-112,Pedido Shopify #NS-1132,107.44,22.56,130.0
+HLD-TK-00129,salesreceipt_ticket,T2025-00129,2025-02-07,posted,CONT-113,Pedido Shopify #NS-1133,107.44,22.56,130.0
+HLD-TK-00130,salesreceipt_ticket,T2025-00130,2025-02-07,posted,CONT-114,Pedido Shopify #NS-1134,107.44,22.56,130.0
+HLD-TK-00131,salesreceipt_ticket,T2025-00131,2025-02-08,posted,CONT-116,Pedido Shopify #NS-1136,107.44,22.56,130.0
+HLD-FA-00001,invoice_manual,F2025-00001,2025-02-08,posted,CONT-MANUAL-01,Factura solicitada cliente #NS-1136,107.44,22.56,130.0
+HLD-TK-00132,salesreceipt_ticket,T2025-00132,2025-02-08,posted,CONT-117,Pedido Shopify #NS-1137,95.04,19.96,115.0
+HLD-RC-00012,creditnote,R2025-00012,2025-02-24,posted,CONT-117,Abono #NS-1137,-95.04,-19.96,-115.0
+HLD-TK-00133,salesreceipt_ticket,T2025-00133,2025-02-09,posted,CONT-118,Pedido Shopify #NS-1138,107.44,22.56,130.0
+HLD-TK-00134,salesreceipt_ticket,T2025-00134,2025-02-10,posted,CONT-119,Pedido Shopify #NS-1139,132.23,27.77,160.0
+HLD-TK-00135,salesreceipt_ticket,T2025-00135,2025-02-10,posted,CONT-120,Pedido Shopify #NS-1140,132.23,27.77,160.0
+HLD-TK-00136,salesreceipt_ticket,T2025-00136,2025-02-11,posted,CONT-59,Pedido Shopify #NS-1141,95.04,19.96,115.0
+HLD-TK-00137,salesreceipt_ticket,T2025-00137,2025-02-11,posted,CONT-65,Pedido Shopify #NS-1142,107.44,22.56,130.0
+HLD-TK-00138,salesreceipt_ticket,T2025-00138,2025-02-11,posted,CONT-121,Pedido Shopify #NS-1143,95.04,19.96,115.0
+HLD-TK-00139,salesreceipt_ticket,T2025-00139,2025-02-12,posted,CONT-122,Pedido Shopify #NS-1144,107.44,22.56,130.0
+HLD-TK-00140,salesreceipt_ticket,T2025-00140,2025-02-12,posted,CONT-40,Pedido Shopify #NS-1145,95.04,19.96,115.0
+HLD-TK-00141,salesreceipt_ticket,T2025-00141,2025-02-13,posted,CONT-123,Pedido Shopify #NS-1146,95.04,19.96,115.0
+HLD-TK-00142,salesreceipt_ticket,T2025-00142,2025-02-13,posted,CONT-124,Pedido Shopify #NS-1147,107.44,22.56,130.0
+HLD-TK-00143,salesreceipt_ticket,T2025-00143,2025-02-13,posted,CONT-125,Pedido Shopify #NS-1148,107.44,22.56,130.0
+HLD-TK-00144,salesreceipt_ticket,T2025-00144,2025-02-13,posted,CONT-126,Pedido Shopify #NS-1149,95.04,19.96,115.0
+HLD-TK-00145,salesreceipt_ticket,T2025-00145,2025-02-14,posted,CONT-127,Pedido Shopify #NS-1150,107.44,22.56,130.0
+HLD-TK-00146,salesreceipt_ticket,T2025-00146,2025-02-14,posted,CONT-128,Pedido Shopify #NS-1151,95.04,19.96,115.0
+HLD-TK-00147,salesreceipt_ticket,T2025-00147,2025-02-15,posted,CONT-129,Pedido Shopify #NS-1152,95.04,19.96,115.0
+HLD-TK-00148,salesreceipt_ticket,T2025-00148,2025-02-15,posted,CONT-78,Pedido Shopify #NS-1153,107.44,22.56,130.0
+HLD-TK-00149,salesreceipt_ticket,T2025-00149,2025-02-15,posted,CONT-71,Pedido Shopify #NS-1154,99.17,20.83,120.0
+HLD-TK-00150,salesreceipt_ticket,T2025-00150,2025-02-15,posted,CONT-130,Pedido Shopify #NS-1155,95.04,19.96,115.0
+HLD-TK-00151,salesreceipt_ticket,T2025-00151,2025-02-16,posted,CONT-131,Pedido Shopify #NS-1156,107.44,22.56,130.0
+HLD-TK-00152,salesreceipt_ticket,T2025-00152,2025-02-16,posted,CONT-67,Pedido Shopify #NS-1157,132.23,27.77,160.0
+HLD-TK-00153,salesreceipt_ticket,T2025-00153,2025-02-16,posted,CONT-132,Pedido Shopify #NS-1158,95.04,19.96,115.0
+HLD-TK-00154,salesreceipt_ticket,T2025-00154,2025-02-16,posted,CONT-56,Pedido Shopify #NS-1159,107.44,22.56,130.0
+HLD-RC-00013,creditnote,R2025-00013,2025-03-01,posted,CONT-56,Abono #NS-1159,-107.44,-22.56,-130.0
+HLD-TK-00155,salesreceipt_ticket,T2025-00155,2025-02-17,posted,CONT-133,Pedido Shopify #NS-1160,107.44,22.56,130.0
+HLD-TK-00156,salesreceipt_ticket,T2025-00156,2025-02-17,posted,CONT-107,Pedido Shopify #NS-1161,107.44,22.56,130.0
+HLD-TK-00157,salesreceipt_ticket,T2025-00157,2025-02-17,posted,CONT-40,Pedido Shopify #NS-1162,99.17,20.83,120.0
+HLD-TK-00158,salesreceipt_ticket,T2025-00158,2025-02-18,posted,CONT-53,Pedido Shopify #NS-1163,107.44,22.56,130.0
+HLD-TK-00159,salesreceipt_ticket,T2025-00159,2025-02-19,posted,CONT-134,Pedido Shopify #NS-1164,132.23,27.77,160.0
+HLD-TK-00160,salesreceipt_ticket,T2025-00160,2025-02-19,posted,CONT-135,Pedido Shopify #NS-1165,132.23,27.77,160.0
+HLD-TK-00161,salesreceipt_ticket,T2025-00161,2025-02-19,posted,CONT-39,Pedido Shopify #NS-1166,95.04,19.96,115.0
+HLD-TK-00162,salesreceipt_ticket,T2025-00162,2025-02-19,posted,CONT-90,Pedido Shopify #NS-1167,86.78,18.22,105.0
+HLD-TK-00163,salesreceipt_ticket,T2025-00163,2025-02-19,posted,CONT-136,Pedido Shopify #NS-1168,132.23,27.77,160.0
+HLD-TK-00164,salesreceipt_ticket,T2025-00164,2025-02-19,posted,CONT-137,Pedido Shopify #NS-1169,107.44,22.56,130.0
+HLD-TK-00165,salesreceipt_ticket,T2025-00165,2025-02-19,posted,CONT-138,Pedido Shopify #NS-1170,107.44,22.56,130.0
+HLD-TK-00166,salesreceipt_ticket,T2025-00166,2025-02-20,posted,CONT-139,Pedido Shopify #NS-1171,95.04,19.96,115.0
+HLD-TK-00167,salesreceipt_ticket,T2025-00167,2025-02-20,posted,CONT-73,Pedido Shopify #NS-1172,132.23,27.77,160.0
+HLD-TK-00168,salesreceipt_ticket,T2025-00168,2025-02-20,posted,CONT-140,Pedido Shopify #NS-1173,86.78,18.22,105.0
+HLD-TK-00169,salesreceipt_ticket,T2025-00169,2025-02-20,posted,CONT-141,Pedido Shopify #NS-1174,107.44,22.56,130.0
+HLD-TK-00170,salesreceipt_ticket,T2025-00170,2025-02-20,posted,CONT-142,Pedido Shopify #NS-1175,144.63,30.37,175.0
+HLD-TK-00171,salesreceipt_ticket,T2025-00171,2025-02-20,posted,CONT-143,Pedido Shopify #NS-1176,95.04,19.96,115.0
+HLD-TK-00172,salesreceipt_ticket,T2025-00172,2025-02-21,posted,CONT-144,Pedido Shopify #NS-1177,86.78,18.22,105.0
+HLD-TK-00173,salesreceipt_ticket,T2025-00173,2025-02-21,posted,CONT-137,Pedido Shopify #NS-1178,95.04,19.96,115.0
+HLD-TK-00174,salesreceipt_ticket,T2025-00174,2025-02-22,posted,CONT-145,Pedido Shopify #NS-1179,107.44,22.56,130.0
+HLD-TK-00175,salesreceipt_ticket,T2025-00175,2025-02-22,posted,CONT-146,Pedido Shopify #NS-1180,86.78,18.22,105.0
+HLD-TK-00176,salesreceipt_ticket,T2025-00176,2025-02-22,posted,CONT-147,Pedido Shopify #NS-1181,107.44,22.56,130.0
+HLD-TK-00177,salesreceipt_ticket,T2025-00177,2025-02-22,posted,CONT-113,Pedido Shopify #NS-1182,107.44,22.56,130.0
+HLD-TK-00178,salesreceipt_ticket,T2025-00178,2025-02-23,posted,CONT-148,Pedido Shopify #NS-1183,95.04,19.96,115.0
+HLD-RC-00014,creditnote,R2025-00014,2025-03-16,posted,CONT-148,Abono #NS-1183,-95.04,-19.96,-115.0
+HLD-TK-00179,salesreceipt_ticket,T2025-00179,2025-02-23,posted,CONT-149,Pedido Shopify #NS-1184,132.23,27.77,160.0
+HLD-TK-00180,salesreceipt_ticket,T2025-00180,2025-02-24,posted,CONT-150,Pedido Shopify #NS-1185,86.78,18.22,105.0
+HLD-TK-00181,salesreceipt_ticket,T2025-00181,2025-02-24,posted,CONT-151,Pedido Shopify #NS-1186,107.44,22.56,130.0
+HLD-TK-00182,salesreceipt_ticket,T2025-00182,2025-02-24,posted,CONT-152,Pedido Shopify #NS-1187,99.17,20.83,120.0
+HLD-RC-00015,creditnote,R2025-00015,2025-03-02,posted,CONT-152,Abono #NS-1187,-99.17,-20.83,-120.0
+HLD-TK-00183,salesreceipt_ticket,T2025-00183,2025-02-24,posted,CONT-153,Pedido Shopify #NS-1188,107.44,22.56,130.0
+HLD-TK-00184,salesreceipt_ticket,T2025-00184,2025-02-24,posted,CONT-10,Pedido Shopify #NS-1189,95.04,19.96,115.0
+HLD-TK-00185,salesreceipt_ticket,T2025-00185,2025-02-25,posted,CONT-154,Pedido Shopify #NS-1190,99.17,20.83,120.0
+HLD-RC-00016,creditnote,R2025-00016,2025-03-05,posted,CONT-154,Abono #NS-1190,-99.17,-20.83,-120.0
+HLD-TK-00186,salesreceipt_ticket,T2025-00186,2025-02-25,posted,CONT-155,Pedido Shopify #NS-1191,132.23,27.77,160.0
+HLD-TK-00187,salesreceipt_ticket,T2025-00187,2025-02-25,posted,CONT-156,Pedido Shopify #NS-1192,132.23,27.77,160.0
+HLD-TK-00188,salesreceipt_ticket,T2025-00188,2025-02-25,posted,CONT-60,Pedido Shopify #NS-1193,107.44,22.56,130.0
+HLD-TK-00189,salesreceipt_ticket,T2025-00189,2025-02-25,posted,CONT-158,Pedido Shopify #NS-1195,95.04,19.96,115.0
+HLD-TK-00190,salesreceipt_ticket,T2025-00190,2025-02-26,posted,CONT-159,Pedido Shopify #NS-1196,107.44,22.56,130.0
+HLD-TK-00191,salesreceipt_ticket,T2025-00191,2025-02-27,posted,CONT-160,Pedido Shopify #NS-1197,144.63,30.37,175.0
+HLD-TK-00192,salesreceipt_ticket,T2025-00192,2025-02-27,posted,CONT-161,Pedido Shopify #NS-1198,95.04,19.96,115.0
+HLD-TK-00193,salesreceipt_ticket,T2025-00193,2025-02-28,posted,CONT-162,Pedido Shopify #NS-1199,181.82,38.18,220.0
+HLD-TK-00194,salesreceipt_ticket,T2025-00194,2025-02-28,posted,CONT-107,Pedido Shopify #NS-1200,144.63,30.37,175.0
+HLD-TK-00195,salesreceipt_ticket,T2025-00195,2025-03-01,posted,CONT-163,Pedido Shopify #NS-1201,132.23,27.77,160.0
+HLD-TK-00196,salesreceipt_ticket,T2025-00196,2025-03-01,posted,CONT-164,Pedido Shopify #NS-1202,132.23,27.77,160.0
+HLD-TK-00197,salesreceipt_ticket,T2025-00197,2025-03-01,posted,CONT-165,Pedido Shopify #NS-1203,107.44,22.56,130.0
+HLD-TK-00198,salesreceipt_ticket,T2025-00198,2025-03-02,posted,CONT-166,Pedido Shopify #NS-1204,132.23,27.77,160.0
+HLD-RC-00017,creditnote,R2025-00017,2025-03-07,posted,CONT-166,Abono #NS-1204,-132.23,-27.77,-160.0
+HLD-TK-00199,salesreceipt_ticket,T2025-00199,2025-03-02,posted,CONT-167,Pedido Shopify #NS-1205,132.23,27.77,160.0
+HLD-TK-00200,salesreceipt_ticket,T2025-00200,2025-03-02,posted,CONT-168,Pedido Shopify #NS-1206,95.04,19.96,115.0
+HLD-TK-00201,salesreceipt_ticket,T2025-00201,2025-03-04,posted,CONT-169,Pedido Shopify #NS-1207,107.44,22.56,130.0
+HLD-TK-00202,salesreceipt_ticket,T2025-00202,2025-03-04,posted,CONT-170,Pedido Shopify #NS-1208,86.78,18.22,105.0
+HLD-TK-00203,salesreceipt_ticket,T2025-00203,2025-03-04,posted,CONT-128,Pedido Shopify #NS-1209,107.44,22.56,130.0
+HLD-TK-00204,salesreceipt_ticket,T2025-00204,2025-03-04,posted,CONT-171,Pedido Shopify #NS-1210,132.23,27.77,160.0
+HLD-TK-00205,salesreceipt_ticket,T2025-00205,2025-03-05,posted,CONT-79,Pedido Shopify #NS-1211,95.04,19.96,115.0
+HLD-RC-00018,creditnote,R2025-00018,2025-03-26,posted,CONT-79,Abono #NS-1211,-95.04,-19.96,-115.0
+HLD-TK-00206,salesreceipt_ticket,T2025-00206,2025-03-05,posted,CONT-172,Pedido Shopify #NS-1213,107.44,22.56,130.0
+HLD-TK-00207,salesreceipt_ticket,T2025-00207,2025-03-06,posted,CONT-173,Pedido Shopify #NS-1214,107.44,22.56,130.0
+HLD-RC-00019,creditnote,R2025-00019,2025-03-14,posted,CONT-173,Abono #NS-1214,-107.44,-22.56,-130.0
+HLD-TK-00208,salesreceipt_ticket,T2025-00208,2025-03-06,posted,CONT-174,Pedido Shopify #NS-1215,95.04,19.96,115.0
+HLD-TK-00209,salesreceipt_ticket,T2025-00209,2025-03-06,posted,CONT-50,Pedido Shopify #NS-1216,132.23,27.77,160.0
+HLD-TK-00210,salesreceipt_ticket,T2025-00210,2025-03-07,posted,CONT-175,Pedido Shopify #NS-1217,95.04,19.96,115.0
+HLD-TK-00211,salesreceipt_ticket,T2025-00211,2025-03-08,posted,CONT-166,Pedido Shopify #NS-1218,132.23,27.77,160.0
+HLD-TK-00212,salesreceipt_ticket,T2025-00212,2025-03-08,posted,CONT-176,Pedido Shopify #NS-1219,95.04,19.96,115.0
+HLD-TK-00213,salesreceipt_ticket,T2025-00213,2025-03-08,posted,CONT-177,Pedido Shopify #NS-1220,95.04,19.96,115.0
+HLD-TK-00214,salesreceipt_ticket,T2025-00214,2025-03-08,posted,CONT-178,Pedido Shopify #NS-1221,95.04,19.96,115.0
+HLD-TK-00215,salesreceipt_ticket,T2025-00215,2025-03-09,posted,CONT-179,Pedido Shopify #NS-1222,95.04,19.96,115.0
+HLD-TK-00216,salesreceipt_ticket,T2025-00216,2025-03-09,posted,CONT-180,Pedido Shopify #NS-1223,132.23,27.77,160.0
+HLD-TK-00217,salesreceipt_ticket,T2025-00217,2025-03-09,posted,CONT-181,Pedido Shopify #NS-1224,107.44,22.56,130.0
+HLD-TK-00218,salesreceipt_ticket,T2025-00218,2025-03-10,posted,CONT-182,Pedido Shopify #NS-1225,86.78,18.22,105.0
+HLD-TK-00219,salesreceipt_ticket,T2025-00219,2025-03-11,posted,CONT-183,Pedido Shopify #NS-1226,95.04,19.96,115.0
+HLD-TK-00220,salesreceipt_ticket,T2025-00220,2025-03-12,posted,CONT-184,Pedido Shopify #NS-1227,144.63,30.37,175.0
+HLD-TK-00221,salesreceipt_ticket,T2025-00221,2025-03-12,posted,CONT-128,Pedido Shopify #NS-1228,99.17,20.83,120.0
+HLD-TK-00222,salesreceipt_ticket,T2025-00222,2025-03-12,posted,CONT-185,Pedido Shopify #NS-1229,132.23,27.77,160.0
+HLD-TK-00223,salesreceipt_ticket,T2025-00223,2025-03-12,posted,CONT-186,Pedido Shopify #NS-1230,95.04,19.96,115.0
+HLD-TK-00224,salesreceipt_ticket,T2025-00224,2025-03-13,posted,CONT-187,Pedido Shopify #NS-1231,95.04,19.96,115.0
+HLD-TK-00225,salesreceipt_ticket,T2025-00225,2025-03-13,posted,CONT-176,Pedido Shopify #NS-1232,95.04,19.96,115.0
+HLD-RC-00020,creditnote,R2025-00020,2025-03-26,posted,CONT-176,Abono #NS-1232,-95.04,-19.96,-115.0
+HLD-TK-00226,salesreceipt_ticket,T2025-00226,2025-03-13,posted,CONT-188,Pedido Shopify #NS-1233,107.44,22.56,130.0
+HLD-TK-00227,salesreceipt_ticket,T2025-00227,2025-03-13,posted,CONT-189,Pedido Shopify #NS-1234,107.44,22.56,130.0
+HLD-TK-00228,salesreceipt_ticket,T2025-00228,2025-03-13,posted,CONT-190,Pedido Shopify #NS-1235,107.44,22.56,130.0
+HLD-TK-00229,salesreceipt_ticket,T2025-00229,2025-03-14,posted,CONT-143,Pedido Shopify #NS-1236,144.63,30.37,175.0
+HLD-TK-00230,salesreceipt_ticket,T2025-00230,2025-03-14,posted,CONT-191,Pedido Shopify #NS-1237,95.04,19.96,115.0
+HLD-TK-00231,salesreceipt_ticket,T2025-00231,2025-03-14,posted,CONT-192,Pedido Shopify #NS-1238,107.44,22.56,130.0
+HLD-TK-00232,salesreceipt_ticket,T2025-00232,2025-03-16,posted,CONT-176,Pedido Shopify #NS-1239,95.04,19.96,115.0
+HLD-TK-00233,salesreceipt_ticket,T2025-00233,2025-03-16,posted,CONT-193,Pedido Shopify #NS-1240,107.44,22.56,130.0
+HLD-TK-00234,salesreceipt_ticket,T2025-00234,2025-03-16,posted,CONT-68,Pedido Shopify #NS-1241,107.44,22.56,130.0
+HLD-TK-00235,salesreceipt_ticket,T2025-00235,2025-03-16,posted,CONT-194,Pedido Shopify #NS-1242,95.04,19.96,115.0
+HLD-TK-00236,salesreceipt_ticket,T2025-00236,2025-03-16,posted,CONT-195,Pedido Shopify #NS-1243,107.44,22.56,130.0
+HLD-TK-00237,salesreceipt_ticket,T2025-00237,2025-03-16,posted,CONT-196,Pedido Shopify #NS-1244,95.04,19.96,115.0
+HLD-TK-00238,salesreceipt_ticket,T2025-00238,2025-03-16,posted,CONT-89,Pedido Shopify #NS-1245,107.44,22.56,130.0
+HLD-TK-00239,salesreceipt_ticket,T2025-00239,2025-03-16,posted,CONT-197,Pedido Shopify #NS-1246,86.78,18.22,105.0
+HLD-TK-00240,salesreceipt_ticket,T2025-00240,2025-03-17,posted,CONT-198,Pedido Shopify #NS-1247,181.82,38.18,220.0
+HLD-TK-00241,salesreceipt_ticket,T2025-00241,2025-03-17,posted,CONT-199,Pedido Shopify #NS-1248,99.17,20.83,120.0
+HLD-TK-00242,salesreceipt_ticket,T2025-00242,2025-03-18,posted,CONT-8,Pedido Shopify #NS-1249,107.44,22.56,130.0
+HLD-TK-00243,salesreceipt_ticket,T2025-00243,2025-03-18,posted,CONT-200,Pedido Shopify #NS-1250,86.78,18.22,105.0
+HLD-TK-00244,salesreceipt_ticket,T2025-00244,2025-03-19,posted,CONT-103,Pedido Shopify #NS-1251,107.44,22.56,130.0
+HLD-TK-00245,salesreceipt_ticket,T2025-00245,2025-03-19,posted,CONT-201,Pedido Shopify #NS-1252,107.44,22.56,130.0
+HLD-TK-00246,salesreceipt_ticket,T2025-00246,2025-03-19,posted,CONT-202,Pedido Shopify #NS-1253,181.82,38.18,220.0
+HLD-TK-00247,salesreceipt_ticket,T2025-00247,2025-03-19,posted,CONT-203,Pedido Shopify #NS-1254,144.63,30.37,175.0
+HLD-TK-00248,salesreceipt_ticket,T2025-00248,2025-03-20,posted,CONT-60,Pedido Shopify #NS-1255,132.23,27.77,160.0
+HLD-TK-00249,salesreceipt_ticket,T2025-00249,2025-03-20,posted,CONT-204,Pedido Shopify #NS-1256,107.44,22.56,130.0
+HLD-TK-00250,salesreceipt_ticket,T2025-00250,2025-03-20,posted,CONT-205,Pedido Shopify #NS-1257,132.23,27.77,160.0
+HLD-TK-00251,salesreceipt_ticket,T2025-00251,2025-03-20,posted,CONT-206,Pedido Shopify #NS-1258,99.17,20.83,120.0
+HLD-TK-00252,salesreceipt_ticket,T2025-00252,2025-03-21,posted,CONT-66,Pedido Shopify #NS-1259,181.82,38.18,220.0
+HLD-TK-00253,salesreceipt_ticket,T2025-00253,2025-03-21,posted,CONT-207,Pedido Shopify #NS-1260,95.04,19.96,115.0
+HLD-TK-00254,salesreceipt_ticket,T2025-00254,2025-03-22,posted,CONT-111,Pedido Shopify #NS-1261,132.23,27.77,160.0
+HLD-TK-00255,salesreceipt_ticket,T2025-00255,2025-03-22,posted,CONT-208,Pedido Shopify #NS-1262,144.63,30.37,175.0
+HLD-TK-00256,salesreceipt_ticket,T2025-00256,2025-03-22,posted,CONT-209,Pedido Shopify #NS-1263,95.04,19.96,115.0
+HLD-TK-00257,salesreceipt_ticket,T2025-00257,2025-03-22,posted,CONT-210,Pedido Shopify #NS-1264,99.17,20.83,120.0
+HLD-TK-00258,salesreceipt_ticket,T2025-00258,2025-03-23,posted,CONT-211,Pedido Shopify #NS-1265,107.44,22.56,130.0
+HLD-TK-00259,salesreceipt_ticket,T2025-00259,2025-03-23,posted,CONT-212,Pedido Shopify #NS-1266,86.78,18.22,105.0
+HLD-RC-00021,creditnote,R2025-00021,2025-03-31,posted,CONT-212,Abono #NS-1266,-86.78,-18.22,-105.0
+HLD-TK-00260,salesreceipt_ticket,T2025-00260,2025-03-23,posted,CONT-183,Pedido Shopify #NS-1267,107.44,22.56,130.0
+HLD-TK-00261,salesreceipt_ticket,T2025-00261,2025-03-24,posted,CONT-9,Pedido Shopify #NS-1268,181.82,38.18,220.0
+HLD-TK-00262,salesreceipt_ticket,T2025-00262,2025-03-24,posted,CONT-199,Pedido Shopify #NS-1269,99.17,20.83,120.0
+HLD-TK-00263,salesreceipt_ticket,T2025-00263,2025-03-24,posted,CONT-39,Pedido Shopify #NS-1270,95.04,19.96,115.0
+HLD-TK-00264,salesreceipt_ticket,T2025-00264,2025-03-24,posted,CONT-213,Pedido Shopify #NS-1271,95.04,19.96,115.0
+HLD-TK-00265,salesreceipt_ticket,T2025-00265,2025-03-24,posted,CONT-214,Pedido Shopify #NS-1272,95.04,19.96,115.0
+HLD-TK-00266,salesreceipt_ticket,T2025-00266,2025-03-24,posted,CONT-50,Pedido Shopify #NS-1273,107.44,22.56,130.0
+HLD-TK-00267,salesreceipt_ticket,T2025-00267,2025-03-24,posted,CONT-215,Pedido Shopify #NS-1274,95.04,19.96,115.0
+HLD-TK-00268,salesreceipt_ticket,T2025-00268,2025-03-25,posted,CONT-216,Pedido Shopify #NS-1275,95.04,19.96,115.0
+HLD-TK-00269,salesreceipt_ticket,T2025-00269,2025-03-26,posted,CONT-218,Pedido Shopify #NS-1277,95.04,19.96,115.0
+HLD-TK-00270,salesreceipt_ticket,T2025-00270,2025-03-26,posted,CONT-220,Pedido Shopify #NS-1279,107.44,22.56,130.0
+HLD-TK-00271,salesreceipt_ticket,T2025-00271,2025-03-26,posted,CONT-221,Pedido Shopify #NS-1280,132.23,27.77,160.0
+HLD-TK-00272,salesreceipt_ticket,T2025-00272,2025-03-26,posted,CONT-222,Pedido Shopify #NS-1281,107.44,22.56,130.0
+HLD-TK-00273,salesreceipt_ticket,T2025-00273,2025-03-27,posted,CONT-208,Pedido Shopify #NS-1282,95.04,19.96,115.0
+HLD-TK-00274,salesreceipt_ticket,T2025-00274,2025-03-27,posted,CONT-223,Pedido Shopify #NS-1283,107.44,22.56,130.0
+HLD-TK-00275,salesreceipt_ticket,T2025-00275,2025-03-28,posted,CONT-97,Pedido Shopify #NS-1284,107.44,22.56,130.0
+HLD-TK-00276,salesreceipt_ticket,T2025-00276,2025-03-29,posted,CONT-26,Pedido Shopify #NS-1285,95.04,19.96,115.0
+HLD-TK-00277,salesreceipt_ticket,T2025-00277,2025-03-29,posted,CONT-224,Pedido Shopify #NS-1286,95.04,19.96,115.0
+HLD-TK-00278,salesreceipt_ticket,T2025-00278,2025-03-29,posted,CONT-225,Pedido Shopify #NS-1287,95.04,19.96,115.0
+HLD-RC-00022,creditnote,R2025-00022,2025-04-14,posted,CONT-225,Abono #NS-1287,-95.04,-19.96,-115.0
+HLD-TK-00279,salesreceipt_ticket,T2025-00279,2025-03-29,posted,CONT-226,Pedido Shopify #NS-1288,95.04,19.96,115.0
+HLD-TK-00280,salesreceipt_ticket,T2025-00280,2025-03-29,posted,CONT-227,Pedido Shopify #NS-1289,95.04,19.96,115.0
+HLD-RC-00023,creditnote,R2025-00023,2025-04-11,posted,CONT-227,Abono #NS-1289,-95.04,-19.96,-115.0
+HLD-TK-00281,salesreceipt_ticket,T2025-00281,2025-03-29,posted,CONT-228,Pedido Shopify #NS-1290,181.82,38.18,220.0
+HLD-TK-00282,salesreceipt_ticket,T2025-00282,2025-03-29,posted,CONT-229,Pedido Shopify #NS-1291,99.17,20.83,120.0
+HLD-TK-00283,salesreceipt_ticket,T2025-00283,2025-03-30,posted,CONT-230,Pedido Shopify #NS-1292,95.04,19.96,115.0
+HLD-TK-00284,salesreceipt_ticket,T2025-00284,2025-03-30,posted,CONT-3,Pedido Shopify #NS-1293,95.04,19.96,115.0
+HLD-TK-00285,salesreceipt_ticket,T2025-00285,2025-03-31,posted,CONT-231,Pedido Shopify #NS-1294,107.44,22.56,130.0
+HLD-TK-00286,salesreceipt_ticket,T2025-00286,2025-04-01,posted,CONT-151,Pedido Shopify #NS-1295,95.04,19.96,115.0
+HLD-TK-00287,salesreceipt_ticket,T2025-00287,2025-04-01,posted,CONT-232,Pedido Shopify #NS-1296,107.44,22.56,130.0
+HLD-TK-00288,salesreceipt_ticket,T2025-00288,2025-04-01,posted,CONT-23,Pedido Shopify #NS-1297,95.04,19.96,115.0
+HLD-RC-00024,creditnote,R2025-00024,2025-04-14,posted,CONT-23,Abono #NS-1297,-95.04,-19.96,-115.0
+HLD-TK-00289,salesreceipt_ticket,T2025-00289,2025-04-01,posted,CONT-233,Pedido Shopify #NS-1298,107.44,22.56,130.0
+HLD-TK-00290,salesreceipt_ticket,T2025-00290,2025-04-01,posted,CONT-172,Pedido Shopify #NS-1299,132.23,27.77,160.0
+HLD-TK-00291,salesreceipt_ticket,T2025-00291,2025-04-02,posted,CONT-234,Pedido Shopify #NS-1300,144.63,30.37,175.0
+HLD-TK-00292,salesreceipt_ticket,T2025-00292,2025-04-03,posted,CONT-235,Pedido Shopify #NS-1301,181.82,38.18,220.0
+HLD-TK-00293,salesreceipt_ticket,T2025-00293,2025-04-03,posted,CONT-236,Pedido Shopify #NS-1302,95.04,19.96,115.0
+HLD-TK-00294,salesreceipt_ticket,T2025-00294,2025-04-04,posted,CONT-237,Pedido Shopify #NS-1303,107.44,22.56,130.0
+HLD-TK-00295,salesreceipt_ticket,T2025-00295,2025-04-04,posted,CONT-5,Pedido Shopify #NS-1304,107.44,22.56,130.0
+HLD-TK-00296,salesreceipt_ticket,T2025-00296,2025-04-05,posted,CONT-238,Pedido Shopify #NS-1306,181.82,38.18,220.0
+HLD-RC-00025,creditnote,R2025-00025,2025-04-12,posted,CONT-238,Abono #NS-1306,-181.82,-38.18,-220.0
+HLD-TK-00297,salesreceipt_ticket,T2025-00297,2025-04-05,posted,CONT-239,Pedido Shopify #NS-1307,95.04,19.96,115.0
+HLD-TK-00298,salesreceipt_ticket,T2025-00298,2025-04-05,posted,CONT-240,Pedido Shopify #NS-1308,132.23,27.77,160.0
+HLD-TK-00299,salesreceipt_ticket,T2025-00299,2025-04-05,posted,CONT-140,Pedido Shopify #NS-1309,107.44,22.56,130.0
+HLD-TK-00300,salesreceipt_ticket,T2025-00300,2025-04-05,posted,CONT-241,Pedido Shopify #NS-1310,107.44,22.56,130.0
+HLD-TK-00301,salesreceipt_ticket,T2025-00301,2025-04-06,posted,CONT-242,Pedido Shopify #NS-1311,95.04,19.96,115.0
+HLD-TK-00302,salesreceipt_ticket,T2025-00302,2025-04-06,posted,CONT-243,Pedido Shopify #NS-1312,95.04,19.96,115.0
+HLD-TK-00303,salesreceipt_ticket,T2025-00303,2025-04-06,posted,CONT-244,Pedido Shopify #NS-1313,132.23,27.77,160.0
+HLD-TK-00304,salesreceipt_ticket,T2025-00304,2025-04-06,posted,CONT-125,Pedido Shopify #NS-1314,95.04,19.96,115.0
+HLD-TK-00305,salesreceipt_ticket,T2025-00305,2025-04-06,posted,CONT-245,Pedido Shopify #NS-1315,86.78,18.22,105.0
+HLD-TK-00306,salesreceipt_ticket,T2025-00306,2025-04-06,posted,CONT-57,Pedido Shopify #NS-1316,132.23,27.77,160.0
+HLD-TK-00307,salesreceipt_ticket,T2025-00307,2025-04-07,posted,CONT-246,Pedido Shopify #NS-1317,95.04,19.96,115.0
+HLD-RC-00026,creditnote,R2025-00026,2025-04-28,posted,CONT-246,Abono #NS-1317,-95.04,-19.96,-115.0
+HLD-TK-00308,salesreceipt_ticket,T2025-00308,2025-04-07,posted,CONT-247,Pedido Shopify #NS-1318,107.44,22.56,130.0
+HLD-TK-00309,salesreceipt_ticket,T2025-00309,2025-04-08,posted,CONT-248,Pedido Shopify #NS-1319,95.04,19.96,115.0
+HLD-TK-00310,salesreceipt_ticket,T2025-00310,2025-04-09,posted,CONT-250,Pedido Shopify #NS-1321,95.04,19.96,115.0
+HLD-TK-00311,salesreceipt_ticket,T2025-00311,2025-04-09,posted,CONT-251,Pedido Shopify #NS-1322,95.04,19.96,115.0
+HLD-TK-00312,salesreceipt_ticket,T2025-00312,2025-04-09,posted,CONT-252,Pedido Shopify #NS-1323,107.44,22.56,130.0
+HLD-RC-00027,creditnote,R2025-00027,2025-04-14,posted,CONT-252,Abono #NS-1323,-107.44,-22.56,-130.0
+HLD-TK-00313,salesreceipt_ticket,T2025-00313,2025-04-09,posted,CONT-253,Pedido Shopify #NS-1324,95.04,19.96,115.0
+HLD-TK-00314,salesreceipt_ticket,T2025-00314,2025-04-09,posted,CONT-254,Pedido Shopify #NS-1325,107.44,22.56,130.0
+HLD-TK-00315,salesreceipt_ticket,T2025-00315,2025-04-09,posted,CONT-255,Pedido Shopify #NS-1326,95.04,19.96,115.0
+HLD-TK-00316,salesreceipt_ticket,T2025-00316,2025-04-10,posted,CONT-88,Pedido Shopify #NS-1327,95.04,19.96,115.0
+HLD-TK-00317,salesreceipt_ticket,T2025-00317,2025-04-10,posted,CONT-256,Pedido Shopify #NS-1328,132.23,27.77,160.0
+HLD-TK-00318,salesreceipt_ticket,T2025-00318,2025-04-10,posted,CONT-87,Pedido Shopify #NS-1329,132.23,27.77,160.0
+HLD-RC-00028,creditnote,R2025-00028,2025-05-01,posted,CONT-87,Abono #NS-1329,-132.23,-27.77,-160.0
+HLD-TK-00319,salesreceipt_ticket,T2025-00319,2025-04-10,posted,CONT-257,Pedido Shopify #NS-1330,107.44,22.56,130.0
+HLD-TK-00320,salesreceipt_ticket,T2025-00320,2025-04-11,posted,CONT-148,Pedido Shopify #NS-1331,86.78,18.22,105.0
+HLD-TK-00321,salesreceipt_ticket,T2025-00321,2025-04-11,posted,CONT-258,Pedido Shopify #NS-1332,95.04,19.96,115.0
+HLD-TK-00322,salesreceipt_ticket,T2025-00322,2025-04-12,posted,CONT-259,Pedido Shopify #NS-1334,95.04,19.96,115.0
+HLD-TK-00323,salesreceipt_ticket,T2025-00323,2025-04-12,posted,CONT-58,Pedido Shopify #NS-1335,107.44,22.56,130.0
+HLD-TK-00324,salesreceipt_ticket,T2025-00324,2025-04-14,posted,CONT-146,Pedido Shopify #NS-1336,107.44,22.56,130.0
+HLD-TK-00325,salesreceipt_ticket,T2025-00325,2025-04-14,posted,CONT-190,Pedido Shopify #NS-1337,132.23,27.77,160.0
+HLD-TK-00326,salesreceipt_ticket,T2025-00326,2025-04-14,posted,CONT-260,Pedido Shopify #NS-1338,95.04,19.96,115.0
+HLD-TK-00327,salesreceipt_ticket,T2025-00327,2025-04-14,posted,CONT-87,Pedido Shopify #NS-1339,95.04,19.96,115.0
+HLD-TK-00328,salesreceipt_ticket,T2025-00328,2025-04-14,posted,CONT-261,Pedido Shopify #NS-1340,95.04,19.96,115.0
+HLD-RC-00029,creditnote,R2025-00029,2025-04-28,posted,CONT-261,Abono #NS-1340,-95.04,-19.96,-115.0
+HLD-TK-00329,salesreceipt_ticket,T2025-00329,2025-04-14,posted,CONT-262,Pedido Shopify #NS-1341,107.44,22.56,130.0
+HLD-TK-00330,salesreceipt_ticket,T2025-00330,2025-04-15,posted,CONT-197,Pedido Shopify #NS-1342,95.04,19.96,115.0
+HLD-TK-00331,salesreceipt_ticket,T2025-00331,2025-04-15,posted,CONT-263,Pedido Shopify #NS-1343,107.44,22.56,130.0
+HLD-RC-00030,creditnote,R2025-00030,2025-05-03,posted,CONT-263,Abono #NS-1343,-107.44,-22.56,-130.0
+HLD-TK-00332,salesreceipt_ticket,T2025-00332,2025-04-15,posted,CONT-216,Pedido Shopify #NS-1344,107.44,22.56,130.0
+HLD-TK-00333,salesreceipt_ticket,T2025-00333,2025-04-16,posted,CONT-264,Pedido Shopify #NS-1345,107.44,22.56,130.0
+HLD-TK-00334,salesreceipt_ticket,T2025-00334,2025-04-16,posted,CONT-265,Pedido Shopify #NS-1346,95.04,19.96,115.0
+HLD-TK-00335,salesreceipt_ticket,T2025-00335,2025-04-16,posted,CONT-190,Pedido Shopify #NS-1347,99.17,20.83,120.0
+HLD-TK-00336,salesreceipt_ticket,T2025-00336,2025-04-16,posted,CONT-49,Pedido Shopify #NS-1348,107.44,22.56,130.0
+HLD-TK-00337,salesreceipt_ticket,T2025-00337,2025-04-17,posted,CONT-266,Pedido Shopify #NS-1349,95.04,19.96,115.0
+HLD-TK-00338,salesreceipt_ticket,T2025-00338,2025-04-17,posted,CONT-146,Pedido Shopify #NS-1350,107.44,22.56,130.0
+HLD-TK-00339,salesreceipt_ticket,T2025-00339,2025-04-17,posted,CONT-267,Pedido Shopify #NS-1351,95.04,19.96,115.0
+HLD-TK-00340,salesreceipt_ticket,T2025-00340,2025-04-17,posted,CONT-268,Pedido Shopify #NS-1352,107.44,22.56,130.0
+HLD-TK-00341,salesreceipt_ticket,T2025-00341,2025-04-18,posted,CONT-269,Pedido Shopify #NS-1353,107.44,22.56,130.0
+HLD-TK-00342,salesreceipt_ticket,T2025-00342,2025-04-18,posted,CONT-270,Pedido Shopify #NS-1354,95.04,19.96,115.0
+HLD-TK-00343,salesreceipt_ticket,T2025-00343,2025-04-18,posted,CONT-271,Pedido Shopify #NS-1355,132.23,27.77,160.0
+HLD-TK-00344,salesreceipt_ticket,T2025-00344,2025-04-18,posted,CONT-272,Pedido Shopify #NS-1356,132.23,27.77,160.0
+HLD-TK-00345,salesreceipt_ticket,T2025-00345,2025-04-19,posted,CONT-273,Pedido Shopify #NS-1357,95.04,19.96,115.0
+HLD-TK-00346,salesreceipt_ticket,T2025-00346,2025-04-19,posted,CONT-62,Pedido Shopify #NS-1358,99.17,20.83,120.0
+HLD-TK-00347,salesreceipt_ticket,T2025-00347,2025-04-19,posted,CONT-275,Pedido Shopify #NS-1360,95.04,19.96,115.0
+HLD-TK-00348,salesreceipt_ticket,T2025-00348,2025-04-20,posted,CONT-276,Pedido Shopify #NS-1361,95.04,19.96,115.0
+HLD-TK-00349,salesreceipt_ticket,T2025-00349,2025-04-20,posted,CONT-55,Pedido Shopify #NS-1362,95.04,19.96,115.0
+HLD-TK-00350,salesreceipt_ticket,T2025-00350,2025-04-20,posted,CONT-277,Pedido Shopify #NS-1363,107.44,22.56,130.0
+HLD-TK-00351,salesreceipt_ticket,T2025-00351,2025-04-20,posted,CONT-278,Pedido Shopify #NS-1364,95.04,19.96,115.0
+HLD-TK-00352,salesreceipt_ticket,T2025-00352,2025-04-20,posted,CONT-279,Pedido Shopify #NS-1365,95.04,19.96,115.0
+HLD-TK-00353,salesreceipt_ticket,T2025-00353,2025-04-20,posted,CONT-280,Pedido Shopify #NS-1366,181.82,38.18,220.0
+HLD-TK-00354,salesreceipt_ticket,T2025-00354,2025-04-21,posted,CONT-281,Pedido Shopify #NS-1367,99.17,20.83,120.0
+HLD-TK-00355,salesreceipt_ticket,T2025-00355,2025-04-21,posted,CONT-232,Pedido Shopify #NS-1368,107.44,22.56,130.0
+HLD-TK-00356,salesreceipt_ticket,T2025-00356,2025-04-21,posted,CONT-93,Pedido Shopify #NS-1369,132.23,27.77,160.0
+HLD-TK-00357,salesreceipt_ticket,T2025-00357,2025-04-21,posted,CONT-282,Pedido Shopify #NS-1370,107.44,22.56,130.0
+HLD-TK-00358,salesreceipt_ticket,T2025-00358,2025-04-23,posted,CONT-31,Pedido Shopify #NS-1371,107.44,22.56,130.0
+HLD-RC-00031,creditnote,R2025-00031,2025-05-04,posted,CONT-31,Abono #NS-1371,-107.44,-22.56,-130.0
+HLD-TK-00359,salesreceipt_ticket,T2025-00359,2025-04-23,posted,CONT-63,Pedido Shopify #NS-1372,95.04,19.96,115.0
+HLD-TK-00360,salesreceipt_ticket,T2025-00360,2025-04-23,posted,CONT-283,Pedido Shopify #NS-1373,107.44,22.56,130.0
+HLD-TK-00361,salesreceipt_ticket,T2025-00361,2025-04-23,posted,CONT-284,Pedido Shopify #NS-1374,95.04,19.96,115.0
+HLD-TK-00362,salesreceipt_ticket,T2025-00362,2025-04-24,posted,CONT-285,Pedido Shopify #NS-1375,144.63,30.37,175.0
+HLD-TK-00363,salesreceipt_ticket,T2025-00363,2025-04-24,posted,CONT-286,Pedido Shopify #NS-1376,107.44,22.56,130.0
+HLD-RC-00032,creditnote,R2025-00032,2025-05-06,posted,CONT-286,Abono #NS-1376,-107.44,-22.56,-130.0
+HLD-TK-00364,salesreceipt_ticket,T2025-00364,2025-04-24,posted,CONT-287,Pedido Shopify #NS-1377,95.04,19.96,115.0
+HLD-TK-00365,salesreceipt_ticket,T2025-00365,2025-04-24,posted,CONT-288,Pedido Shopify #NS-1378,107.44,22.56,130.0
+HLD-TK-00366,salesreceipt_ticket,T2025-00366,2025-04-24,posted,CONT-289,Pedido Shopify #NS-1381,95.04,19.96,115.0
+HLD-TK-00367,salesreceipt_ticket,T2025-00367,2025-04-25,posted,CONT-290,Pedido Shopify #NS-1382,95.04,19.96,115.0
+HLD-TK-00368,salesreceipt_ticket,T2025-00368,2025-04-25,posted,CONT-291,Pedido Shopify #NS-1383,132.23,27.77,160.0
+HLD-TK-00369,salesreceipt_ticket,T2025-00369,2025-04-25,posted,CONT-292,Pedido Shopify #NS-1384,99.17,20.83,120.0
+HLD-RC-00033,creditnote,R2025-00033,2025-05-10,posted,CONT-292,Abono #NS-1384,-99.17,-20.83,-120.0
+HLD-TK-00370,salesreceipt_ticket,T2025-00370,2025-04-26,posted,CONT-293,Pedido Shopify #NS-1385,107.44,22.56,130.0
+HLD-TK-00371,salesreceipt_ticket,T2025-00371,2025-04-26,posted,CONT-245,Pedido Shopify #NS-1386,107.44,22.56,130.0
+HLD-TK-00372,salesreceipt_ticket,T2025-00372,2025-04-26,posted,CONT-209,Pedido Shopify #NS-1387,107.44,22.56,130.0
+HLD-TK-00373,salesreceipt_ticket,T2025-00373,2025-04-27,posted,CONT-63,Pedido Shopify #NS-1388,86.78,18.22,105.0
+HLD-TK-00374,salesreceipt_ticket,T2025-00374,2025-04-27,posted,CONT-294,Pedido Shopify #NS-1389,86.78,18.22,105.0
+HLD-TK-00375,salesreceipt_ticket,T2025-00375,2025-04-28,posted,CONT-63,Pedido Shopify #NS-1390,107.44,22.56,130.0
+HLD-TK-00376,salesreceipt_ticket,T2025-00376,2025-04-28,posted,CONT-295,Pedido Shopify #NS-1391,95.04,19.96,115.0
+HLD-RC-00034,creditnote,R2025-00034,2025-05-19,posted,CONT-295,Abono #NS-1391,-95.04,-19.96,-115.0
+HLD-TK-00377,salesreceipt_ticket,T2025-00377,2025-04-28,posted,CONT-296,Pedido Shopify #NS-1392,95.04,19.96,115.0
+HLD-TK-00378,salesreceipt_ticket,T2025-00378,2025-04-28,posted,CONT-297,Pedido Shopify #NS-1393,107.44,22.56,130.0
+HLD-TK-00379,salesreceipt_ticket,T2025-00379,2025-04-28,posted,CONT-19,Pedido Shopify #NS-1394,95.04,19.96,115.0
+HLD-TK-00380,salesreceipt_ticket,T2025-00380,2025-04-28,posted,CONT-298,Pedido Shopify #NS-1395,107.44,22.56,130.0
+HLD-TK-00381,salesreceipt_ticket,T2025-00381,2025-04-28,posted,CONT-299,Pedido Shopify #NS-1396,95.04,19.96,115.0
+HLD-RC-00035,creditnote,R2025-00035,2025-05-14,posted,CONT-299,Abono #NS-1396,-95.04,-19.96,-115.0
+HLD-TK-00382,salesreceipt_ticket,T2025-00382,2025-04-29,posted,CONT-300,Pedido Shopify #NS-1397,132.23,27.77,160.0
+HLD-TK-00383,salesreceipt_ticket,T2025-00383,2025-04-29,posted,CONT-301,Pedido Shopify #NS-1398,144.63,30.37,175.0
+HLD-TK-00384,salesreceipt_ticket,T2025-00384,2025-04-30,posted,CONT-302,Pedido Shopify #NS-1399,95.04,19.96,115.0
+HLD-TK-00385,salesreceipt_ticket,T2025-00385,2025-04-30,posted,CONT-192,Pedido Shopify #NS-1400,107.44,22.56,130.0
+HLD-TK-00386,salesreceipt_ticket,T2025-00386,2025-05-01,posted,CONT-193,Pedido Shopify #NS-1401,107.44,22.56,130.0
+HLD-TK-00387,salesreceipt_ticket,T2025-00387,2025-05-01,posted,CONT-303,Pedido Shopify #NS-1402,95.04,19.96,115.0
+HLD-TK-00388,salesreceipt_ticket,T2025-00388,2025-05-01,posted,CONT-75,Pedido Shopify #NS-1403,95.04,19.96,115.0
+HLD-TK-00389,salesreceipt_ticket,T2025-00389,2025-05-02,posted,CONT-255,Pedido Shopify #NS-1404,95.04,19.96,115.0
+HLD-TK-00390,salesreceipt_ticket,T2025-00390,2025-05-02,posted,CONT-304,Pedido Shopify #NS-1405,95.04,19.96,115.0
+HLD-TK-00391,salesreceipt_ticket,T2025-00391,2025-05-02,posted,CONT-227,Pedido Shopify #NS-1406,95.04,19.96,115.0
+HLD-TK-00392,salesreceipt_ticket,T2025-00392,2025-05-02,posted,CONT-69,Pedido Shopify #NS-1407,95.04,19.96,115.0
+HLD-TK-00393,salesreceipt_ticket,T2025-00393,2025-05-02,posted,CONT-305,Pedido Shopify #NS-1408,107.44,22.56,130.0
+HLD-TK-00394,salesreceipt_ticket,T2025-00394,2025-05-02,posted,CONT-306,Pedido Shopify #NS-1409,107.44,22.56,130.0
+HLD-TK-00395,salesreceipt_ticket,T2025-00395,2025-05-02,posted,CONT-99,Pedido Shopify #NS-1410,132.23,27.77,160.0
+HLD-TK-00396,salesreceipt_ticket,T2025-00396,2025-05-03,posted,CONT-307,Pedido Shopify #NS-1411,181.82,38.18,220.0
+HLD-TK-00397,salesreceipt_ticket,T2025-00397,2025-05-03,posted,CONT-167,Pedido Shopify #NS-1412,86.78,18.22,105.0
+HLD-RC-00036,creditnote,R2025-00036,2025-05-19,posted,CONT-167,Abono #NS-1412,-86.78,-18.22,-105.0
+HLD-TK-00398,salesreceipt_ticket,T2025-00398,2025-05-03,posted,CONT-308,Pedido Shopify #NS-1413,107.44,22.56,130.0
+HLD-TK-00399,salesreceipt_ticket,T2025-00399,2025-05-04,posted,CONT-309,Pedido Shopify #NS-1414,95.04,19.96,115.0
+HLD-TK-00400,salesreceipt_ticket,T2025-00400,2025-05-04,posted,CONT-310,Pedido Shopify #NS-1415,107.44,22.56,130.0
+HLD-TK-00401,salesreceipt_ticket,T2025-00401,2025-05-05,posted,CONT-134,Pedido Shopify #NS-1416,132.23,27.77,160.0
+HLD-TK-00402,salesreceipt_ticket,T2025-00402,2025-05-05,posted,CONT-312,Pedido Shopify #NS-1418,95.04,19.96,115.0
+HLD-RC-00037,creditnote,R2025-00037,2025-05-17,posted,CONT-312,Abono #NS-1418,-95.04,-19.96,-115.0
+HLD-TK-00403,salesreceipt_ticket,T2025-00403,2025-05-06,posted,CONT-313,Pedido Shopify #NS-1419,95.04,19.96,115.0
+HLD-TK-00404,salesreceipt_ticket,T2025-00404,2025-05-06,posted,CONT-225,Pedido Shopify #NS-1420,95.04,19.96,115.0
+HLD-TK-00405,salesreceipt_ticket,T2025-00405,2025-05-07,posted,CONT-148,Pedido Shopify #NS-1421,86.78,18.22,105.0
+HLD-TK-00406,salesreceipt_ticket,T2025-00406,2025-05-07,posted,CONT-314,Pedido Shopify #NS-1422,107.44,22.56,130.0
+HLD-TK-00407,salesreceipt_ticket,T2025-00407,2025-05-08,posted,CONT-279,Pedido Shopify #NS-1423,95.04,19.96,115.0
+HLD-TK-00408,salesreceipt_ticket,T2025-00408,2025-05-08,posted,CONT-315,Pedido Shopify #NS-1424,107.44,22.56,130.0
+HLD-TK-00409,salesreceipt_ticket,T2025-00409,2025-05-08,posted,CONT-316,Pedido Shopify #NS-1425,181.82,38.18,220.0
+HLD-TK-00410,salesreceipt_ticket,T2025-00410,2025-05-08,posted,CONT-115,Pedido Shopify #NS-1426,107.44,22.56,130.0
+HLD-RC-00038,creditnote,R2025-00038,2025-05-24,posted,CONT-115,Abono #NS-1426,-107.44,-22.56,-130.0
+HLD-TK-00411,salesreceipt_ticket,T2025-00411,2025-05-09,posted,CONT-317,Pedido Shopify #NS-1427,107.44,22.56,130.0
+HLD-TK-00412,salesreceipt_ticket,T2025-00412,2025-05-09,posted,CONT-318,Pedido Shopify #NS-1428,95.04,19.96,115.0
+HLD-TK-00413,salesreceipt_ticket,T2025-00413,2025-05-09,posted,CONT-319,Pedido Shopify #NS-1429,95.04,19.96,115.0
+HLD-TK-00414,salesreceipt_ticket,T2025-00414,2025-05-09,posted,CONT-320,Pedido Shopify #NS-1430,99.17,20.83,120.0
+HLD-TK-00415,salesreceipt_ticket,T2025-00415,2025-05-10,posted,CONT-280,Pedido Shopify #NS-1431,181.82,38.18,220.0
+HLD-TK-00416,salesreceipt_ticket,T2025-00416,2025-05-10,posted,CONT-153,Pedido Shopify #NS-1432,95.04,19.96,115.0
+HLD-TK-00417,salesreceipt_ticket,T2025-00417,2025-05-11,posted,CONT-321,Pedido Shopify #NS-1433,107.44,22.56,130.0
+HLD-TK-00418,salesreceipt_ticket,T2025-00418,2025-05-11,posted,CONT-322,Pedido Shopify #NS-1434,107.44,22.56,130.0
+HLD-RC-00039,creditnote,R2025-00039,2025-05-18,posted,CONT-322,Abono #NS-1434,-107.44,-22.56,-130.0
+HLD-TK-00419,salesreceipt_ticket,T2025-00419,2025-05-12,posted,CONT-323,Pedido Shopify #NS-1435,132.23,27.77,160.0
+HLD-TK-00420,salesreceipt_ticket,T2025-00420,2025-05-12,posted,CONT-324,Pedido Shopify #NS-1436,95.04,19.96,115.0
+HLD-TK-00421,salesreceipt_ticket,T2025-00421,2025-05-12,posted,CONT-327,Pedido Shopify #NS-1439,86.78,18.22,105.0
+HLD-TK-00422,salesreceipt_ticket,T2025-00422,2025-05-12,posted,CONT-328,Pedido Shopify #NS-1440,95.04,19.96,115.0
+HLD-RC-00040,creditnote,R2025-00040,2025-05-31,posted,CONT-328,Abono #NS-1440,-95.04,-19.96,-115.0
+HLD-TK-00423,salesreceipt_ticket,T2025-00423,2025-05-13,posted,CONT-5,Pedido Shopify #NS-1441,95.04,19.96,115.0
+HLD-TK-00424,salesreceipt_ticket,T2025-00424,2025-05-13,posted,CONT-329,Pedido Shopify #NS-1442,95.04,19.96,115.0
+HLD-RC-00041,creditnote,R2025-00041,2025-05-25,posted,CONT-329,Abono #NS-1442,-95.04,-19.96,-115.0
+HLD-TK-00425,salesreceipt_ticket,T2025-00425,2025-05-13,posted,CONT-330,Pedido Shopify #NS-1443,95.04,19.96,115.0
+HLD-TK-00426,salesreceipt_ticket,T2025-00426,2025-05-18,posted,CONT-331,Pedido Shopify #NS-1444,95.04,19.96,115.0
+HLD-TK-00427,salesreceipt_ticket,T2025-00427,2025-05-18,posted,CONT-332,Pedido Shopify #NS-1445,95.04,19.96,115.0
+HLD-TK-00428,salesreceipt_ticket,T2025-00428,2025-05-18,posted,CONT-333,Pedido Shopify #NS-1446,107.44,22.56,130.0
+HLD-TK-00429,salesreceipt_ticket,T2025-00429,2025-05-18,posted,CONT-335,Pedido Shopify #NS-1448,95.04,19.96,115.0
+HLD-TK-00430,salesreceipt_ticket,T2025-00430,2025-05-16,posted,CONT-336,Pedido Shopify #NS-1449,107.44,22.56,130.0
+HLD-RC-00042,creditnote,R2025-00042,2025-06-05,posted,CONT-336,Abono #NS-1449,-107.44,-22.56,-130.0
+HLD-TK-00431,salesreceipt_ticket,T2025-00431,2025-05-16,posted,CONT-337,Pedido Shopify #NS-1450,107.44,22.56,130.0
+HLD-TK-00432,salesreceipt_ticket,T2025-00432,2025-05-16,posted,CONT-338,Pedido Shopify #NS-1451,95.04,19.96,115.0
+HLD-TK-00433,salesreceipt_ticket,T2025-00433,2025-05-16,posted,CONT-261,Pedido Shopify #NS-1452,95.04,19.96,115.0
+HLD-TK-00434,salesreceipt_ticket,T2025-00434,2025-05-16,posted,CONT-339,Pedido Shopify #NS-1453,132.23,27.77,160.0
+HLD-TK-00435,salesreceipt_ticket,T2025-00435,2025-05-16,posted,CONT-340,Pedido Shopify #NS-1454,107.44,22.56,130.0
+HLD-TK-00436,salesreceipt_ticket,T2025-00436,2025-05-16,posted,CONT-341,Pedido Shopify #NS-1455,132.23,27.77,160.0
+HLD-TK-00437,salesreceipt_ticket,T2025-00437,2025-05-16,posted,CONT-342,Pedido Shopify #NS-1456,95.04,19.96,115.0
+HLD-TK-00438,salesreceipt_ticket,T2025-00438,2025-05-17,posted,CONT-343,Pedido Shopify #NS-1457,95.04,19.96,115.0
+HLD-RC-00043,creditnote,R2025-00043,2025-05-22,posted,CONT-343,Abono #NS-1457,-95.04,-19.96,-115.0
+HLD-TK-00439,salesreceipt_ticket,T2025-00439,2025-05-17,posted,CONT-344,Pedido Shopify #NS-1458,95.04,19.96,115.0
+HLD-RC-00044,creditnote,R2025-00044,2025-05-23,posted,CONT-344,Abono #NS-1458,-95.04,-19.96,-115.0
+HLD-TK-00440,salesreceipt_ticket,T2025-00440,2025-05-17,posted,CONT-345,Pedido Shopify #NS-1459,95.04,19.96,115.0
+HLD-TK-00441,salesreceipt_ticket,T2025-00441,2025-05-17,posted,CONT-346,Pedido Shopify #NS-1460,95.04,19.96,115.0
+HLD-TK-00442,salesreceipt_ticket,T2025-00442,2025-05-17,posted,CONT-347,Pedido Shopify #NS-1461,107.44,22.56,130.0
+HLD-RC-00045,creditnote,R2025-00045,2025-05-30,posted,CONT-347,Abono #NS-1461,-107.44,-22.56,-130.0
+HLD-TK-00443,salesreceipt_ticket,T2025-00443,2025-05-18,posted,CONT-348,Pedido Shopify #NS-1462,95.04,19.96,115.0
+HLD-TK-00444,salesreceipt_ticket,T2025-00444,2025-05-18,posted,CONT-349,Pedido Shopify #NS-1463,95.04,19.96,115.0
+HLD-TK-00445,salesreceipt_ticket,T2025-00445,2025-05-19,posted,CONT-350,Pedido Shopify #NS-1464,107.44,22.56,130.0
+HLD-TK-00446,salesreceipt_ticket,T2025-00446,2025-05-19,posted,CONT-351,Pedido Shopify #NS-1465,107.44,22.56,130.0
+HLD-RC-00046,creditnote,R2025-00046,2025-05-31,posted,CONT-351,Abono #NS-1465,-107.44,-22.56,-130.0
+HLD-TK-00447,salesreceipt_ticket,T2025-00447,2025-05-19,posted,CONT-352,Pedido Shopify #NS-1466,95.04,19.96,115.0
+HLD-TK-00448,salesreceipt_ticket,T2025-00448,2025-05-20,posted,CONT-353,Pedido Shopify #NS-1467,132.23,27.77,160.0
+HLD-TK-00449,salesreceipt_ticket,T2025-00449,2025-05-20,posted,CONT-354,Pedido Shopify #NS-1468,95.04,19.96,115.0
+HLD-TK-00450,salesreceipt_ticket,T2025-00450,2025-05-21,posted,CONT-355,Pedido Shopify #NS-1469,107.44,22.56,130.0
+HLD-TK-00451,salesreceipt_ticket,T2025-00451,2025-05-21,posted,CONT-356,Pedido Shopify #NS-1470,95.04,19.96,115.0
+HLD-TK-00452,salesreceipt_ticket,T2025-00452,2025-05-22,posted,CONT-357,Pedido Shopify #NS-1471,107.44,22.56,130.0
+HLD-TK-00453,salesreceipt_ticket,T2025-00453,2025-05-23,posted,CONT-358,Pedido Shopify #NS-1472,95.04,19.96,115.0
+HLD-TK-00454,salesreceipt_ticket,T2025-00454,2025-05-23,posted,CONT-167,Pedido Shopify #NS-1473,132.23,27.77,160.0
+HLD-TK-00455,salesreceipt_ticket,T2025-00455,2025-05-23,posted,CONT-140,Pedido Shopify #NS-1474,95.04,19.96,115.0
+HLD-TK-00456,salesreceipt_ticket,T2025-00456,2025-05-24,posted,CONT-234,Pedido Shopify #NS-1475,132.23,27.77,160.0
+HLD-TK-00457,salesreceipt_ticket,T2025-00457,2025-05-24,posted,CONT-185,Pedido Shopify #NS-1476,132.23,27.77,160.0
+HLD-TK-00458,salesreceipt_ticket,T2025-00458,2025-05-25,posted,CONT-360,Pedido Shopify #NS-1478,95.04,19.96,115.0
+HLD-TK-00459,salesreceipt_ticket,T2025-00459,2025-05-25,posted,CONT-305,Pedido Shopify #NS-1479,95.04,19.96,115.0
+HLD-TK-00460,salesreceipt_ticket,T2025-00460,2025-05-25,posted,CONT-361,Pedido Shopify #NS-1480,95.04,19.96,115.0
+HLD-TK-00461,salesreceipt_ticket,T2025-00461,2025-05-25,posted,CONT-362,Pedido Shopify #NS-1481,86.78,18.22,105.0
+HLD-TK-00462,salesreceipt_ticket,T2025-00462,2025-05-26,posted,CONT-363,Pedido Shopify #NS-1482,107.44,22.56,130.0
+HLD-TK-00463,salesreceipt_ticket,T2025-00463,2025-05-26,posted,CONT-364,Pedido Shopify #NS-1483,107.44,22.56,130.0
+HLD-RC-00047,creditnote,R2025-00047,2025-06-03,posted,CONT-364,Abono #NS-1483,-107.44,-22.56,-130.0
+HLD-TK-00464,salesreceipt_ticket,T2025-00464,2025-05-26,posted,CONT-354,Pedido Shopify #NS-1484,181.82,38.18,220.0
+HLD-TK-00465,salesreceipt_ticket,T2025-00465,2025-05-26,posted,CONT-365,Pedido Shopify #NS-1485,107.44,22.56,130.0
+HLD-TK-00466,salesreceipt_ticket,T2025-00466,2025-05-27,posted,CONT-356,Pedido Shopify #NS-1486,107.44,22.56,130.0
+HLD-TK-00467,salesreceipt_ticket,T2025-00467,2025-05-27,posted,CONT-12,Pedido Shopify #NS-1487,107.44,22.56,130.0
+HLD-TK-00468,salesreceipt_ticket,T2025-00468,2025-05-27,posted,CONT-366,Pedido Shopify #NS-1488,107.44,22.56,130.0
+HLD-TK-00469,salesreceipt_ticket,T2025-00469,2025-05-27,posted,CONT-367,Pedido Shopify #NS-1489,86.78,18.22,105.0
+HLD-RC-00048,creditnote,R2025-00048,2025-06-03,posted,CONT-367,Abono #NS-1489,-86.78,-18.22,-105.0
+HLD-TK-00470,salesreceipt_ticket,T2025-00470,2025-05-27,posted,CONT-368,Pedido Shopify #NS-1490,107.44,22.56,130.0
+HLD-TK-00471,salesreceipt_ticket,T2025-00471,2025-05-27,posted,CONT-354,Pedido Shopify #NS-1491,132.23,27.77,160.0
+HLD-TK-00472,salesreceipt_ticket,T2025-00472,2025-05-27,posted,CONT-302,Pedido Shopify #NS-1492,99.17,20.83,120.0
+HLD-TK-00473,salesreceipt_ticket,T2025-00473,2025-05-27,posted,CONT-369,Pedido Shopify #NS-1493,107.44,22.56,130.0
+HLD-TK-00474,salesreceipt_ticket,T2025-00474,2025-05-27,posted,CONT-370,Pedido Shopify #NS-1494,95.04,19.96,115.0
+HLD-TK-00475,salesreceipt_ticket,T2025-00475,2025-05-27,posted,CONT-148,Pedido Shopify #NS-1495,95.04,19.96,115.0
+HLD-TK-00476,salesreceipt_ticket,T2025-00476,2025-05-27,posted,CONT-371,Pedido Shopify #NS-1496,132.23,27.77,160.0
+HLD-TK-00477,salesreceipt_ticket,T2025-00477,2025-05-28,posted,CONT-188,Pedido Shopify #NS-1497,107.44,22.56,130.0
+HLD-TK-00478,salesreceipt_ticket,T2025-00478,2025-05-28,posted,CONT-372,Pedido Shopify #NS-1498,95.04,19.96,115.0
+HLD-TK-00479,salesreceipt_ticket,T2025-00479,2025-05-28,posted,CONT-168,Pedido Shopify #NS-1499,95.04,19.96,115.0
+HLD-TK-00480,salesreceipt_ticket,T2025-00480,2025-05-28,posted,CONT-295,Pedido Shopify #NS-1500,99.17,20.83,120.0
+HLD-TK-00481,salesreceipt_ticket,T2025-00481,2025-05-28,posted,CONT-122,Pedido Shopify #NS-1501,132.23,27.77,160.0
+HLD-TK-00482,salesreceipt_ticket,T2025-00482,2025-05-28,posted,CONT-373,Pedido Shopify #NS-1502,132.23,27.77,160.0
+HLD-TK-00483,salesreceipt_ticket,T2025-00483,2025-05-28,posted,CONT-374,Pedido Shopify #NS-1503,107.44,22.56,130.0
+HLD-TK-00484,salesreceipt_ticket,T2025-00484,2025-05-29,posted,CONT-375,Pedido Shopify #NS-1504,95.04,19.96,115.0
+HLD-TK-00485,salesreceipt_ticket,T2025-00485,2025-05-29,posted,CONT-376,Pedido Shopify #NS-1505,107.44,22.56,130.0
+HLD-TK-00486,salesreceipt_ticket,T2025-00486,2025-05-29,posted,CONT-307,Pedido Shopify #NS-1506,107.44,22.56,130.0
+HLD-TK-00487,salesreceipt_ticket,T2025-00487,2025-05-30,posted,CONT-9,Pedido Shopify #NS-1507,107.44,22.56,130.0
+HLD-TK-00488,salesreceipt_ticket,T2025-00488,2025-05-30,posted,CONT-377,Pedido Shopify #NS-1508,95.04,19.96,115.0
+HLD-TK-00489,salesreceipt_ticket,T2025-00489,2025-05-31,posted,CONT-378,Pedido Shopify #NS-1509,95.04,19.96,115.0
+HLD-TK-00490,salesreceipt_ticket,T2025-00490,2025-05-31,posted,CONT-364,Pedido Shopify #NS-1510,95.04,19.96,115.0
+HLD-TK-00491,salesreceipt_ticket,T2025-00491,2025-06-01,posted,CONT-379,Pedido Shopify #NS-1511,107.44,22.56,130.0
+HLD-TK-00492,salesreceipt_ticket,T2025-00492,2025-06-01,posted,CONT-130,Pedido Shopify #NS-1512,107.44,22.56,130.0
+HLD-TK-00493,salesreceipt_ticket,T2025-00493,2025-06-01,posted,CONT-156,Pedido Shopify #NS-1513,107.44,22.56,130.0
+HLD-TK-00494,salesreceipt_ticket,T2025-00494,2025-06-02,posted,CONT-282,Pedido Shopify #NS-1514,95.04,19.96,115.0
+HLD-TK-00495,salesreceipt_ticket,T2025-00495,2025-06-02,posted,CONT-380,Pedido Shopify #NS-1515,86.78,18.22,105.0
+HLD-RC-00049,creditnote,R2025-00049,2025-06-13,posted,CONT-380,Abono #NS-1515,-86.78,-18.22,-105.0
+HLD-TK-00496,salesreceipt_ticket,T2025-00496,2025-06-02,posted,CONT-381,Pedido Shopify #NS-1516,181.82,38.18,220.0
+HLD-TK-00497,salesreceipt_ticket,T2025-00497,2025-06-02,posted,CONT-382,Pedido Shopify #NS-1517,132.23,27.77,160.0
+HLD-TK-00498,salesreceipt_ticket,T2025-00498,2025-06-03,posted,CONT-383,Pedido Shopify #NS-1518,107.44,22.56,130.0
+HLD-TK-00499,salesreceipt_ticket,T2025-00499,2025-06-03,posted,CONT-251,Pedido Shopify #NS-1519,107.44,22.56,130.0
+HLD-TK-00500,salesreceipt_ticket,T2025-00500,2025-06-03,posted,CONT-383,Pedido Shopify #NS-1520,99.17,20.83,120.0
+HLD-TK-00501,salesreceipt_ticket,T2025-00501,2025-06-03,posted,CONT-384,Pedido Shopify #NS-1521,107.44,22.56,130.0
+HLD-TK-00502,salesreceipt_ticket,T2025-00502,2025-06-04,posted,CONT-385,Pedido Shopify #NS-1522,107.44,22.56,130.0
+HLD-TK-00503,salesreceipt_ticket,T2025-00503,2025-06-04,posted,CONT-191,Pedido Shopify #NS-1523,181.82,38.18,220.0
+HLD-TK-00504,salesreceipt_ticket,T2025-00504,2025-06-04,posted,CONT-386,Pedido Shopify #NS-1524,107.44,22.56,130.0
+HLD-TK-00505,salesreceipt_ticket,T2025-00505,2025-06-04,posted,CONT-387,Pedido Shopify #NS-1525,107.44,22.56,130.0
+HLD-TK-00506,salesreceipt_ticket,T2025-00506,2025-06-05,posted,CONT-388,Pedido Shopify #NS-1526,132.23,27.77,160.0
+HLD-TK-00507,salesreceipt_ticket,T2025-00507,2025-06-05,posted,CONT-47,Pedido Shopify #NS-1527,95.04,19.96,115.0
+HLD-TK-00508,salesreceipt_ticket,T2025-00508,2025-06-05,posted,CONT-39,Pedido Shopify #NS-1528,107.44,22.56,130.0
+HLD-TK-00509,salesreceipt_ticket,T2025-00509,2025-06-06,posted,CONT-389,Pedido Shopify #NS-1529,95.04,19.96,115.0
+HLD-TK-00510,salesreceipt_ticket,T2025-00510,2025-06-06,posted,CONT-390,Pedido Shopify #NS-1530,132.23,27.77,160.0
+HLD-TK-00511,salesreceipt_ticket,T2025-00511,2025-06-06,posted,CONT-391,Pedido Shopify #NS-1531,107.44,22.56,130.0
+HLD-FA-00002,invoice_manual,F2025-00002,2025-06-06,posted,CONT-MANUAL-02,Factura solicitada cliente #NS-1531,107.44,22.56,130.0
+HLD-RC-00050,creditnote,R2025-00050,2025-06-16,posted,CONT-391,Abono #NS-1531,-107.44,-22.56,-130.0
+HLD-TK-00512,salesreceipt_ticket,T2025-00512,2025-06-06,posted,CONT-392,Pedido Shopify #NS-1532,86.78,18.22,105.0
+HLD-TK-00513,salesreceipt_ticket,T2025-00513,2025-06-06,posted,CONT-340,Pedido Shopify #NS-1533,95.04,19.96,115.0
+HLD-TK-00514,salesreceipt_ticket,T2025-00514,2025-06-06,posted,CONT-221,Pedido Shopify #NS-1534,107.44,22.56,130.0
+HLD-TK-00515,salesreceipt_ticket,T2025-00515,2025-06-07,posted,CONT-393,Pedido Shopify #NS-1535,95.04,19.96,115.0
+HLD-TK-00516,salesreceipt_ticket,T2025-00516,2025-06-08,posted,CONT-394,Pedido Shopify #NS-1536,95.04,19.96,115.0
+HLD-TK-00517,salesreceipt_ticket,T2025-00517,2025-06-08,posted,CONT-83,Pedido Shopify #NS-1537,107.44,22.56,130.0
+HLD-TK-00518,salesreceipt_ticket,T2025-00518,2025-06-08,posted,CONT-395,Pedido Shopify #NS-1538,86.78,18.22,105.0
+HLD-TK-00519,salesreceipt_ticket,T2025-00519,2025-06-08,posted,CONT-396,Pedido Shopify #NS-1539,132.23,27.77,160.0
+HLD-TK-00520,salesreceipt_ticket,T2025-00520,2025-06-09,posted,CONT-397,Pedido Shopify #NS-1540,99.17,20.83,120.0
+HLD-TK-00521,salesreceipt_ticket,T2025-00521,2025-06-09,posted,CONT-398,Pedido Shopify #NS-1541,95.04,19.96,115.0
+HLD-TK-00522,salesreceipt_ticket,T2025-00522,2025-06-09,posted,CONT-400,Pedido Shopify #NS-1543,95.04,19.96,115.0
+HLD-TK-00523,salesreceipt_ticket,T2025-00523,2025-06-09,posted,CONT-110,Pedido Shopify #NS-1544,107.44,22.56,130.0
+HLD-TK-00524,salesreceipt_ticket,T2025-00524,2025-06-09,posted,CONT-401,Pedido Shopify #NS-1545,132.23,27.77,160.0
+HLD-TK-00525,salesreceipt_ticket,T2025-00525,2025-06-10,posted,CONT-402,Pedido Shopify #NS-1546,107.44,22.56,130.0
+HLD-TK-00526,salesreceipt_ticket,T2025-00526,2025-06-10,posted,CONT-313,Pedido Shopify #NS-1547,95.04,19.96,115.0
+HLD-TK-00527,salesreceipt_ticket,T2025-00527,2025-06-11,posted,CONT-352,Pedido Shopify #NS-1548,95.04,19.96,115.0
+HLD-TK-00528,salesreceipt_ticket,T2025-00528,2025-06-11,posted,CONT-224,Pedido Shopify #NS-1549,99.17,20.83,120.0
+HLD-TK-00529,salesreceipt_ticket,T2025-00529,2025-06-12,posted,CONT-403,Pedido Shopify #NS-1550,132.23,27.77,160.0
+HLD-RC-00051,creditnote,R2025-00051,2025-06-20,posted,CONT-403,Abono #NS-1550,-132.23,-27.77,-160.0
+HLD-TK-00530,salesreceipt_ticket,T2025-00530,2025-06-12,posted,CONT-104,Pedido Shopify #NS-1551,132.23,27.77,160.0
+HLD-TK-00531,salesreceipt_ticket,T2025-00531,2025-06-12,posted,CONT-404,Pedido Shopify #NS-1552,95.04,19.96,115.0
+HLD-TK-00532,salesreceipt_ticket,T2025-00532,2025-06-12,posted,CONT-270,Pedido Shopify #NS-1553,86.78,18.22,105.0
+HLD-TK-00533,salesreceipt_ticket,T2025-00533,2025-06-13,posted,CONT-226,Pedido Shopify #NS-1554,132.23,27.77,160.0
+HLD-TK-00534,salesreceipt_ticket,T2025-00534,2025-06-13,posted,CONT-405,Pedido Shopify #NS-1555,181.82,38.18,220.0
+HLD-TK-00535,salesreceipt_ticket,T2025-00535,2025-06-13,posted,CONT-406,Pedido Shopify #NS-1556,132.23,27.77,160.0
+HLD-TK-00536,salesreceipt_ticket,T2025-00536,2025-06-14,posted,CONT-407,Pedido Shopify #NS-1557,107.44,22.56,130.0
+HLD-TK-00537,salesreceipt_ticket,T2025-00537,2025-06-14,posted,CONT-382,Pedido Shopify #NS-1558,95.04,19.96,115.0
+HLD-TK-00538,salesreceipt_ticket,T2025-00538,2025-06-14,posted,CONT-229,Pedido Shopify #NS-1559,107.44,22.56,130.0
+HLD-TK-00539,salesreceipt_ticket,T2025-00539,2025-06-14,posted,CONT-408,Pedido Shopify #NS-1560,95.04,19.96,115.0
+HLD-TK-00540,salesreceipt_ticket,T2025-00540,2025-06-14,posted,CONT-286,Pedido Shopify #NS-1561,107.44,22.56,130.0
+HLD-TK-00541,salesreceipt_ticket,T2025-00541,2025-06-15,posted,CONT-409,Pedido Shopify #NS-1562,95.04,19.96,115.0
+HLD-TK-00542,salesreceipt_ticket,T2025-00542,2025-06-16,posted,CONT-410,Pedido Shopify #NS-1563,132.23,27.77,160.0
+HLD-RC-00052,creditnote,R2025-00052,2025-06-24,posted,CONT-410,Abono #NS-1563,-132.23,-27.77,-160.0
+HLD-TK-00543,salesreceipt_ticket,T2025-00543,2025-06-17,posted,CONT-11,Pedido Shopify #NS-1564,95.04,19.96,115.0
+HLD-TK-00544,salesreceipt_ticket,T2025-00544,2025-06-17,posted,CONT-411,Pedido Shopify #NS-1565,99.17,20.83,120.0
+HLD-TK-00545,salesreceipt_ticket,T2025-00545,2025-06-18,posted,CONT-412,Pedido Shopify #NS-1566,107.44,22.56,130.0
+HLD-TK-00546,salesreceipt_ticket,T2025-00546,2025-06-18,posted,CONT-57,Pedido Shopify #NS-1567,95.04,19.96,115.0
+HLD-TK-00547,salesreceipt_ticket,T2025-00547,2025-06-18,posted,CONT-413,Pedido Shopify #NS-1568,95.04,19.96,115.0
+HLD-TK-00548,salesreceipt_ticket,T2025-00548,2025-06-19,posted,CONT-33,Pedido Shopify #NS-1569,181.82,38.18,220.0
+HLD-RC-00053,creditnote,R2025-00053,2025-07-05,posted,CONT-33,Abono #NS-1569,-181.82,-38.18,-220.0
+HLD-TK-00549,salesreceipt_ticket,T2025-00549,2025-06-19,posted,CONT-76,Pedido Shopify #NS-1570,95.04,19.96,115.0
+HLD-TK-00550,salesreceipt_ticket,T2025-00550,2025-06-19,posted,CONT-414,Pedido Shopify #NS-1571,132.23,27.77,160.0
+HLD-TK-00551,salesreceipt_ticket,T2025-00551,2025-06-19,posted,CONT-415,Pedido Shopify #NS-1572,107.44,22.56,130.0
+HLD-TK-00552,salesreceipt_ticket,T2025-00552,2025-06-20,posted,CONT-416,Pedido Shopify #NS-1573,107.44,22.56,130.0
+HLD-TK-00553,salesreceipt_ticket,T2025-00553,2025-06-20,posted,CONT-417,Pedido Shopify #NS-1574,86.78,18.22,105.0
+HLD-TK-00554,salesreceipt_ticket,T2025-00554,2025-06-20,posted,CONT-418,Pedido Shopify #NS-1575,95.04,19.96,115.0
+HLD-TK-00555,salesreceipt_ticket,T2025-00555,2025-06-20,posted,CONT-278,Pedido Shopify #NS-1577,95.04,19.96,115.0
+HLD-TK-00556,salesreceipt_ticket,T2025-00556,2025-06-21,posted,CONT-16,Pedido Shopify #NS-1578,95.04,19.96,115.0
+HLD-RC-00054,creditnote,R2025-00054,2025-07-03,posted,CONT-16,Abono #NS-1578,-95.04,-19.96,-115.0
+HLD-TK-00557,salesreceipt_ticket,T2025-00557,2025-06-21,posted,CONT-420,Pedido Shopify #NS-1579,107.44,22.56,130.0
+HLD-TK-00558,salesreceipt_ticket,T2025-00558,2025-06-22,posted,CONT-421,Pedido Shopify #NS-1581,132.23,27.77,160.0
+HLD-TK-00559,salesreceipt_ticket,T2025-00559,2025-06-22,posted,CONT-422,Pedido Shopify #NS-1582,132.23,27.77,160.0
+HLD-TK-00560,salesreceipt_ticket,T2025-00560,2025-06-22,posted,CONT-154,Pedido Shopify #NS-1583,107.44,22.56,130.0
+HLD-TK-00561,salesreceipt_ticket,T2025-00561,2025-06-22,posted,CONT-423,Pedido Shopify #NS-1584,181.82,38.18,220.0
+HLD-RC-00055,creditnote,R2025-00055,2025-07-07,posted,CONT-423,Abono #NS-1584,-181.82,-38.18,-220.0
+HLD-TK-00562,salesreceipt_ticket,T2025-00562,2025-06-22,posted,CONT-191,Pedido Shopify #NS-1585,132.23,27.77,160.0
+HLD-TK-00563,salesreceipt_ticket,T2025-00563,2025-06-23,posted,CONT-212,Pedido Shopify #NS-1586,107.44,22.56,130.0
+HLD-TK-00564,salesreceipt_ticket,T2025-00564,2025-06-23,posted,CONT-57,Pedido Shopify #NS-1587,107.44,22.56,130.0
+HLD-TK-00565,salesreceipt_ticket,T2025-00565,2025-06-23,posted,CONT-424,Pedido Shopify #NS-1588,107.44,22.56,130.0
+HLD-TK-00566,salesreceipt_ticket,T2025-00566,2025-06-24,posted,CONT-426,Pedido Shopify #NS-1590,95.04,19.96,115.0
+HLD-TK-00567,salesreceipt_ticket,T2025-00567,2025-06-24,posted,CONT-427,Pedido Shopify #NS-1591,86.78,18.22,105.0
+HLD-RC-00056,creditnote,R2025-00056,2025-07-14,posted,CONT-427,Abono #NS-1591,-86.78,-18.22,-105.0
+HLD-TK-00568,salesreceipt_ticket,T2025-00568,2025-06-24,posted,CONT-428,Pedido Shopify #NS-1592,107.44,22.56,130.0
+HLD-TK-00569,salesreceipt_ticket,T2025-00569,2025-06-25,posted,CONT-429,Pedido Shopify #NS-1593,95.04,19.96,115.0
+HLD-TK-00570,salesreceipt_ticket,T2025-00570,2025-06-25,posted,CONT-144,Pedido Shopify #NS-1594,86.78,18.22,105.0
+HLD-RC-00057,creditnote,R2025-00057,2025-07-13,posted,CONT-144,Abono #NS-1594,-86.78,-18.22,-105.0
+HLD-TK-00571,salesreceipt_ticket,T2025-00571,2025-06-26,posted,CONT-430,Pedido Shopify #NS-1595,95.04,19.96,115.0
+HLD-TK-00572,salesreceipt_ticket,T2025-00572,2025-06-26,posted,CONT-431,Pedido Shopify #NS-1596,107.44,22.56,130.0
+HLD-TK-00573,salesreceipt_ticket,T2025-00573,2025-06-26,posted,CONT-113,Pedido Shopify #NS-1597,99.17,20.83,120.0
+HLD-RC-00058,creditnote,R2025-00058,2025-07-04,posted,CONT-113,Abono #NS-1597,-99.17,-20.83,-120.0
+HLD-TK-00574,salesreceipt_ticket,T2025-00574,2025-06-26,posted,CONT-432,Pedido Shopify #NS-1598,107.44,22.56,130.0
+HLD-TK-00575,salesreceipt_ticket,T2025-00575,2025-06-26,posted,CONT-433,Pedido Shopify #NS-1599,107.44,22.56,130.0
+HLD-TK-00576,salesreceipt_ticket,T2025-00576,2025-06-26,posted,CONT-434,Pedido Shopify #NS-1600,95.04,19.96,115.0
+HLD-TK-00577,salesreceipt_ticket,T2025-00577,2025-06-26,posted,CONT-435,Pedido Shopify #NS-1601,107.44,22.56,130.0
+HLD-TK-00578,salesreceipt_ticket,T2025-00578,2025-06-27,posted,CONT-436,Pedido Shopify #NS-1602,95.04,19.96,115.0
+HLD-TK-00579,salesreceipt_ticket,T2025-00579,2025-06-27,posted,CONT-437,Pedido Shopify #NS-1603,181.82,38.18,220.0
+HLD-TK-00580,salesreceipt_ticket,T2025-00580,2025-06-27,posted,CONT-438,Pedido Shopify #NS-1604,86.78,18.22,105.0
+HLD-TK-00581,salesreceipt_ticket,T2025-00581,2025-06-27,posted,CONT-45,Pedido Shopify #NS-1605,107.44,22.56,130.0
+HLD-TK-00582,salesreceipt_ticket,T2025-00582,2025-06-27,posted,CONT-439,Pedido Shopify #NS-1606,95.04,19.96,115.0
+HLD-TK-00583,salesreceipt_ticket,T2025-00583,2025-06-29,posted,CONT-440,Pedido Shopify #NS-1607,95.04,19.96,115.0
+HLD-TK-00584,salesreceipt_ticket,T2025-00584,2025-06-29,posted,CONT-441,Pedido Shopify #NS-1608,95.04,19.96,115.0
+HLD-TK-00585,salesreceipt_ticket,T2025-00585,2025-06-30,posted,CONT-442,Pedido Shopify #NS-1609,132.23,27.77,160.0
+HLD-TK-00586,salesreceipt_ticket,T2025-00586,2025-07-01,posted,CONT-443,Pedido Shopify #NS-1610,181.82,38.18,220.0
+HLD-TK-00587,salesreceipt_ticket,T2025-00587,2025-07-01,posted,CONT-444,Pedido Shopify #NS-1611,95.04,19.96,115.0
+HLD-RC-00059,creditnote,R2025-00059,2025-07-15,posted,CONT-444,Abono #NS-1611,-95.04,-19.96,-115.0
+HLD-TK-00588,salesreceipt_ticket,T2025-00588,2025-07-01,posted,CONT-10,Pedido Shopify #NS-1612,132.23,27.77,160.0
+HLD-TK-00589,salesreceipt_ticket,T2025-00589,2025-07-01,posted,CONT-323,Pedido Shopify #NS-1613,132.23,27.77,160.0
+HLD-TK-00590,salesreceipt_ticket,T2025-00590,2025-07-01,posted,CONT-445,Pedido Shopify #NS-1614,86.78,18.22,105.0
+HLD-TK-00591,salesreceipt_ticket,T2025-00591,2025-07-02,posted,CONT-446,Pedido Shopify #NS-1615,107.44,22.56,130.0
+HLD-TK-00592,salesreceipt_ticket,T2025-00592,2025-07-03,posted,CONT-447,Pedido Shopify #NS-1616,107.44,22.56,130.0
+HLD-TK-00593,salesreceipt_ticket,T2025-00593,2025-07-03,posted,CONT-448,Pedido Shopify #NS-1617,144.63,30.37,175.0
+HLD-TK-00594,salesreceipt_ticket,T2025-00594,2025-07-03,posted,CONT-449,Pedido Shopify #NS-1618,95.04,19.96,115.0
+HLD-TK-00595,salesreceipt_ticket,T2025-00595,2025-07-03,posted,CONT-130,Pedido Shopify #NS-1619,95.04,19.96,115.0
+HLD-RC-00060,creditnote,R2025-00060,2025-07-16,posted,CONT-130,Abono #NS-1619,-95.04,-19.96,-115.0
+HLD-TK-00596,salesreceipt_ticket,T2025-00596,2025-07-03,posted,CONT-450,Pedido Shopify #NS-1620,107.44,22.56,130.0
+HLD-RC-00061,creditnote,R2025-00061,2025-07-09,posted,CONT-450,Abono #NS-1620,-107.44,-22.56,-130.0
+HLD-TK-00597,salesreceipt_ticket,T2025-00597,2025-07-04,posted,CONT-451,Pedido Shopify #NS-1621,95.04,19.96,115.0
+HLD-TK-00598,salesreceipt_ticket,T2025-00598,2025-07-04,posted,CONT-30,Pedido Shopify #NS-1622,95.04,19.96,115.0
+HLD-TK-00599,salesreceipt_ticket,T2025-00599,2025-07-04,posted,CONT-452,Pedido Shopify #NS-1623,95.04,19.96,115.0
+HLD-TK-00600,salesreceipt_ticket,T2025-00600,2025-07-05,posted,CONT-86,Pedido Shopify #NS-1624,181.82,38.18,220.0
+HLD-TK-00601,salesreceipt_ticket,T2025-00601,2025-07-05,posted,CONT-453,Pedido Shopify #NS-1625,107.44,22.56,130.0
+HLD-RC-00062,creditnote,R2025-00062,2025-07-13,posted,CONT-453,Abono #NS-1625,-107.44,-22.56,-130.0
+HLD-TK-00602,salesreceipt_ticket,T2025-00602,2025-07-05,posted,CONT-454,Pedido Shopify #NS-1626,107.44,22.56,130.0
+HLD-TK-00603,salesreceipt_ticket,T2025-00603,2025-07-06,posted,CONT-455,Pedido Shopify #NS-1627,107.44,22.56,130.0
+HLD-TK-00604,salesreceipt_ticket,T2025-00604,2025-07-06,posted,CONT-456,Pedido Shopify #NS-1628,95.04,19.96,115.0
+HLD-TK-00605,salesreceipt_ticket,T2025-00605,2025-07-06,posted,CONT-457,Pedido Shopify #NS-1629,95.04,19.96,115.0
+HLD-TK-00606,salesreceipt_ticket,T2025-00606,2025-07-07,posted,CONT-459,Pedido Shopify #NS-1631,107.44,22.56,130.0
+HLD-TK-00607,salesreceipt_ticket,T2025-00607,2025-07-07,posted,CONT-460,Pedido Shopify #NS-1632,107.44,22.56,130.0
+HLD-TK-00608,salesreceipt_ticket,T2025-00608,2025-07-07,posted,CONT-461,Pedido Shopify #NS-1633,107.44,22.56,130.0
+HLD-TK-00609,salesreceipt_ticket,T2025-00609,2025-07-07,posted,CONT-462,Pedido Shopify #NS-1634,86.78,18.22,105.0
+HLD-TK-00610,salesreceipt_ticket,T2025-00610,2025-07-08,posted,CONT-463,Pedido Shopify #NS-1635,95.04,19.96,115.0
+HLD-RC-00063,creditnote,R2025-00063,2025-07-24,posted,CONT-463,Abono #NS-1635,-95.04,-19.96,-115.0
+HLD-TK-00611,salesreceipt_ticket,T2025-00611,2025-07-08,posted,CONT-464,Pedido Shopify #NS-1636,107.44,22.56,130.0
+HLD-TK-00612,salesreceipt_ticket,T2025-00612,2025-07-09,posted,CONT-417,Pedido Shopify #NS-1637,181.82,38.18,220.0
+HLD-TK-00613,salesreceipt_ticket,T2025-00613,2025-07-09,posted,CONT-319,Pedido Shopify #NS-1638,107.44,22.56,130.0
+HLD-TK-00614,salesreceipt_ticket,T2025-00614,2025-07-09,posted,CONT-392,Pedido Shopify #NS-1639,99.17,20.83,120.0
+HLD-RC-00064,creditnote,R2025-00064,2025-07-25,posted,CONT-392,Abono #NS-1639,-99.17,-20.83,-120.0
+HLD-TK-00615,salesreceipt_ticket,T2025-00615,2025-07-09,posted,CONT-465,Pedido Shopify #NS-1640,95.04,19.96,115.0
+HLD-RC-00065,creditnote,R2025-00065,2025-07-27,posted,CONT-465,Abono #NS-1640,-95.04,-19.96,-115.0
+HLD-TK-00616,salesreceipt_ticket,T2025-00616,2025-07-11,posted,CONT-466,Pedido Shopify #NS-1642,107.44,22.56,130.0
+HLD-TK-00617,salesreceipt_ticket,T2025-00617,2025-07-11,posted,CONT-467,Pedido Shopify #NS-1643,132.23,27.77,160.0
+HLD-TK-00618,salesreceipt_ticket,T2025-00618,2025-07-11,posted,CONT-468,Pedido Shopify #NS-1644,95.04,19.96,115.0
+HLD-TK-00619,salesreceipt_ticket,T2025-00619,2025-07-13,posted,CONT-408,Pedido Shopify #NS-1645,95.04,19.96,115.0
+HLD-TK-00620,salesreceipt_ticket,T2025-00620,2025-07-13,posted,CONT-469,Pedido Shopify #NS-1646,107.44,22.56,130.0
+HLD-TK-00621,salesreceipt_ticket,T2025-00621,2025-07-13,posted,CONT-470,Pedido Shopify #NS-1647,181.82,38.18,220.0
+HLD-TK-00622,salesreceipt_ticket,T2025-00622,2025-07-13,posted,CONT-471,Pedido Shopify #NS-1648,95.04,19.96,115.0
+HLD-TK-00623,salesreceipt_ticket,T2025-00623,2025-07-14,posted,CONT-472,Pedido Shopify #NS-1649,95.04,19.96,115.0
+HLD-TK-00624,salesreceipt_ticket,T2025-00624,2025-07-15,posted,CONT-473,Pedido Shopify #NS-1650,107.44,22.56,130.0
+HLD-TK-00625,salesreceipt_ticket,T2025-00625,2025-07-15,posted,CONT-474,Pedido Shopify #NS-1651,107.44,22.56,130.0
+HLD-TK-00626,salesreceipt_ticket,T2025-00626,2025-07-15,posted,CONT-462,Pedido Shopify #NS-1652,107.44,22.56,130.0
+HLD-RC-00066,creditnote,R2025-00066,2025-07-23,posted,CONT-462,Abono #NS-1652,-107.44,-22.56,-130.0
+HLD-TK-00627,salesreceipt_ticket,T2025-00627,2025-07-15,posted,CONT-475,Pedido Shopify #NS-1653,107.44,22.56,130.0
+HLD-TK-00628,salesreceipt_ticket,T2025-00628,2025-07-16,posted,CONT-476,Pedido Shopify #NS-1654,95.04,19.96,115.0
+HLD-TK-00629,salesreceipt_ticket,T2025-00629,2025-07-16,posted,CONT-477,Pedido Shopify #NS-1655,107.44,22.56,130.0
+HLD-TK-00630,salesreceipt_ticket,T2025-00630,2025-07-16,posted,CONT-478,Pedido Shopify #NS-1656,86.78,18.22,105.0
+HLD-RC-00067,creditnote,R2025-00067,2025-08-05,posted,CONT-478,Abono #NS-1656,-86.78,-18.22,-105.0
+HLD-TK-00631,salesreceipt_ticket,T2025-00631,2025-07-16,posted,CONT-479,Pedido Shopify #NS-1657,95.04,19.96,115.0
+HLD-TK-00632,salesreceipt_ticket,T2025-00632,2025-07-16,posted,CONT-480,Pedido Shopify #NS-1658,95.04,19.96,115.0
+HLD-TK-00633,salesreceipt_ticket,T2025-00633,2025-07-17,posted,CONT-481,Pedido Shopify #NS-1659,95.04,19.96,115.0
+HLD-TK-00634,salesreceipt_ticket,T2025-00634,2025-07-17,posted,CONT-482,Pedido Shopify #NS-1660,95.04,19.96,115.0
+HLD-RC-00068,creditnote,R2025-00068,2025-07-24,posted,CONT-482,Abono #NS-1660,-95.04,-19.96,-115.0
+HLD-TK-00635,salesreceipt_ticket,T2025-00635,2025-07-17,posted,CONT-483,Pedido Shopify #NS-1661,132.23,27.77,160.0
+HLD-TK-00636,salesreceipt_ticket,T2025-00636,2025-07-17,posted,CONT-484,Pedido Shopify #NS-1662,95.04,19.96,115.0
+HLD-TK-00637,salesreceipt_ticket,T2025-00637,2025-07-18,posted,CONT-131,Pedido Shopify #NS-1663,107.44,22.56,130.0
+HLD-TK-00638,salesreceipt_ticket,T2025-00638,2025-07-18,posted,CONT-485,Pedido Shopify #NS-1664,107.44,22.56,130.0
+HLD-TK-00639,salesreceipt_ticket,T2025-00639,2025-07-18,posted,CONT-486,Pedido Shopify #NS-1665,86.78,18.22,105.0
+HLD-TK-00640,salesreceipt_ticket,T2025-00640,2025-07-19,posted,CONT-487,Pedido Shopify #NS-1666,107.44,22.56,130.0
+HLD-TK-00641,salesreceipt_ticket,T2025-00641,2025-07-19,posted,CONT-488,Pedido Shopify #NS-1667,95.04,19.96,115.0
+HLD-TK-00642,salesreceipt_ticket,T2025-00642,2025-07-20,posted,CONT-456,Pedido Shopify #NS-1668,181.82,38.18,220.0
+HLD-TK-00643,salesreceipt_ticket,T2025-00643,2025-07-20,posted,CONT-490,Pedido Shopify #NS-1670,95.04,19.96,115.0
+HLD-TK-00644,salesreceipt_ticket,T2025-00644,2025-07-20,posted,CONT-429,Pedido Shopify #NS-1671,132.23,27.77,160.0
+HLD-TK-00645,salesreceipt_ticket,T2025-00645,2025-07-21,posted,CONT-491,Pedido Shopify #NS-1672,86.78,18.22,105.0
+HLD-RC-00069,creditnote,R2025-00069,2025-07-26,posted,CONT-491,Abono #NS-1672,-86.78,-18.22,-105.0
+HLD-TK-00646,salesreceipt_ticket,T2025-00646,2025-07-21,posted,CONT-492,Pedido Shopify #NS-1673,99.17,20.83,120.0
+HLD-TK-00647,salesreceipt_ticket,T2025-00647,2025-07-22,posted,CONT-259,Pedido Shopify #NS-1674,132.23,27.77,160.0
+HLD-TK-00648,salesreceipt_ticket,T2025-00648,2025-07-22,posted,CONT-494,Pedido Shopify #NS-1676,99.17,20.83,120.0
+HLD-TK-00649,salesreceipt_ticket,T2025-00649,2025-07-23,posted,CONT-495,Pedido Shopify #NS-1677,132.23,27.77,160.0
+HLD-TK-00650,salesreceipt_ticket,T2025-00650,2025-07-23,posted,CONT-496,Pedido Shopify #NS-1678,95.04,19.96,115.0
+HLD-TK-00651,salesreceipt_ticket,T2025-00651,2025-07-23,posted,CONT-497,Pedido Shopify #NS-1679,95.04,19.96,115.0
+HLD-TK-00652,salesreceipt_ticket,T2025-00652,2025-07-23,posted,CONT-498,Pedido Shopify #NS-1680,95.04,19.96,115.0
+HLD-RC-00070,creditnote,R2025-00070,2025-08-07,posted,CONT-498,Abono #NS-1680,-95.04,-19.96,-115.0
+HLD-TK-00653,salesreceipt_ticket,T2025-00653,2025-07-24,posted,CONT-499,Pedido Shopify #NS-1681,132.23,27.77,160.0
+HLD-TK-00654,salesreceipt_ticket,T2025-00654,2025-07-24,posted,CONT-73,Pedido Shopify #NS-1682,107.44,22.56,130.0
+HLD-TK-00655,salesreceipt_ticket,T2025-00655,2025-07-24,posted,CONT-114,Pedido Shopify #NS-1683,107.44,22.56,130.0
+HLD-TK-00656,salesreceipt_ticket,T2025-00656,2025-07-25,posted,CONT-500,Pedido Shopify #NS-1684,107.44,22.56,130.0
+HLD-TK-00657,salesreceipt_ticket,T2025-00657,2025-07-25,posted,CONT-501,Pedido Shopify #NS-1685,107.44,22.56,130.0
+HLD-TK-00658,salesreceipt_ticket,T2025-00658,2025-07-25,posted,CONT-502,Pedido Shopify #NS-1686,132.23,27.77,160.0
+HLD-TK-00659,salesreceipt_ticket,T2025-00659,2025-07-25,posted,CONT-503,Pedido Shopify #NS-1687,95.04,19.96,115.0
+HLD-TK-00660,salesreceipt_ticket,T2025-00660,2025-07-26,posted,CONT-504,Pedido Shopify #NS-1688,86.78,18.22,105.0
+HLD-TK-00661,salesreceipt_ticket,T2025-00661,2025-07-26,posted,CONT-505,Pedido Shopify #NS-1689,107.44,22.56,130.0
+HLD-TK-00662,salesreceipt_ticket,T2025-00662,2025-07-26,posted,CONT-506,Pedido Shopify #NS-1690,181.82,38.18,220.0
+HLD-TK-00663,salesreceipt_ticket,T2025-00663,2025-07-26,posted,CONT-507,Pedido Shopify #NS-1691,95.04,19.96,115.0
+HLD-TK-00664,salesreceipt_ticket,T2025-00664,2025-07-27,posted,CONT-269,Pedido Shopify #NS-1692,107.44,22.56,130.0
+HLD-TK-00665,salesreceipt_ticket,T2025-00665,2025-07-29,posted,CONT-508,Pedido Shopify #NS-1693,107.44,22.56,130.0
+HLD-TK-00666,salesreceipt_ticket,T2025-00666,2025-07-29,posted,CONT-509,Pedido Shopify #NS-1694,107.44,22.56,130.0
+HLD-TK-00667,salesreceipt_ticket,T2025-00667,2025-07-29,posted,CONT-510,Pedido Shopify #NS-1695,95.04,19.96,115.0
+HLD-TK-00668,salesreceipt_ticket,T2025-00668,2025-07-29,posted,CONT-511,Pedido Shopify #NS-1696,95.04,19.96,115.0
+HLD-TK-00669,salesreceipt_ticket,T2025-00669,2025-07-30,posted,CONT-512,Pedido Shopify #NS-1697,107.44,22.56,130.0
+HLD-TK-00670,salesreceipt_ticket,T2025-00670,2025-07-30,posted,CONT-513,Pedido Shopify #NS-1698,107.44,22.56,130.0
+HLD-TK-00671,salesreceipt_ticket,T2025-00671,2025-07-31,posted,CONT-514,Pedido Shopify #NS-1699,95.04,19.96,115.0
+HLD-RC-00071,creditnote,R2025-00071,2025-08-06,posted,CONT-514,Abono #NS-1699,-95.04,-19.96,-115.0
+HLD-TK-00672,salesreceipt_ticket,T2025-00672,2025-07-31,posted,CONT-515,Pedido Shopify #NS-1700,132.23,27.77,160.0
+HLD-TK-00673,salesreceipt_ticket,T2025-00673,2025-08-01,posted,CONT-516,Pedido Shopify #NS-1701,107.44,22.56,130.0
+HLD-TK-00674,salesreceipt_ticket,T2025-00674,2025-08-01,posted,CONT-517,Pedido Shopify #NS-1702,95.04,19.96,115.0
+HLD-TK-00675,salesreceipt_ticket,T2025-00675,2025-08-01,posted,CONT-389,Pedido Shopify #NS-1703,107.44,22.56,130.0
+HLD-TK-00676,salesreceipt_ticket,T2025-00676,2025-08-02,posted,CONT-518,Pedido Shopify #NS-1704,95.04,19.96,115.0
+HLD-TK-00677,salesreceipt_ticket,T2025-00677,2025-08-02,posted,CONT-115,Pedido Shopify #NS-1705,132.23,27.77,160.0
+HLD-TK-00678,salesreceipt_ticket,T2025-00678,2025-08-04,posted,CONT-461,Pedido Shopify #NS-1706,144.63,30.37,175.0
+HLD-TK-00679,salesreceipt_ticket,T2025-00679,2025-08-04,posted,CONT-519,Pedido Shopify #NS-1707,95.04,19.96,115.0
+HLD-TK-00680,salesreceipt_ticket,T2025-00680,2025-08-05,posted,CONT-520,Pedido Shopify #NS-1708,107.44,22.56,130.0
+HLD-TK-00681,salesreceipt_ticket,T2025-00681,2025-08-05,posted,CONT-521,Pedido Shopify #NS-1709,107.44,22.56,130.0
+HLD-TK-00682,salesreceipt_ticket,T2025-00682,2025-08-05,posted,CONT-522,Pedido Shopify #NS-1710,107.44,22.56,130.0
+HLD-RC-00072,creditnote,R2025-00072,2025-08-18,posted,CONT-522,Abono #NS-1710,-107.44,-22.56,-130.0
+HLD-TK-00683,salesreceipt_ticket,T2025-00683,2025-08-07,posted,CONT-523,Pedido Shopify #NS-1711,107.44,22.56,130.0
+HLD-TK-00684,salesreceipt_ticket,T2025-00684,2025-08-07,posted,CONT-524,Pedido Shopify #NS-1712,95.04,19.96,115.0
+HLD-TK-00685,salesreceipt_ticket,T2025-00685,2025-08-08,posted,CONT-525,Pedido Shopify #NS-1713,95.04,19.96,115.0
+HLD-TK-00686,salesreceipt_ticket,T2025-00686,2025-08-10,posted,CONT-526,Pedido Shopify #NS-1714,107.44,22.56,130.0
+HLD-TK-00687,salesreceipt_ticket,T2025-00687,2025-08-10,posted,CONT-527,Pedido Shopify #NS-1715,107.44,22.56,130.0
+HLD-TK-00688,salesreceipt_ticket,T2025-00688,2025-08-10,posted,CONT-428,Pedido Shopify #NS-1716,107.44,22.56,130.0
+HLD-TK-00689,salesreceipt_ticket,T2025-00689,2025-08-11,posted,CONT-528,Pedido Shopify #NS-1717,132.23,27.77,160.0
+HLD-RC-00073,creditnote,R2025-00073,2025-08-31,posted,CONT-528,Abono #NS-1717,-132.23,-27.77,-160.0
+HLD-TK-00690,salesreceipt_ticket,T2025-00690,2025-08-11,posted,CONT-329,Pedido Shopify #NS-1718,132.23,27.77,160.0
+HLD-TK-00691,salesreceipt_ticket,T2025-00691,2025-08-11,posted,CONT-529,Pedido Shopify #NS-1719,181.82,38.18,220.0
+HLD-TK-00692,salesreceipt_ticket,T2025-00692,2025-08-11,posted,CONT-530,Pedido Shopify #NS-1720,86.78,18.22,105.0
+HLD-RC-00074,creditnote,R2025-00074,2025-08-30,posted,CONT-530,Abono #NS-1720,-86.78,-18.22,-105.0
+HLD-TK-00693,salesreceipt_ticket,T2025-00693,2025-08-11,posted,CONT-202,Pedido Shopify #NS-1721,107.44,22.56,130.0
+HLD-TK-00694,salesreceipt_ticket,T2025-00694,2025-08-11,posted,CONT-531,Pedido Shopify #NS-1722,132.23,27.77,160.0
+HLD-TK-00695,salesreceipt_ticket,T2025-00695,2025-08-11,posted,CONT-532,Pedido Shopify #NS-1723,107.44,22.56,130.0
+HLD-RC-00075,creditnote,R2025-00075,2025-08-23,posted,CONT-532,Abono #NS-1723,-107.44,-22.56,-130.0
+HLD-TK-00696,salesreceipt_ticket,T2025-00696,2025-08-11,posted,CONT-352,Pedido Shopify #NS-1724,107.44,22.56,130.0
+HLD-TK-00697,salesreceipt_ticket,T2025-00697,2025-08-12,posted,CONT-533,Pedido Shopify #NS-1725,95.04,19.96,115.0
+HLD-TK-00698,salesreceipt_ticket,T2025-00698,2025-08-12,posted,CONT-431,Pedido Shopify #NS-1726,95.04,19.96,115.0
+HLD-TK-00699,salesreceipt_ticket,T2025-00699,2025-08-13,posted,CONT-534,Pedido Shopify #NS-1727,132.23,27.77,160.0
+HLD-TK-00700,salesreceipt_ticket,T2025-00700,2025-08-13,posted,CONT-535,Pedido Shopify #NS-1728,132.23,27.77,160.0
+HLD-TK-00701,salesreceipt_ticket,T2025-00701,2025-08-14,posted,CONT-87,Pedido Shopify #NS-1729,132.23,27.77,160.0
+HLD-TK-00702,salesreceipt_ticket,T2025-00702,2025-08-14,posted,CONT-26,Pedido Shopify #NS-1730,107.44,22.56,130.0
+HLD-TK-00703,salesreceipt_ticket,T2025-00703,2025-08-14,posted,CONT-536,Pedido Shopify #NS-1731,95.04,19.96,115.0
+HLD-TK-00704,salesreceipt_ticket,T2025-00704,2025-08-14,posted,CONT-537,Pedido Shopify #NS-1732,95.04,19.96,115.0
+HLD-TK-00705,salesreceipt_ticket,T2025-00705,2025-08-15,posted,CONT-346,Pedido Shopify #NS-1733,144.63,30.37,175.0
+HLD-TK-00706,salesreceipt_ticket,T2025-00706,2025-08-15,posted,CONT-538,Pedido Shopify #NS-1734,107.44,22.56,130.0
+HLD-TK-00707,salesreceipt_ticket,T2025-00707,2025-08-16,posted,CONT-539,Pedido Shopify #NS-1735,107.44,22.56,130.0
+HLD-RC-00076,creditnote,R2025-00076,2025-08-21,posted,CONT-539,Abono #NS-1735,-107.44,-22.56,-130.0
+HLD-TK-00708,salesreceipt_ticket,T2025-00708,2025-08-16,posted,CONT-540,Pedido Shopify #NS-1736,107.44,22.56,130.0
+HLD-TK-00709,salesreceipt_ticket,T2025-00709,2025-08-16,posted,CONT-510,Pedido Shopify #NS-1737,99.17,20.83,120.0
+HLD-TK-00710,salesreceipt_ticket,T2025-00710,2025-08-16,posted,CONT-541,Pedido Shopify #NS-1738,95.04,19.96,115.0
+HLD-TK-00711,salesreceipt_ticket,T2025-00711,2025-08-17,posted,CONT-542,Pedido Shopify #NS-1739,95.04,19.96,115.0
+HLD-RC-00077,creditnote,R2025-00077,2025-08-29,posted,CONT-542,Abono #NS-1739,-95.04,-19.96,-115.0
+HLD-TK-00712,salesreceipt_ticket,T2025-00712,2025-08-18,posted,CONT-543,Pedido Shopify #NS-1740,95.04,19.96,115.0
+HLD-TK-00713,salesreceipt_ticket,T2025-00713,2025-08-19,posted,CONT-544,Pedido Shopify #NS-1741,95.04,19.96,115.0
+HLD-TK-00714,salesreceipt_ticket,T2025-00714,2025-08-19,posted,CONT-545,Pedido Shopify #NS-1742,107.44,22.56,130.0
+HLD-TK-00715,salesreceipt_ticket,T2025-00715,2025-08-20,posted,CONT-546,Pedido Shopify #NS-1743,95.04,19.96,115.0
+HLD-TK-00716,salesreceipt_ticket,T2025-00716,2025-08-20,posted,CONT-382,Pedido Shopify #NS-1744,132.23,27.77,160.0
+HLD-TK-00717,salesreceipt_ticket,T2025-00717,2025-08-21,posted,CONT-547,Pedido Shopify #NS-1745,86.78,18.22,105.0
+HLD-TK-00718,salesreceipt_ticket,T2025-00718,2025-08-21,posted,CONT-96,Pedido Shopify #NS-1746,95.04,19.96,115.0
+HLD-RC-00078,creditnote,R2025-00078,2025-09-06,posted,CONT-96,Abono #NS-1746,-95.04,-19.96,-115.0
+HLD-TK-00719,salesreceipt_ticket,T2025-00719,2025-08-21,posted,CONT-382,Pedido Shopify #NS-1747,95.04,19.96,115.0
+HLD-TK-00720,salesreceipt_ticket,T2025-00720,2025-08-22,posted,CONT-424,Pedido Shopify #NS-1748,86.78,18.22,105.0
+HLD-TK-00721,salesreceipt_ticket,T2025-00721,2025-08-22,posted,CONT-548,Pedido Shopify #NS-1749,107.44,22.56,130.0
+HLD-TK-00722,salesreceipt_ticket,T2025-00722,2025-08-22,posted,CONT-549,Pedido Shopify #NS-1750,181.82,38.18,220.0
+HLD-TK-00723,salesreceipt_ticket,T2025-00723,2025-08-23,posted,CONT-550,Pedido Shopify #NS-1751,144.63,30.37,175.0
+HLD-TK-00724,salesreceipt_ticket,T2025-00724,2025-08-23,posted,CONT-551,Pedido Shopify #NS-1752,107.44,22.56,130.0
+HLD-RC-00079,creditnote,R2025-00079,2025-09-13,posted,CONT-551,Abono #NS-1752,-107.44,-22.56,-130.0
+HLD-TK-00725,salesreceipt_ticket,T2025-00725,2025-08-23,posted,CONT-552,Pedido Shopify #NS-1753,107.44,22.56,130.0
+HLD-TK-00726,salesreceipt_ticket,T2025-00726,2025-08-23,posted,CONT-553,Pedido Shopify #NS-1754,181.82,38.18,220.0
+HLD-TK-00727,salesreceipt_ticket,T2025-00727,2025-08-23,posted,CONT-554,Pedido Shopify #NS-1755,132.23,27.77,160.0
+HLD-TK-00728,salesreceipt_ticket,T2025-00728,2025-08-24,posted,CONT-555,Pedido Shopify #NS-1756,107.44,22.56,130.0
+HLD-TK-00729,salesreceipt_ticket,T2025-00729,2025-08-24,posted,CONT-556,Pedido Shopify #NS-1757,95.04,19.96,115.0
+HLD-TK-00730,salesreceipt_ticket,T2025-00730,2025-08-24,posted,CONT-557,Pedido Shopify #NS-1758,107.44,22.56,130.0
+HLD-TK-00731,salesreceipt_ticket,T2025-00731,2025-08-24,posted,CONT-543,Pedido Shopify #NS-1759,95.04,19.96,115.0
+HLD-TK-00732,salesreceipt_ticket,T2025-00732,2025-08-24,posted,CONT-558,Pedido Shopify #NS-1760,99.17,20.83,120.0
+HLD-TK-00733,salesreceipt_ticket,T2025-00733,2025-08-24,posted,CONT-130,Pedido Shopify #NS-1761,181.82,38.18,220.0
+HLD-TK-00734,salesreceipt_ticket,T2025-00734,2025-08-26,posted,CONT-559,Pedido Shopify #NS-1762,86.78,18.22,105.0
+HLD-TK-00735,salesreceipt_ticket,T2025-00735,2025-08-27,posted,CONT-518,Pedido Shopify #NS-1763,99.17,20.83,120.0
+HLD-TK-00736,salesreceipt_ticket,T2025-00736,2025-08-28,posted,CONT-560,Pedido Shopify #NS-1764,107.44,22.56,130.0
+HLD-TK-00737,salesreceipt_ticket,T2025-00737,2025-08-28,posted,CONT-561,Pedido Shopify #NS-1765,132.23,27.77,160.0
+HLD-TK-00738,salesreceipt_ticket,T2025-00738,2025-08-28,posted,CONT-562,Pedido Shopify #NS-1766,107.44,22.56,130.0
+HLD-TK-00739,salesreceipt_ticket,T2025-00739,2025-08-30,posted,CONT-563,Pedido Shopify #NS-1767,95.04,19.96,115.0
+HLD-TK-00740,salesreceipt_ticket,T2025-00740,2025-08-30,posted,CONT-564,Pedido Shopify #NS-1768,132.23,27.77,160.0
+HLD-RC-00080,creditnote,R2025-00080,2025-09-17,posted,CONT-564,Abono #NS-1768,-132.23,-27.77,-160.0
+HLD-TK-00741,salesreceipt_ticket,T2025-00741,2025-08-31,posted,CONT-187,Pedido Shopify #NS-1769,181.82,38.18,220.0
+HLD-TK-00742,salesreceipt_ticket,T2025-00742,2025-08-31,posted,CONT-565,Pedido Shopify #NS-1770,132.23,27.77,160.0
+HLD-TK-00743,salesreceipt_ticket,T2025-00743,2025-09-01,posted,CONT-566,Pedido Shopify #NS-1771,107.44,22.56,130.0
+HLD-TK-00744,salesreceipt_ticket,T2025-00744,2025-09-01,posted,CONT-567,Pedido Shopify #NS-1772,181.82,38.18,220.0
+HLD-TK-00745,salesreceipt_ticket,T2025-00745,2025-09-01,posted,CONT-568,Pedido Shopify #NS-1773,95.04,19.96,115.0
+HLD-TK-00746,salesreceipt_ticket,T2025-00746,2025-09-01,posted,CONT-569,Pedido Shopify #NS-1774,107.44,22.56,130.0
+HLD-TK-00747,salesreceipt_ticket,T2025-00747,2025-09-02,posted,CONT-544,Pedido Shopify #NS-1775,107.44,22.56,130.0
+HLD-TK-00748,salesreceipt_ticket,T2025-00748,2025-09-02,posted,CONT-570,Pedido Shopify #NS-1776,95.04,19.96,115.0
+HLD-TK-00749,salesreceipt_ticket,T2025-00749,2025-09-02,posted,CONT-571,Pedido Shopify #NS-1777,107.44,22.56,130.0
+HLD-TK-00750,salesreceipt_ticket,T2025-00750,2025-09-02,posted,CONT-572,Pedido Shopify #NS-1778,95.04,19.96,115.0
+HLD-TK-00751,salesreceipt_ticket,T2025-00751,2025-09-03,posted,CONT-574,Pedido Shopify #NS-1780,144.63,30.37,175.0
+HLD-TK-00752,salesreceipt_ticket,T2025-00752,2025-09-03,posted,CONT-575,Pedido Shopify #NS-1781,107.44,22.56,130.0
+HLD-TK-00753,salesreceipt_ticket,T2025-00753,2025-09-04,posted,CONT-576,Pedido Shopify #NS-1782,95.04,19.96,115.0
+HLD-TK-00754,salesreceipt_ticket,T2025-00754,2025-09-04,posted,CONT-577,Pedido Shopify #NS-1783,95.04,19.96,115.0
+HLD-TK-00755,salesreceipt_ticket,T2025-00755,2025-09-04,posted,CONT-547,Pedido Shopify #NS-1784,86.78,18.22,105.0
+HLD-TK-00756,salesreceipt_ticket,T2025-00756,2025-09-04,posted,CONT-395,Pedido Shopify #NS-1785,99.17,20.83,120.0
+HLD-TK-00757,salesreceipt_ticket,T2025-00757,2025-09-04,posted,CONT-498,Pedido Shopify #NS-1786,99.17,20.83,120.0
+HLD-TK-00758,salesreceipt_ticket,T2025-00758,2025-09-05,posted,CONT-578,Pedido Shopify #NS-1787,95.04,19.96,115.0
+HLD-TK-00759,salesreceipt_ticket,T2025-00759,2025-09-05,posted,CONT-343,Pedido Shopify #NS-1788,181.82,38.18,220.0
+HLD-RC-00081,creditnote,R2025-00081,2025-09-25,posted,CONT-343,Abono #NS-1788,-181.82,-38.18,-220.0
+HLD-TK-00760,salesreceipt_ticket,T2025-00760,2025-09-05,posted,CONT-354,Pedido Shopify #NS-1790,107.44,22.56,130.0
+HLD-TK-00761,salesreceipt_ticket,T2025-00761,2025-09-06,posted,CONT-580,Pedido Shopify #NS-1791,144.63,30.37,175.0
+HLD-FA-00003,invoice_manual,F2025-00003,2025-09-06,posted,CONT-MANUAL-03,Factura solicitada cliente #NS-1791,144.63,30.37,175.0
+HLD-RC-00082,creditnote,R2025-00082,2025-09-11,posted,CONT-580,Abono #NS-1791,-144.63,-30.37,-175.0
+HLD-TK-00762,salesreceipt_ticket,T2025-00762,2025-09-06,posted,CONT-581,Pedido Shopify #NS-1792,95.04,19.96,115.0
+HLD-TK-00763,salesreceipt_ticket,T2025-00763,2025-09-06,posted,CONT-139,Pedido Shopify #NS-1793,95.04,19.96,115.0
+HLD-TK-00764,salesreceipt_ticket,T2025-00764,2025-09-06,posted,CONT-582,Pedido Shopify #NS-1794,132.23,27.77,160.0
+HLD-RC-00083,creditnote,R2025-00083,2025-09-16,posted,CONT-582,Abono #NS-1794,-132.23,-27.77,-160.0
+HLD-TK-00765,salesreceipt_ticket,T2025-00765,2025-09-07,posted,CONT-314,Pedido Shopify #NS-1795,144.63,30.37,175.0
+HLD-TK-00766,salesreceipt_ticket,T2025-00766,2025-09-09,posted,CONT-36,Pedido Shopify #NS-1796,107.44,22.56,130.0
+HLD-TK-00767,salesreceipt_ticket,T2025-00767,2025-09-09,posted,CONT-583,Pedido Shopify #NS-1797,95.04,19.96,115.0
+HLD-TK-00768,salesreceipt_ticket,T2025-00768,2025-09-09,posted,CONT-584,Pedido Shopify #NS-1798,95.04,19.96,115.0
+HLD-TK-00769,salesreceipt_ticket,T2025-00769,2025-09-10,posted,CONT-585,Pedido Shopify #NS-1799,95.04,19.96,115.0
+HLD-TK-00770,salesreceipt_ticket,T2025-00770,2025-09-10,posted,CONT-586,Pedido Shopify #NS-1800,144.63,30.37,175.0
+HLD-TK-00771,salesreceipt_ticket,T2025-00771,2025-09-10,posted,CONT-587,Pedido Shopify #NS-1801,132.23,27.77,160.0
+HLD-RC-00084,creditnote,R2025-00084,2025-09-21,posted,CONT-587,Abono #NS-1801,-132.23,-27.77,-160.0
+HLD-TK-00772,salesreceipt_ticket,T2025-00772,2025-09-10,posted,CONT-588,Pedido Shopify #NS-1802,107.44,22.56,130.0
+HLD-TK-00773,salesreceipt_ticket,T2025-00773,2025-09-10,posted,CONT-589,Pedido Shopify #NS-1803,107.44,22.56,130.0
+HLD-TK-00774,salesreceipt_ticket,T2025-00774,2025-09-11,posted,CONT-73,Pedido Shopify #NS-1804,107.44,22.56,130.0
+HLD-TK-00775,salesreceipt_ticket,T2025-00775,2025-09-11,posted,CONT-590,Pedido Shopify #NS-1805,132.23,27.77,160.0
+HLD-TK-00776,salesreceipt_ticket,T2025-00776,2025-09-11,posted,CONT-37,Pedido Shopify #NS-1806,95.04,19.96,115.0
+HLD-TK-00777,salesreceipt_ticket,T2025-00777,2025-09-11,posted,CONT-591,Pedido Shopify #NS-1807,107.44,22.56,130.0
+HLD-TK-00778,salesreceipt_ticket,T2025-00778,2025-09-11,posted,CONT-592,Pedido Shopify #NS-1808,86.78,18.22,105.0
+HLD-TK-00779,salesreceipt_ticket,T2025-00779,2025-09-11,posted,CONT-593,Pedido Shopify #NS-1809,86.78,18.22,105.0
+HLD-TK-00780,salesreceipt_ticket,T2025-00780,2025-09-12,posted,CONT-594,Pedido Shopify #NS-1810,107.44,22.56,130.0
+HLD-TK-00781,salesreceipt_ticket,T2025-00781,2025-09-12,posted,CONT-140,Pedido Shopify #NS-1811,107.44,22.56,130.0
+HLD-TK-00782,salesreceipt_ticket,T2025-00782,2025-09-13,posted,CONT-473,Pedido Shopify #NS-1812,107.44,22.56,130.0
+HLD-TK-00783,salesreceipt_ticket,T2025-00783,2025-09-13,posted,CONT-595,Pedido Shopify #NS-1813,132.23,27.77,160.0
+HLD-TK-00784,salesreceipt_ticket,T2025-00784,2025-09-13,posted,CONT-596,Pedido Shopify #NS-1814,107.44,22.56,130.0
+HLD-TK-00785,salesreceipt_ticket,T2025-00785,2025-09-14,posted,CONT-523,Pedido Shopify #NS-1815,95.04,19.96,115.0
+HLD-TK-00786,salesreceipt_ticket,T2025-00786,2025-09-14,posted,CONT-597,Pedido Shopify #NS-1816,107.44,22.56,130.0
+HLD-TK-00787,salesreceipt_ticket,T2025-00787,2025-09-15,posted,CONT-599,Pedido Shopify #NS-1818,107.44,22.56,130.0
+HLD-TK-00788,salesreceipt_ticket,T2025-00788,2025-09-16,posted,CONT-162,Pedido Shopify #NS-1819,132.23,27.77,160.0
+HLD-TK-00789,salesreceipt_ticket,T2025-00789,2025-09-16,posted,CONT-600,Pedido Shopify #NS-1820,107.44,22.56,130.0
+HLD-TK-00790,salesreceipt_ticket,T2025-00790,2025-09-16,posted,CONT-178,Pedido Shopify #NS-1821,86.78,18.22,105.0
+HLD-RC-00085,creditnote,R2025-00085,2025-09-29,posted,CONT-178,Abono #NS-1821,-86.78,-18.22,-105.0
+HLD-TK-00791,salesreceipt_ticket,T2025-00791,2025-09-16,posted,CONT-601,Pedido Shopify #NS-1822,86.78,18.22,105.0
+HLD-TK-00792,salesreceipt_ticket,T2025-00792,2025-09-16,posted,CONT-602,Pedido Shopify #NS-1823,86.78,18.22,105.0
+HLD-TK-00793,salesreceipt_ticket,T2025-00793,2025-09-17,posted,CONT-603,Pedido Shopify #NS-1824,132.23,27.77,160.0
+HLD-TK-00794,salesreceipt_ticket,T2025-00794,2025-09-17,posted,CONT-604,Pedido Shopify #NS-1825,95.04,19.96,115.0
+HLD-TK-00795,salesreceipt_ticket,T2025-00795,2025-09-18,posted,CONT-605,Pedido Shopify #NS-1826,95.04,19.96,115.0
+HLD-TK-00796,salesreceipt_ticket,T2025-00796,2025-09-18,posted,CONT-606,Pedido Shopify #NS-1827,144.63,30.37,175.0
+HLD-TK-00797,salesreceipt_ticket,T2025-00797,2025-09-19,posted,CONT-607,Pedido Shopify #NS-1828,107.44,22.56,130.0
+HLD-TK-00798,salesreceipt_ticket,T2025-00798,2025-09-19,posted,CONT-608,Pedido Shopify #NS-1829,95.04,19.96,115.0
+HLD-TK-00799,salesreceipt_ticket,T2025-00799,2025-09-19,posted,CONT-392,Pedido Shopify #NS-1830,95.04,19.96,115.0
+HLD-TK-00800,salesreceipt_ticket,T2025-00800,2025-09-19,posted,CONT-609,Pedido Shopify #NS-1831,95.04,19.96,115.0
+HLD-TK-00801,salesreceipt_ticket,T2025-00801,2025-09-20,posted,CONT-306,Pedido Shopify #NS-1832,95.04,19.96,115.0
+HLD-TK-00802,salesreceipt_ticket,T2025-00802,2025-09-21,posted,CONT-610,Pedido Shopify #NS-1833,99.17,20.83,120.0
+HLD-TK-00803,salesreceipt_ticket,T2025-00803,2025-09-21,posted,CONT-262,Pedido Shopify #NS-1834,95.04,19.96,115.0
+HLD-TK-00804,salesreceipt_ticket,T2025-00804,2025-09-21,posted,CONT-611,Pedido Shopify #NS-1835,95.04,19.96,115.0
+HLD-TK-00805,salesreceipt_ticket,T2025-00805,2025-09-21,posted,CONT-612,Pedido Shopify #NS-1836,95.04,19.96,115.0
+HLD-TK-00806,salesreceipt_ticket,T2025-00806,2025-09-21,posted,CONT-613,Pedido Shopify #NS-1837,132.23,27.77,160.0
+HLD-TK-00807,salesreceipt_ticket,T2025-00807,2025-09-22,posted,CONT-614,Pedido Shopify #NS-1838,107.44,22.56,130.0
+HLD-TK-00808,salesreceipt_ticket,T2025-00808,2025-09-22,posted,CONT-615,Pedido Shopify #NS-1839,95.04,19.96,115.0
+HLD-TK-00809,salesreceipt_ticket,T2025-00809,2025-09-23,posted,CONT-618,Pedido Shopify #NS-1842,107.44,22.56,130.0
+HLD-TK-00810,salesreceipt_ticket,T2025-00810,2025-09-24,posted,CONT-149,Pedido Shopify #NS-1843,107.44,22.56,130.0
+HLD-TK-00811,salesreceipt_ticket,T2025-00811,2025-09-24,posted,CONT-619,Pedido Shopify #NS-1844,95.04,19.96,115.0
+HLD-RC-00086,creditnote,R2025-00086,2025-10-14,posted,CONT-619,Abono #NS-1844,-95.04,-19.96,-115.0
+HLD-TK-00812,salesreceipt_ticket,T2025-00812,2025-09-24,posted,CONT-620,Pedido Shopify #NS-1845,132.23,27.77,160.0
+HLD-TK-00813,salesreceipt_ticket,T2025-00813,2025-09-24,posted,CONT-621,Pedido Shopify #NS-1846,107.44,22.56,130.0
+HLD-TK-00814,salesreceipt_ticket,T2025-00814,2025-09-24,posted,CONT-622,Pedido Shopify #NS-1847,107.44,22.56,130.0
+HLD-TK-00815,salesreceipt_ticket,T2025-00815,2025-09-24,posted,CONT-60,Pedido Shopify #NS-1848,107.44,22.56,130.0
+HLD-TK-00816,salesreceipt_ticket,T2025-00816,2025-09-25,posted,CONT-305,Pedido Shopify #NS-1849,132.23,27.77,160.0
+HLD-TK-00817,salesreceipt_ticket,T2025-00817,2025-09-25,posted,CONT-623,Pedido Shopify #NS-1850,95.04,19.96,115.0
+HLD-TK-00818,salesreceipt_ticket,T2025-00818,2025-09-26,posted,CONT-624,Pedido Shopify #NS-1851,107.44,22.56,130.0
+HLD-TK-00819,salesreceipt_ticket,T2025-00819,2025-09-26,posted,CONT-625,Pedido Shopify #NS-1852,95.04,19.96,115.0
+HLD-TK-00820,salesreceipt_ticket,T2025-00820,2025-09-26,posted,CONT-368,Pedido Shopify #NS-1853,107.44,22.56,130.0
+HLD-TK-00821,salesreceipt_ticket,T2025-00821,2025-09-26,posted,CONT-626,Pedido Shopify #NS-1854,144.63,30.37,175.0
+HLD-TK-00822,salesreceipt_ticket,T2025-00822,2025-09-26,posted,CONT-627,Pedido Shopify #NS-1855,95.04,19.96,115.0
+HLD-TK-00823,salesreceipt_ticket,T2025-00823,2025-09-27,posted,CONT-305,Pedido Shopify #NS-1856,107.44,22.56,130.0
+HLD-TK-00824,salesreceipt_ticket,T2025-00824,2025-09-27,posted,CONT-426,Pedido Shopify #NS-1857,107.44,22.56,130.0
+HLD-TK-00825,salesreceipt_ticket,T2025-00825,2025-09-28,posted,CONT-628,Pedido Shopify #NS-1858,107.44,22.56,130.0
+HLD-TK-00826,salesreceipt_ticket,T2025-00826,2025-09-28,posted,CONT-629,Pedido Shopify #NS-1859,181.82,38.18,220.0
+HLD-TK-00827,salesreceipt_ticket,T2025-00827,2025-09-28,posted,CONT-630,Pedido Shopify #NS-1860,95.04,19.96,115.0
+HLD-TK-00828,salesreceipt_ticket,T2025-00828,2025-09-28,posted,CONT-631,Pedido Shopify #NS-1861,95.04,19.96,115.0
+HLD-TK-00829,salesreceipt_ticket,T2025-00829,2025-09-29,posted,CONT-632,Pedido Shopify #NS-1862,107.44,22.56,130.0
+HLD-TK-00830,salesreceipt_ticket,T2025-00830,2025-09-29,posted,CONT-633,Pedido Shopify #NS-1863,107.44,22.56,130.0
+HLD-TK-00831,salesreceipt_ticket,T2025-00831,2025-09-30,posted,CONT-634,Pedido Shopify #NS-1864,95.04,19.96,115.0
+HLD-RC-00087,creditnote,R2025-00087,2025-10-14,posted,CONT-634,Abono #NS-1864,-95.04,-19.96,-115.0
+HLD-TK-00832,salesreceipt_ticket,T2025-00832,2025-10-01,posted,CONT-635,Pedido Shopify #NS-1865,132.23,27.77,160.0
+HLD-TK-00833,salesreceipt_ticket,T2025-00833,2025-10-01,posted,CONT-636,Pedido Shopify #NS-1866,95.04,19.96,115.0
+HLD-TK-00834,salesreceipt_ticket,T2025-00834,2025-10-01,posted,CONT-599,Pedido Shopify #NS-1867,86.78,18.22,105.0
+HLD-TK-00835,salesreceipt_ticket,T2025-00835,2025-10-01,posted,CONT-218,Pedido Shopify #NS-1868,86.78,18.22,105.0
+HLD-TK-00836,salesreceipt_ticket,T2025-00836,2025-10-01,posted,CONT-637,Pedido Shopify #NS-1869,107.44,22.56,130.0
+HLD-TK-00837,salesreceipt_ticket,T2025-00837,2025-10-02,posted,CONT-442,Pedido Shopify #NS-1870,107.44,22.56,130.0
+HLD-TK-00838,salesreceipt_ticket,T2025-00838,2025-10-03,posted,CONT-639,Pedido Shopify #NS-1872,86.78,18.22,105.0
+HLD-TK-00839,salesreceipt_ticket,T2025-00839,2025-10-04,posted,CONT-181,Pedido Shopify #NS-1873,95.04,19.96,115.0
+HLD-TK-00840,salesreceipt_ticket,T2025-00840,2025-10-04,posted,CONT-640,Pedido Shopify #NS-1874,107.44,22.56,130.0
+HLD-RC-00088,creditnote,R2025-00088,2025-10-10,posted,CONT-640,Abono #NS-1874,-107.44,-22.56,-130.0
+HLD-TK-00841,salesreceipt_ticket,T2025-00841,2025-10-04,posted,CONT-641,Pedido Shopify #NS-1875,132.23,27.77,160.0
+HLD-TK-00842,salesreceipt_ticket,T2025-00842,2025-10-05,posted,CONT-642,Pedido Shopify #NS-1876,107.44,22.56,130.0
+HLD-TK-00843,salesreceipt_ticket,T2025-00843,2025-10-05,posted,CONT-643,Pedido Shopify #NS-1877,144.63,30.37,175.0
+HLD-TK-00844,salesreceipt_ticket,T2025-00844,2025-10-06,posted,CONT-644,Pedido Shopify #NS-1878,86.78,18.22,105.0
+HLD-TK-00845,salesreceipt_ticket,T2025-00845,2025-10-06,posted,CONT-645,Pedido Shopify #NS-1879,95.04,19.96,115.0
+HLD-TK-00846,salesreceipt_ticket,T2025-00846,2025-10-06,posted,CONT-646,Pedido Shopify #NS-1880,95.04,19.96,115.0
+HLD-TK-00847,salesreceipt_ticket,T2025-00847,2025-10-06,posted,CONT-647,Pedido Shopify #NS-1881,86.78,18.22,105.0
+HLD-RC-00089,creditnote,R2025-00089,2025-10-13,posted,CONT-647,Abono #NS-1881,-86.78,-18.22,-105.0
+HLD-TK-00848,salesreceipt_ticket,T2025-00848,2025-10-07,posted,CONT-648,Pedido Shopify #NS-1882,86.78,18.22,105.0
+HLD-TK-00849,salesreceipt_ticket,T2025-00849,2025-10-07,posted,CONT-649,Pedido Shopify #NS-1883,95.04,19.96,115.0
+HLD-TK-00850,salesreceipt_ticket,T2025-00850,2025-10-07,posted,CONT-34,Pedido Shopify #NS-1884,95.04,19.96,115.0
+HLD-FA-00004,invoice_manual,F2025-00004,2025-10-07,posted,CONT-MANUAL-04,Factura solicitada cliente #NS-1884,95.04,19.96,115.0
+HLD-TK-00851,salesreceipt_ticket,T2025-00851,2025-10-08,posted,CONT-245,Pedido Shopify #NS-1885,95.04,19.96,115.0
+HLD-TK-00852,salesreceipt_ticket,T2025-00852,2025-10-08,posted,CONT-650,Pedido Shopify #NS-1886,107.44,22.56,130.0
+HLD-TK-00853,salesreceipt_ticket,T2025-00853,2025-10-08,posted,CONT-651,Pedido Shopify #NS-1887,107.44,22.56,130.0
+HLD-RC-00090,creditnote,R2025-00090,2025-10-15,posted,CONT-651,Abono #NS-1887,-107.44,-22.56,-130.0
+HLD-TK-00854,salesreceipt_ticket,T2025-00854,2025-10-10,posted,CONT-653,Pedido Shopify #NS-1889,86.78,18.22,105.0
+HLD-TK-00855,salesreceipt_ticket,T2025-00855,2025-10-10,posted,CONT-654,Pedido Shopify #NS-1890,107.44,22.56,130.0
+HLD-TK-00856,salesreceipt_ticket,T2025-00856,2025-10-10,posted,CONT-655,Pedido Shopify #NS-1891,132.23,27.77,160.0
+HLD-TK-00857,salesreceipt_ticket,T2025-00857,2025-10-11,posted,CONT-656,Pedido Shopify #NS-1892,95.04,19.96,115.0
+HLD-TK-00858,salesreceipt_ticket,T2025-00858,2025-10-11,posted,CONT-657,Pedido Shopify #NS-1893,95.04,19.96,115.0
+HLD-TK-00859,salesreceipt_ticket,T2025-00859,2025-10-12,posted,CONT-658,Pedido Shopify #NS-1894,95.04,19.96,115.0
+HLD-TK-00860,salesreceipt_ticket,T2025-00860,2025-10-12,posted,CONT-659,Pedido Shopify #NS-1895,107.44,22.56,130.0
+HLD-RC-00091,creditnote,R2025-00091,2025-10-19,posted,CONT-659,Abono #NS-1895,-107.44,-22.56,-130.0
+HLD-TK-00861,salesreceipt_ticket,T2025-00861,2025-10-12,posted,CONT-617,Pedido Shopify #NS-1896,95.04,19.96,115.0
+HLD-TK-00862,salesreceipt_ticket,T2025-00862,2025-10-13,posted,CONT-660,Pedido Shopify #NS-1897,95.04,19.96,115.0
+HLD-TK-00863,salesreceipt_ticket,T2025-00863,2025-10-13,posted,CONT-149,Pedido Shopify #NS-1898,107.44,22.56,130.0
+HLD-TK-00864,salesreceipt_ticket,T2025-00864,2025-10-14,posted,CONT-661,Pedido Shopify #NS-1899,86.78,18.22,105.0
+HLD-TK-00865,salesreceipt_ticket,T2025-00865,2025-10-14,posted,CONT-662,Pedido Shopify #NS-1900,107.44,22.56,130.0
+HLD-TK-00866,salesreceipt_ticket,T2025-00866,2025-10-14,posted,CONT-663,Pedido Shopify #NS-1901,95.04,19.96,115.0
+HLD-TK-00867,salesreceipt_ticket,T2025-00867,2025-10-15,posted,CONT-664,Pedido Shopify #NS-1902,107.44,22.56,130.0
+HLD-RC-00092,creditnote,R2025-00092,2025-10-21,posted,CONT-664,Abono #NS-1902,-107.44,-22.56,-130.0
+HLD-TK-00868,salesreceipt_ticket,T2025-00868,2025-10-16,posted,CONT-665,Pedido Shopify #NS-1903,95.04,19.96,115.0
+HLD-TK-00869,salesreceipt_ticket,T2025-00869,2025-10-16,posted,CONT-666,Pedido Shopify #NS-1904,107.44,22.56,130.0
+HLD-TK-00870,salesreceipt_ticket,T2025-00870,2025-10-16,posted,CONT-667,Pedido Shopify #NS-1905,95.04,19.96,115.0
+HLD-TK-00871,salesreceipt_ticket,T2025-00871,2025-10-16,posted,CONT-668,Pedido Shopify #NS-1906,132.23,27.77,160.0
+HLD-TK-00872,salesreceipt_ticket,T2025-00872,2025-10-17,posted,CONT-586,Pedido Shopify #NS-1907,107.44,22.56,130.0
+HLD-TK-00873,salesreceipt_ticket,T2025-00873,2025-10-17,posted,CONT-627,Pedido Shopify #NS-1908,132.23,27.77,160.0
+HLD-TK-00874,salesreceipt_ticket,T2025-00874,2025-10-17,posted,CONT-669,Pedido Shopify #NS-1909,95.04,19.96,115.0
+HLD-TK-00875,salesreceipt_ticket,T2025-00875,2025-10-18,posted,CONT-670,Pedido Shopify #NS-1910,95.04,19.96,115.0
+HLD-RC-00093,creditnote,R2025-00093,2025-10-24,posted,CONT-670,Abono #NS-1910,-95.04,-19.96,-115.0
+HLD-TK-00876,salesreceipt_ticket,T2025-00876,2025-10-18,posted,CONT-671,Pedido Shopify #NS-1911,107.44,22.56,130.0
+HLD-TK-00877,salesreceipt_ticket,T2025-00877,2025-10-18,posted,CONT-672,Pedido Shopify #NS-1912,132.23,27.77,160.0
+HLD-TK-00878,salesreceipt_ticket,T2025-00878,2025-10-19,posted,CONT-415,Pedido Shopify #NS-1914,107.44,22.56,130.0
+HLD-TK-00879,salesreceipt_ticket,T2025-00879,2025-10-19,posted,CONT-674,Pedido Shopify #NS-1915,132.23,27.77,160.0
+HLD-TK-00880,salesreceipt_ticket,T2025-00880,2025-10-19,posted,CONT-675,Pedido Shopify #NS-1916,107.44,22.56,130.0
+HLD-TK-00881,salesreceipt_ticket,T2025-00881,2025-10-20,posted,CONT-676,Pedido Shopify #NS-1917,95.04,19.96,115.0
+HLD-TK-00882,salesreceipt_ticket,T2025-00882,2025-10-20,posted,CONT-230,Pedido Shopify #NS-1918,132.23,27.77,160.0
+HLD-TK-00883,salesreceipt_ticket,T2025-00883,2025-10-20,posted,CONT-677,Pedido Shopify #NS-1919,107.44,22.56,130.0
+HLD-TK-00884,salesreceipt_ticket,T2025-00884,2025-10-20,posted,CONT-317,Pedido Shopify #NS-1920,107.44,22.56,130.0
+HLD-TK-00885,salesreceipt_ticket,T2025-00885,2025-10-21,posted,CONT-678,Pedido Shopify #NS-1921,107.44,22.56,130.0
+HLD-TK-00886,salesreceipt_ticket,T2025-00886,2025-10-21,posted,CONT-291,Pedido Shopify #NS-1922,107.44,22.56,130.0
+HLD-TK-00887,salesreceipt_ticket,T2025-00887,2025-10-21,posted,CONT-679,Pedido Shopify #NS-1923,95.04,19.96,115.0
+HLD-TK-00888,salesreceipt_ticket,T2025-00888,2025-10-22,posted,CONT-680,Pedido Shopify #NS-1924,132.23,27.77,160.0
+HLD-TK-00889,salesreceipt_ticket,T2025-00889,2025-10-22,posted,CONT-681,Pedido Shopify #NS-1925,95.04,19.96,115.0
+HLD-TK-00890,salesreceipt_ticket,T2025-00890,2025-10-23,posted,CONT-204,Pedido Shopify #NS-1926,95.04,19.96,115.0
+HLD-TK-00891,salesreceipt_ticket,T2025-00891,2025-10-23,posted,CONT-682,Pedido Shopify #NS-1927,95.04,19.96,115.0
+HLD-TK-00892,salesreceipt_ticket,T2025-00892,2025-10-23,posted,CONT-683,Pedido Shopify #NS-1928,107.44,22.56,130.0
+HLD-RC-00094,creditnote,R2025-00094,2025-11-04,posted,CONT-683,Abono #NS-1928,-107.44,-22.56,-130.0
+HLD-TK-00893,salesreceipt_ticket,T2025-00893,2025-10-24,posted,CONT-682,Pedido Shopify #NS-1929,95.04,19.96,115.0
+HLD-TK-00894,salesreceipt_ticket,T2025-00894,2025-10-25,posted,CONT-684,Pedido Shopify #NS-1930,86.78,18.22,105.0
+HLD-TK-00895,salesreceipt_ticket,T2025-00895,2025-10-25,posted,CONT-685,Pedido Shopify #NS-1931,107.44,22.56,130.0
+HLD-TK-00896,salesreceipt_ticket,T2025-00896,2025-10-25,posted,CONT-686,Pedido Shopify #NS-1932,95.04,19.96,115.0
+HLD-TK-00897,salesreceipt_ticket,T2025-00897,2025-10-27,posted,CONT-687,Pedido Shopify #NS-1933,95.04,19.96,115.0
+HLD-RC-00095,creditnote,R2025-00095,2025-11-09,posted,CONT-687,Abono #NS-1933,-95.04,-19.96,-115.0
+HLD-TK-00898,salesreceipt_ticket,T2025-00898,2025-10-27,draft,CONT-688,Pedido Shopify #NS-1934,95.04,19.96,115.0
+HLD-TK-00899,salesreceipt_ticket,T2025-00899,2025-10-28,draft,CONT-689,Pedido Shopify #NS-1935,107.44,22.56,130.0
+HLD-TK-00900,salesreceipt_ticket,T2025-00900,2025-10-28,draft,CONT-690,Pedido Shopify #NS-1936,95.04,19.96,115.0
+HLD-TK-00901,salesreceipt_ticket,T2025-00901,2025-10-28,draft,CONT-691,Pedido Shopify #NS-1937,95.04,19.96,115.0
+HLD-RC-00096,creditnote,R2025-00096,2025-11-06,posted,CONT-691,Abono #NS-1937,-95.04,-19.96,-115.0
+HLD-TK-00902,salesreceipt_ticket,T2025-00902,2025-10-28,draft,CONT-337,Pedido Shopify #NS-1938,107.44,22.56,130.0
+HLD-TK-00903,salesreceipt_ticket,T2025-00903,2025-10-28,posted,CONT-692,Pedido Shopify #NS-1939,95.04,19.96,115.0
+HLD-TK-00904,salesreceipt_ticket,T2025-00904,2025-10-29,posted,CONT-693,Pedido Shopify #NS-1940,95.04,19.96,115.0
+HLD-TK-00905,salesreceipt_ticket,T2025-00905,2025-10-29,posted,CONT-694,Pedido Shopify #NS-1941,107.44,22.56,130.0
+HLD-TK-00906,salesreceipt_ticket,T2025-00906,2025-10-30,posted,CONT-131,Pedido Shopify #NS-1942,95.04,19.96,115.0
+HLD-TK-00907,salesreceipt_ticket,T2025-00907,2025-10-30,posted,CONT-695,Pedido Shopify #NS-1943,107.44,22.56,130.0
+HLD-TK-00908,salesreceipt_ticket,T2025-00908,2025-11-01,posted,CONT-696,Pedido Shopify #NS-1944,86.78,18.22,105.0
+HLD-TK-00909,salesreceipt_ticket,T2025-00909,2025-11-01,posted,CONT-697,Pedido Shopify #NS-1945,107.44,22.56,130.0
+HLD-TK-00910,salesreceipt_ticket,T2025-00910,2025-11-01,posted,CONT-439,Pedido Shopify #NS-1946,181.82,38.18,220.0
+HLD-TK-00911,salesreceipt_ticket,T2025-00911,2025-11-01,posted,CONT-55,Pedido Shopify #NS-1947,82.64,17.36,100.0
+HLD-TK-00912,salesreceipt_ticket,T2025-00912,2025-11-01,posted,CONT-698,Pedido Shopify #NS-1948,107.44,22.56,130.0
+HLD-TK-00913,salesreceipt_ticket,T2025-00913,2025-11-02,posted,CONT-699,Pedido Shopify #NS-1949,95.04,19.96,115.0
+HLD-TK-00914,salesreceipt_ticket,T2025-00914,2025-11-02,posted,CONT-646,Pedido Shopify #NS-1950,95.04,19.96,115.0
+HLD-TK-00915,salesreceipt_ticket,T2025-00915,2025-11-02,posted,CONT-700,Pedido Shopify #NS-1951,99.17,20.83,120.0
+HLD-TK-00916,salesreceipt_ticket,T2025-00916,2025-11-02,posted,CONT-308,Pedido Shopify #NS-1952,86.78,18.22,105.0
+HLD-TK-00917,salesreceipt_ticket,T2025-00917,2025-11-02,posted,CONT-701,Pedido Shopify #NS-1953,132.23,27.77,160.0
+HLD-TK-00918,salesreceipt_ticket,T2025-00918,2025-11-02,posted,CONT-408,Pedido Shopify #NS-1954,95.04,19.96,115.0
+HLD-TK-00919,salesreceipt_ticket,T2025-00919,2025-11-02,posted,CONT-702,Pedido Shopify #NS-1955,95.04,19.96,115.0
+HLD-TK-00920,salesreceipt_ticket,T2025-00920,2025-11-02,posted,CONT-445,Pedido Shopify #NS-1956,82.64,17.36,100.0
+HLD-TK-00921,salesreceipt_ticket,T2025-00921,2025-11-03,posted,CONT-620,Pedido Shopify #NS-1957,95.04,19.96,115.0
+HLD-TK-00922,salesreceipt_ticket,T2025-00922,2025-11-04,posted,CONT-361,Pedido Shopify #NS-1958,181.82,38.18,220.0
+HLD-TK-00923,salesreceipt_ticket,T2025-00923,2025-11-04,posted,CONT-552,Pedido Shopify #NS-1959,107.44,22.56,130.0
+HLD-TK-00924,salesreceipt_ticket,T2025-00924,2025-11-04,posted,CONT-703,Pedido Shopify #NS-1960,86.78,18.22,105.0
+HLD-TK-00925,salesreceipt_ticket,T2025-00925,2025-11-05,posted,CONT-704,Pedido Shopify #NS-1961,132.23,27.77,160.0
+HLD-TK-00926,salesreceipt_ticket,T2025-00926,2025-11-05,posted,CONT-705,Pedido Shopify #NS-1962,132.23,27.77,160.0
+HLD-TK-00927,salesreceipt_ticket,T2025-00927,2025-11-05,posted,CONT-706,Pedido Shopify #NS-1963,107.44,22.56,130.0
+HLD-TK-00928,salesreceipt_ticket,T2025-00928,2025-11-05,posted,CONT-708,Pedido Shopify #NS-1965,82.64,17.36,100.0
+HLD-TK-00929,salesreceipt_ticket,T2025-00929,2025-11-05,posted,CONT-709,Pedido Shopify #NS-1966,107.44,22.56,130.0
+HLD-FA-00005,invoice_manual,F2025-00005,2025-11-05,posted,CONT-MANUAL-05,Factura solicitada cliente #NS-1966,107.44,22.56,130.0
+HLD-TK-00930,salesreceipt_ticket,T2025-00930,2025-11-05,posted,CONT-95,Pedido Shopify #NS-1967,107.44,22.56,130.0
+HLD-RC-00097,creditnote,R2025-00097,2025-11-15,posted,CONT-95,Abono #NS-1967,-107.44,-22.56,-130.0
+HLD-TK-00931,salesreceipt_ticket,T2025-00931,2025-11-05,posted,CONT-710,Pedido Shopify #NS-1968,95.04,19.96,115.0
+HLD-TK-00932,salesreceipt_ticket,T2025-00932,2025-11-06,posted,CONT-711,Pedido Shopify #NS-1969,95.04,19.96,115.0
+HLD-TK-00933,salesreceipt_ticket,T2025-00933,2025-11-06,posted,CONT-712,Pedido Shopify #NS-1970,95.04,19.96,115.0
+HLD-TK-00934,salesreceipt_ticket,T2025-00934,2025-11-06,posted,CONT-713,Pedido Shopify #NS-1971,95.04,19.96,115.0
+HLD-TK-00935,salesreceipt_ticket,T2025-00935,2025-11-06,posted,CONT-714,Pedido Shopify #NS-1972,107.44,22.56,130.0
+HLD-TK-00936,salesreceipt_ticket,T2025-00936,2025-11-06,posted,CONT-715,Pedido Shopify #NS-1973,95.04,19.96,115.0
+HLD-RC-00098,creditnote,R2025-00098,2025-11-20,posted,CONT-715,Abono #NS-1973,-95.04,-19.96,-115.0
+HLD-TK-00937,salesreceipt_ticket,T2025-00937,2025-11-06,posted,CONT-716,Pedido Shopify #NS-1974,107.44,22.56,130.0
+HLD-TK-00938,salesreceipt_ticket,T2025-00938,2025-11-06,posted,CONT-717,Pedido Shopify #NS-1975,132.23,27.77,160.0
+HLD-TK-00939,salesreceipt_ticket,T2025-00939,2025-11-07,posted,CONT-718,Pedido Shopify #NS-1976,86.78,18.22,105.0
+HLD-TK-00940,salesreceipt_ticket,T2025-00940,2025-11-07,posted,CONT-719,Pedido Shopify #NS-1977,95.04,19.96,115.0
+HLD-TK-00941,salesreceipt_ticket,T2025-00941,2025-11-07,posted,CONT-720,Pedido Shopify #NS-1978,119.83,25.17,145.0
+HLD-TK-00942,salesreceipt_ticket,T2025-00942,2025-11-07,posted,CONT-721,Pedido Shopify #NS-1979,95.04,19.96,115.0
+HLD-RC-00099,creditnote,R2025-00099,2025-11-26,posted,CONT-721,Abono #NS-1979,-95.04,-19.96,-115.0
+HLD-TK-00943,salesreceipt_ticket,T2025-00943,2025-11-07,posted,CONT-722,Pedido Shopify #NS-1980,95.04,19.96,115.0
+HLD-TK-00944,salesreceipt_ticket,T2025-00944,2025-11-07,posted,CONT-723,Pedido Shopify #NS-1981,95.04,19.96,115.0
+HLD-TK-00945,salesreceipt_ticket,T2025-00945,2025-11-07,posted,CONT-724,Pedido Shopify #NS-1982,132.23,27.77,160.0
+HLD-RC-00100,creditnote,R2025-00100,2025-11-28,posted,CONT-724,Abono #NS-1982,-132.23,-27.77,-160.0
+HLD-TK-00946,salesreceipt_ticket,T2025-00946,2025-11-08,posted,CONT-725,Pedido Shopify #NS-1983,95.04,19.96,115.0
+HLD-TK-00947,salesreceipt_ticket,T2025-00947,2025-11-08,posted,CONT-726,Pedido Shopify #NS-1984,95.04,19.96,115.0
+HLD-TK-00948,salesreceipt_ticket,T2025-00948,2025-11-08,posted,CONT-727,Pedido Shopify #NS-1985,95.04,19.96,115.0
+HLD-TK-00949,salesreceipt_ticket,T2025-00949,2025-11-08,posted,CONT-728,Pedido Shopify #NS-1986,107.44,22.56,130.0
+HLD-TK-00950,salesreceipt_ticket,T2025-00950,2025-11-08,posted,CONT-729,Pedido Shopify #NS-1987,107.44,22.56,130.0
+HLD-TK-00951,salesreceipt_ticket,T2025-00951,2025-11-08,posted,CONT-730,Pedido Shopify #NS-1988,95.04,19.96,115.0
+HLD-TK-00952,salesreceipt_ticket,T2025-00952,2025-11-08,posted,CONT-731,Pedido Shopify #NS-1989,107.44,22.56,130.0
+HLD-TK-00953,salesreceipt_ticket,T2025-00953,2025-11-09,posted,CONT-732,Pedido Shopify #NS-1990,86.78,18.22,105.0
+HLD-TK-00954,salesreceipt_ticket,T2025-00954,2025-11-09,posted,CONT-63,Pedido Shopify #NS-1991,107.44,22.56,130.0
+HLD-TK-00955,salesreceipt_ticket,T2025-00955,2025-11-09,posted,CONT-733,Pedido Shopify #NS-1992,82.64,17.36,100.0
+HLD-TK-00956,salesreceipt_ticket,T2025-00956,2025-11-09,posted,CONT-734,Pedido Shopify #NS-1993,95.04,19.96,115.0
+HLD-TK-00957,salesreceipt_ticket,T2025-00957,2025-11-09,posted,CONT-735,Pedido Shopify #NS-1994,107.44,22.56,130.0
+HLD-TK-00958,salesreceipt_ticket,T2025-00958,2025-11-09,posted,CONT-736,Pedido Shopify #NS-1995,95.04,19.96,115.0
+HLD-TK-00959,salesreceipt_ticket,T2025-00959,2025-11-09,posted,CONT-737,Pedido Shopify #NS-1996,107.44,22.56,130.0
+HLD-TK-00960,salesreceipt_ticket,T2025-00960,2025-11-09,posted,CONT-269,Pedido Shopify #NS-1997,107.44,22.56,130.0
+HLD-TK-00961,salesreceipt_ticket,T2025-00961,2025-11-09,posted,CONT-738,Pedido Shopify #NS-1998,107.44,22.56,130.0
+HLD-TK-00962,salesreceipt_ticket,T2025-00962,2025-11-10,posted,CONT-739,Pedido Shopify #NS-1999,99.17,20.83,120.0
+HLD-TK-00963,salesreceipt_ticket,T2025-00963,2025-11-10,posted,CONT-396,Pedido Shopify #NS-2000,95.04,19.96,115.0
+HLD-TK-00964,salesreceipt_ticket,T2025-00964,2025-11-10,posted,CONT-740,Pedido Shopify #NS-2001,107.44,22.56,130.0
+HLD-TK-00965,salesreceipt_ticket,T2025-00965,2025-11-10,posted,CONT-741,Pedido Shopify #NS-2002,86.78,18.22,105.0
+HLD-TK-00966,salesreceipt_ticket,T2025-00966,2025-11-11,posted,CONT-742,Pedido Shopify #NS-2003,82.64,17.36,100.0
+HLD-TK-00967,salesreceipt_ticket,T2025-00967,2025-11-11,posted,CONT-743,Pedido Shopify #NS-2004,107.44,22.56,130.0
+HLD-TK-00968,salesreceipt_ticket,T2025-00968,2025-11-11,posted,CONT-744,Pedido Shopify #NS-2005,95.04,19.96,115.0
+HLD-TK-00969,salesreceipt_ticket,T2025-00969,2025-11-11,posted,CONT-745,Pedido Shopify #NS-2006,95.04,19.96,115.0
+HLD-TK-00970,salesreceipt_ticket,T2025-00970,2025-11-11,posted,CONT-746,Pedido Shopify #NS-2007,132.23,27.77,160.0
+HLD-TK-00971,salesreceipt_ticket,T2025-00971,2025-11-11,posted,CONT-747,Pedido Shopify #NS-2008,107.44,22.56,130.0
+HLD-TK-00972,salesreceipt_ticket,T2025-00972,2025-11-11,posted,CONT-300,Pedido Shopify #NS-2009,107.44,22.56,130.0
+HLD-TK-00973,salesreceipt_ticket,T2025-00973,2025-11-11,posted,CONT-748,Pedido Shopify #NS-2010,107.44,22.56,130.0
+HLD-TK-00974,salesreceipt_ticket,T2025-00974,2025-11-11,posted,CONT-749,Pedido Shopify #NS-2011,107.44,22.56,130.0
+HLD-TK-00975,salesreceipt_ticket,T2025-00975,2025-11-12,posted,CONT-750,Pedido Shopify #NS-2012,95.04,19.96,115.0
+HLD-TK-00976,salesreceipt_ticket,T2025-00976,2025-11-12,posted,CONT-751,Pedido Shopify #NS-2013,107.44,22.56,130.0
+HLD-TK-00977,salesreceipt_ticket,T2025-00977,2025-11-12,posted,CONT-491,Pedido Shopify #NS-2014,107.44,22.56,130.0
+HLD-TK-00978,salesreceipt_ticket,T2025-00978,2025-11-12,posted,CONT-752,Pedido Shopify #NS-2015,132.23,27.77,160.0
+HLD-TK-00979,salesreceipt_ticket,T2025-00979,2025-11-12,posted,CONT-753,Pedido Shopify #NS-2016,132.23,27.77,160.0
+HLD-TK-00980,salesreceipt_ticket,T2025-00980,2025-11-13,posted,CONT-754,Pedido Shopify #NS-2017,181.82,38.18,220.0
+HLD-TK-00981,salesreceipt_ticket,T2025-00981,2025-11-13,posted,CONT-159,Pedido Shopify #NS-2018,99.17,20.83,120.0
+HLD-TK-00982,salesreceipt_ticket,T2025-00982,2025-11-13,posted,CONT-36,Pedido Shopify #NS-2019,95.04,19.96,115.0
+HLD-TK-00983,salesreceipt_ticket,T2025-00983,2025-11-13,posted,CONT-755,Pedido Shopify #NS-2020,132.23,27.77,160.0
+HLD-TK-00984,salesreceipt_ticket,T2025-00984,2025-11-13,posted,CONT-447,Pedido Shopify #NS-2021,132.23,27.77,160.0
+HLD-TK-00985,salesreceipt_ticket,T2025-00985,2025-11-13,posted,CONT-345,Pedido Shopify #NS-2022,82.64,17.36,100.0
+HLD-TK-00986,salesreceipt_ticket,T2025-00986,2025-11-13,posted,CONT-578,Pedido Shopify #NS-2023,107.44,22.56,130.0
+HLD-TK-00987,salesreceipt_ticket,T2025-00987,2025-11-14,posted,CONT-756,Pedido Shopify #NS-2024,107.44,22.56,130.0
+HLD-TK-00988,salesreceipt_ticket,T2025-00988,2025-11-14,posted,CONT-10,Pedido Shopify #NS-2025,86.78,18.22,105.0
+HLD-TK-00989,salesreceipt_ticket,T2025-00989,2025-11-14,posted,CONT-757,Pedido Shopify #NS-2026,95.04,19.96,115.0
+HLD-TK-00990,salesreceipt_ticket,T2025-00990,2025-11-14,posted,CONT-758,Pedido Shopify #NS-2027,95.04,19.96,115.0
+HLD-TK-00991,salesreceipt_ticket,T2025-00991,2025-11-14,posted,CONT-247,Pedido Shopify #NS-2028,95.04,19.96,115.0
+HLD-TK-00992,salesreceipt_ticket,T2025-00992,2025-11-14,posted,CONT-759,Pedido Shopify #NS-2029,132.23,27.77,160.0
+HLD-TK-00993,salesreceipt_ticket,T2025-00993,2025-11-14,posted,CONT-760,Pedido Shopify #NS-2030,99.17,20.83,120.0
+HLD-TK-00994,salesreceipt_ticket,T2025-00994,2025-11-14,posted,CONT-761,Pedido Shopify #NS-2031,82.64,17.36,100.0
+HLD-TK-00995,salesreceipt_ticket,T2025-00995,2025-11-14,posted,CONT-628,Pedido Shopify #NS-2032,107.44,22.56,130.0
+HLD-TK-00996,salesreceipt_ticket,T2025-00996,2025-11-14,posted,CONT-20,Pedido Shopify #NS-2033,95.04,19.96,115.0
+HLD-TK-00997,salesreceipt_ticket,T2025-00997,2025-11-15,posted,CONT-762,Pedido Shopify #NS-2034,119.83,25.17,145.0
+HLD-TK-00998,salesreceipt_ticket,T2025-00998,2025-11-15,posted,CONT-707,Pedido Shopify #NS-2035,95.04,19.96,115.0
+HLD-TK-00999,salesreceipt_ticket,T2025-00999,2025-11-15,posted,CONT-343,Pedido Shopify #NS-2036,132.23,27.77,160.0
+HLD-TK-01000,salesreceipt_ticket,T2025-01000,2025-11-15,posted,CONT-763,Pedido Shopify #NS-2037,107.44,22.56,130.0
+HLD-TK-01001,salesreceipt_ticket,T2025-01001,2025-11-15,posted,CONT-764,Pedido Shopify #NS-2038,119.83,25.17,145.0
+HLD-TK-01002,salesreceipt_ticket,T2025-01002,2025-11-15,posted,CONT-765,Pedido Shopify #NS-2039,95.04,19.96,115.0
+HLD-TK-01003,salesreceipt_ticket,T2025-01003,2025-11-15,posted,CONT-766,Pedido Shopify #NS-2040,132.23,27.77,160.0
+HLD-TK-01004,salesreceipt_ticket,T2025-01004,2025-11-15,posted,CONT-767,Pedido Shopify #NS-2041,95.04,19.96,115.0
+HLD-TK-01005,salesreceipt_ticket,T2025-01005,2025-11-15,posted,CONT-336,Pedido Shopify #NS-2042,99.17,20.83,120.0
+HLD-TK-01006,salesreceipt_ticket,T2025-01006,2025-11-15,posted,CONT-768,Pedido Shopify #NS-2043,99.17,20.83,120.0
+HLD-TK-01007,salesreceipt_ticket,T2025-01007,2025-11-15,posted,CONT-769,Pedido Shopify #NS-2044,107.44,22.56,130.0
+HLD-TK-01008,salesreceipt_ticket,T2025-01008,2025-11-15,posted,CONT-770,Pedido Shopify #NS-2045,95.04,19.96,115.0
+HLD-TK-01009,salesreceipt_ticket,T2025-01009,2025-11-16,posted,CONT-771,Pedido Shopify #NS-2046,95.04,19.96,115.0
+HLD-TK-01010,salesreceipt_ticket,T2025-01010,2025-11-16,posted,CONT-772,Pedido Shopify #NS-2047,107.44,22.56,130.0
+HLD-TK-01011,salesreceipt_ticket,T2025-01011,2025-11-16,posted,CONT-387,Pedido Shopify #NS-2048,95.04,19.96,115.0
+HLD-RC-00101,creditnote,R2025-00101,2025-11-21,posted,CONT-387,Abono #NS-2048,-95.04,-19.96,-115.0
+HLD-TK-01012,salesreceipt_ticket,T2025-01012,2025-11-16,posted,CONT-664,Pedido Shopify #NS-2049,95.04,19.96,115.0
+HLD-TK-01013,salesreceipt_ticket,T2025-01013,2025-11-17,posted,CONT-773,Pedido Shopify #NS-2050,86.78,18.22,105.0
+HLD-RC-00102,creditnote,R2025-00102,2025-12-01,posted,CONT-773,Abono #NS-2050,-86.78,-18.22,-105.0
+HLD-TK-01014,salesreceipt_ticket,T2025-01014,2025-11-17,posted,CONT-602,Pedido Shopify #NS-2051,95.04,19.96,115.0
+HLD-TK-01015,salesreceipt_ticket,T2025-01015,2025-11-17,posted,CONT-774,Pedido Shopify #NS-2052,95.04,19.96,115.0
+HLD-RC-00103,creditnote,R2025-00103,2025-12-07,posted,CONT-774,Abono #NS-2052,-95.04,-19.96,-115.0
+HLD-TK-01016,salesreceipt_ticket,T2025-01016,2025-11-17,posted,CONT-775,Pedido Shopify #NS-2053,95.04,19.96,115.0
+HLD-TK-01017,salesreceipt_ticket,T2025-01017,2025-11-17,posted,CONT-776,Pedido Shopify #NS-2054,95.04,19.96,115.0
+HLD-TK-01018,salesreceipt_ticket,T2025-01018,2025-11-17,posted,CONT-414,Pedido Shopify #NS-2055,95.04,19.96,115.0
+HLD-TK-01019,salesreceipt_ticket,T2025-01019,2025-11-17,posted,CONT-246,Pedido Shopify #NS-2056,95.04,19.96,115.0
+HLD-TK-01020,salesreceipt_ticket,T2025-01020,2025-11-17,posted,CONT-777,Pedido Shopify #NS-2057,107.44,22.56,130.0
+HLD-TK-01021,salesreceipt_ticket,T2025-01021,2025-11-17,posted,CONT-778,Pedido Shopify #NS-2058,132.23,27.77,160.0
+HLD-TK-01022,salesreceipt_ticket,T2025-01022,2025-11-18,posted,CONT-779,Pedido Shopify #NS-2059,132.23,27.77,160.0
+HLD-TK-01023,salesreceipt_ticket,T2025-01023,2025-11-18,posted,CONT-262,Pedido Shopify #NS-2060,95.04,19.96,115.0
+HLD-TK-01024,salesreceipt_ticket,T2025-01024,2025-11-19,posted,CONT-780,Pedido Shopify #NS-2061,107.44,22.56,130.0
+HLD-TK-01025,salesreceipt_ticket,T2025-01025,2025-11-19,posted,CONT-781,Pedido Shopify #NS-2062,95.04,19.96,115.0
+HLD-TK-01026,salesreceipt_ticket,T2025-01026,2025-11-19,posted,CONT-782,Pedido Shopify #NS-2063,86.78,18.22,105.0
+HLD-RC-00104,creditnote,R2025-00104,2025-11-30,posted,CONT-782,Abono #NS-2063,-86.78,-18.22,-105.0
+HLD-TK-01027,salesreceipt_ticket,T2025-01027,2025-11-19,posted,CONT-784,Pedido Shopify #NS-2065,107.44,22.56,130.0
+HLD-TK-01028,salesreceipt_ticket,T2025-01028,2025-11-19,posted,CONT-374,Pedido Shopify #NS-2066,107.44,22.56,130.0
+HLD-TK-01029,salesreceipt_ticket,T2025-01029,2025-11-20,posted,CONT-785,Pedido Shopify #NS-2067,107.44,22.56,130.0
+HLD-RC-00105,creditnote,R2025-00105,2025-11-28,posted,CONT-785,Abono #NS-2067,-107.44,-22.56,-130.0
+HLD-TK-01030,salesreceipt_ticket,T2025-01030,2025-11-20,posted,CONT-132,Pedido Shopify #NS-2068,95.04,19.96,115.0
+HLD-TK-01031,salesreceipt_ticket,T2025-01031,2025-11-20,posted,CONT-786,Pedido Shopify #NS-2069,107.44,22.56,130.0
+HLD-RC-00106,creditnote,R2025-00106,2025-12-07,posted,CONT-786,Abono #NS-2069,-107.44,-22.56,-130.0
+HLD-TK-01032,salesreceipt_ticket,T2025-01032,2025-11-20,posted,CONT-787,Pedido Shopify #NS-2070,107.44,22.56,130.0
+HLD-TK-01033,salesreceipt_ticket,T2025-01033,2025-11-20,posted,CONT-788,Pedido Shopify #NS-2071,82.64,17.36,100.0
+HLD-TK-01034,salesreceipt_ticket,T2025-01034,2025-11-20,posted,CONT-789,Pedido Shopify #NS-2072,95.04,19.96,115.0
+HLD-TK-01035,salesreceipt_ticket,T2025-01035,2025-11-20,posted,CONT-143,Pedido Shopify #NS-2073,95.04,19.96,115.0
+HLD-TK-01036,salesreceipt_ticket,T2025-01036,2025-11-20,posted,CONT-791,Pedido Shopify #NS-2075,107.44,22.56,130.0
+HLD-TK-01037,salesreceipt_ticket,T2025-01037,2025-11-21,posted,CONT-792,Pedido Shopify #NS-2076,107.44,22.56,130.0
+HLD-TK-01038,salesreceipt_ticket,T2025-01038,2025-11-21,posted,CONT-793,Pedido Shopify #NS-2078,95.04,19.96,115.0
+HLD-TK-01039,salesreceipt_ticket,T2025-01039,2025-11-21,posted,CONT-794,Pedido Shopify #NS-2079,95.04,19.96,115.0
+HLD-RC-00107,creditnote,R2025-00107,2025-11-28,posted,CONT-794,Abono #NS-2079,-95.04,-19.96,-115.0
+HLD-TK-01040,salesreceipt_ticket,T2025-01040,2025-11-21,posted,CONT-795,Pedido Shopify #NS-2080,144.63,30.37,175.0
+HLD-TK-01041,salesreceipt_ticket,T2025-01041,2025-11-21,posted,CONT-797,Pedido Shopify #NS-2082,107.44,22.56,130.0
+HLD-TK-01042,salesreceipt_ticket,T2025-01042,2025-11-21,posted,CONT-798,Pedido Shopify #NS-2083,107.44,22.56,130.0
+HLD-TK-01043,salesreceipt_ticket,T2025-01043,2025-11-22,posted,CONT-799,Pedido Shopify #NS-2084,95.04,19.96,115.0
+HLD-TK-01044,salesreceipt_ticket,T2025-01044,2025-11-22,posted,CONT-173,Pedido Shopify #NS-2085,95.04,19.96,115.0
+HLD-TK-01045,salesreceipt_ticket,T2025-01045,2025-11-22,posted,CONT-800,Pedido Shopify #NS-2086,132.23,27.77,160.0
+HLD-TK-01046,salesreceipt_ticket,T2025-01046,2025-11-22,posted,CONT-801,Pedido Shopify #NS-2087,95.04,19.96,115.0
+HLD-TK-01047,salesreceipt_ticket,T2025-01047,2025-11-22,posted,CONT-802,Pedido Shopify #NS-2088,132.23,27.77,160.0
+HLD-TK-01048,salesreceipt_ticket,T2025-01048,2025-11-22,posted,CONT-803,Pedido Shopify #NS-2089,86.78,18.22,105.0
+HLD-TK-01049,salesreceipt_ticket,T2025-01049,2025-11-23,posted,CONT-804,Pedido Shopify #NS-2090,95.04,19.96,115.0
+HLD-TK-01050,salesreceipt_ticket,T2025-01050,2025-11-23,posted,CONT-608,Pedido Shopify #NS-2091,86.78,18.22,105.0
+HLD-TK-01051,salesreceipt_ticket,T2025-01051,2025-11-23,posted,CONT-805,Pedido Shopify #NS-2092,95.04,19.96,115.0
+HLD-TK-01052,salesreceipt_ticket,T2025-01052,2025-11-23,posted,CONT-806,Pedido Shopify #NS-2093,95.04,19.96,115.0
+HLD-TK-01053,salesreceipt_ticket,T2025-01053,2025-11-23,posted,CONT-807,Pedido Shopify #NS-2094,107.44,22.56,130.0
+HLD-TK-01054,salesreceipt_ticket,T2025-01054,2025-11-23,posted,CONT-808,Pedido Shopify #NS-2095,95.04,19.96,115.0
+HLD-TK-01055,salesreceipt_ticket,T2025-01055,2025-11-23,posted,CONT-809,Pedido Shopify #NS-2096,95.04,19.96,115.0
+HLD-TK-01056,salesreceipt_ticket,T2025-01056,2025-11-23,posted,CONT-192,Pedido Shopify #NS-2097,95.04,19.96,115.0
+HLD-TK-01057,salesreceipt_ticket,T2025-01057,2025-11-23,posted,CONT-810,Pedido Shopify #NS-2098,107.44,22.56,130.0
+HLD-TK-01058,salesreceipt_ticket,T2025-01058,2025-11-23,posted,CONT-699,Pedido Shopify #NS-2099,181.82,38.18,220.0
+HLD-TK-01059,salesreceipt_ticket,T2025-01059,2025-11-23,posted,CONT-811,Pedido Shopify #NS-2100,144.63,30.37,175.0
+HLD-TK-01060,salesreceipt_ticket,T2025-01060,2025-11-23,posted,CONT-812,Pedido Shopify #NS-2101,95.04,19.96,115.0
+HLD-TK-01061,salesreceipt_ticket,T2025-01061,2025-11-24,posted,CONT-813,Pedido Shopify #NS-2102,95.04,19.96,115.0
+HLD-TK-01062,salesreceipt_ticket,T2025-01062,2025-11-24,posted,CONT-67,Pedido Shopify #NS-2103,95.04,19.96,115.0
+HLD-TK-01063,salesreceipt_ticket,T2025-01063,2025-11-24,posted,CONT-726,Pedido Shopify #NS-2104,132.23,27.77,160.0
+HLD-TK-01064,salesreceipt_ticket,T2025-01064,2025-11-25,posted,CONT-814,Pedido Shopify #NS-2105,95.04,19.96,115.0
+HLD-TK-01065,salesreceipt_ticket,T2025-01065,2025-11-25,posted,CONT-393,Pedido Shopify #NS-2106,132.23,27.77,160.0
+HLD-RC-00108,creditnote,R2025-00108,2025-12-06,posted,CONT-393,Abono #NS-2106,-132.23,-27.77,-160.0
+HLD-TK-01066,salesreceipt_ticket,T2025-01066,2025-11-25,posted,CONT-815,Pedido Shopify #NS-2107,144.63,30.37,175.0
+HLD-TK-01067,salesreceipt_ticket,T2025-01067,2025-11-25,posted,CONT-816,Pedido Shopify #NS-2108,95.04,19.96,115.0
+HLD-TK-01068,salesreceipt_ticket,T2025-01068,2025-11-25,posted,CONT-817,Pedido Shopify #NS-2109,99.17,20.83,120.0
+HLD-RC-00109,creditnote,R2025-00109,2025-12-09,posted,CONT-817,Abono #NS-2109,-99.17,-20.83,-120.0
+HLD-TK-01069,salesreceipt_ticket,T2025-01069,2025-11-25,posted,CONT-111,Pedido Shopify #NS-2110,86.78,18.22,105.0
+HLD-TK-01070,salesreceipt_ticket,T2025-01070,2025-11-25,posted,CONT-818,Pedido Shopify #NS-2111,107.44,22.56,130.0
+HLD-TK-01071,salesreceipt_ticket,T2025-01071,2025-11-26,posted,CONT-177,Pedido Shopify #NS-2112,95.04,19.96,115.0
+HLD-RC-00110,creditnote,R2025-00110,2025-12-08,posted,CONT-177,Abono #NS-2112,-95.04,-19.96,-115.0
+HLD-TK-01072,salesreceipt_ticket,T2025-01072,2025-11-26,posted,CONT-819,Pedido Shopify #NS-2113,132.23,27.77,160.0
+HLD-TK-01073,salesreceipt_ticket,T2025-01073,2025-11-26,posted,CONT-820,Pedido Shopify #NS-2114,107.44,22.56,130.0
+HLD-RC-00111,creditnote,R2025-00111,2025-12-11,posted,CONT-820,Abono #NS-2114,-107.44,-22.56,-130.0
+HLD-TK-01074,salesreceipt_ticket,T2025-01074,2025-11-26,posted,CONT-821,Pedido Shopify #NS-2115,95.04,19.96,115.0
+HLD-TK-01075,salesreceipt_ticket,T2025-01075,2025-11-26,posted,CONT-822,Pedido Shopify #NS-2116,144.63,30.37,175.0
+HLD-TK-01076,salesreceipt_ticket,T2025-01076,2025-11-27,posted,CONT-735,Pedido Shopify #NS-2117,86.78,18.22,105.0
+HLD-TK-01077,salesreceipt_ticket,T2025-01077,2025-11-27,posted,CONT-823,Pedido Shopify #NS-2118,107.44,22.56,130.0
+HLD-TK-01078,salesreceipt_ticket,T2025-01078,2025-11-27,posted,CONT-824,Pedido Shopify #NS-2119,107.44,22.56,130.0
+HLD-RC-00112,creditnote,R2025-00112,2025-12-02,posted,CONT-824,Abono #NS-2119,-107.44,-22.56,-130.0
+HLD-TK-01079,salesreceipt_ticket,T2025-01079,2025-11-28,posted,CONT-826,Pedido Shopify #NS-2121,107.44,22.56,130.0
+HLD-TK-01080,salesreceipt_ticket,T2025-01080,2025-11-28,posted,CONT-827,Pedido Shopify #NS-2122,99.17,20.83,120.0
+HLD-RC-00113,creditnote,R2025-00113,2025-12-18,posted,CONT-827,Abono #NS-2122,-99.17,-20.83,-120.0
+HLD-TK-01081,salesreceipt_ticket,T2025-01081,2025-11-28,posted,CONT-89,Pedido Shopify #NS-2123,95.04,19.96,115.0
+HLD-TK-01082,salesreceipt_ticket,T2025-01082,2025-11-28,posted,CONT-828,Pedido Shopify #NS-2124,95.04,19.96,115.0
+HLD-TK-01083,salesreceipt_ticket,T2025-01083,2025-11-28,posted,CONT-829,Pedido Shopify #NS-2125,107.44,22.56,130.0
+HLD-TK-01084,salesreceipt_ticket,T2025-01084,2025-11-28,posted,CONT-830,Pedido Shopify #NS-2126,132.23,27.77,160.0
+HLD-TK-01085,salesreceipt_ticket,T2025-01085,2025-11-29,posted,CONT-831,Pedido Shopify #NS-2127,95.04,19.96,115.0
+HLD-TK-01086,salesreceipt_ticket,T2025-01086,2025-11-29,posted,CONT-832,Pedido Shopify #NS-2128,95.04,19.96,115.0
+HLD-RC-00114,creditnote,R2025-00114,2025-12-07,posted,CONT-832,Abono #NS-2128,-95.04,-19.96,-115.0
+HLD-TK-01087,salesreceipt_ticket,T2025-01087,2025-11-30,posted,CONT-833,Pedido Shopify #NS-2129,95.04,19.96,115.0
+HLD-TK-01088,salesreceipt_ticket,T2025-01088,2025-11-30,posted,CONT-834,Pedido Shopify #NS-2130,144.63,30.37,175.0
+HLD-TK-01089,salesreceipt_ticket,T2025-01089,2025-12-01,posted,CONT-559,Pedido Shopify #NS-2131,95.04,19.96,115.0
+HLD-TK-01090,salesreceipt_ticket,T2025-01090,2025-12-01,posted,CONT-835,Pedido Shopify #NS-2132,107.44,22.56,130.0
+HLD-TK-01091,salesreceipt_ticket,T2025-01091,2025-12-01,posted,CONT-291,Pedido Shopify #NS-2133,95.04,19.96,115.0
+HLD-TK-01092,salesreceipt_ticket,T2025-01092,2025-12-01,posted,CONT-750,Pedido Shopify #NS-2134,107.44,22.56,130.0
+HLD-TK-01093,salesreceipt_ticket,T2025-01093,2025-12-01,posted,CONT-649,Pedido Shopify #NS-2135,99.17,20.83,120.0
+HLD-TK-01094,salesreceipt_ticket,T2025-01094,2025-12-01,posted,CONT-836,Pedido Shopify #NS-2136,132.23,27.77,160.0
+HLD-TK-01095,salesreceipt_ticket,T2025-01095,2025-12-02,posted,CONT-837,Pedido Shopify #NS-2137,107.44,22.56,130.0
+HLD-RC-00115,creditnote,R2025-00115,2025-12-20,posted,CONT-837,Abono #NS-2137,-107.44,-22.56,-130.0
+HLD-TK-01096,salesreceipt_ticket,T2025-01096,2025-12-02,posted,CONT-838,Pedido Shopify #NS-2138,99.17,20.83,120.0
+HLD-TK-01097,salesreceipt_ticket,T2025-01097,2025-12-02,posted,CONT-719,Pedido Shopify #NS-2139,107.44,22.56,130.0
+HLD-TK-01098,salesreceipt_ticket,T2025-01098,2025-12-02,posted,CONT-839,Pedido Shopify #NS-2140,107.44,22.56,130.0
+HLD-TK-01099,salesreceipt_ticket,T2025-01099,2025-12-03,posted,CONT-840,Pedido Shopify #NS-2141,132.23,27.77,160.0
+HLD-RC-00116,creditnote,R2025-00116,2025-12-24,posted,CONT-840,Abono #NS-2141,-132.23,-27.77,-160.0
+HLD-TK-01100,salesreceipt_ticket,T2025-01100,2025-12-03,posted,CONT-133,Pedido Shopify #NS-2142,86.78,18.22,105.0
+HLD-TK-01101,salesreceipt_ticket,T2025-01101,2025-12-03,posted,CONT-841,Pedido Shopify #NS-2143,95.04,19.96,115.0
+HLD-TK-01102,salesreceipt_ticket,T2025-01102,2025-12-03,posted,CONT-842,Pedido Shopify #NS-2144,95.04,19.96,115.0
+HLD-TK-01103,salesreceipt_ticket,T2025-01103,2025-12-04,posted,CONT-364,Pedido Shopify #NS-2145,107.44,22.56,130.0
+HLD-TK-01104,salesreceipt_ticket,T2025-01104,2025-12-04,posted,CONT-843,Pedido Shopify #NS-2146,95.04,19.96,115.0
+HLD-TK-01105,salesreceipt_ticket,T2025-01105,2025-12-04,posted,CONT-844,Pedido Shopify #NS-2147,132.23,27.77,160.0
+HLD-TK-01106,salesreceipt_ticket,T2025-01106,2025-12-04,posted,CONT-845,Pedido Shopify #NS-2148,107.44,22.56,130.0
+HLD-TK-01107,salesreceipt_ticket,T2025-01107,2025-12-04,posted,CONT-846,Pedido Shopify #NS-2149,107.44,22.56,130.0
+HLD-TK-01108,salesreceipt_ticket,T2025-01108,2025-12-04,posted,CONT-595,Pedido Shopify #NS-2150,99.17,20.83,120.0
+HLD-RC-00117,creditnote,R2025-00117,2025-12-09,posted,CONT-595,Abono #NS-2150,-99.17,-20.83,-120.0
+HLD-TK-01109,salesreceipt_ticket,T2025-01109,2025-12-04,posted,CONT-476,Pedido Shopify #NS-2151,95.04,19.96,115.0
+HLD-TK-01110,salesreceipt_ticket,T2025-01110,2025-12-04,posted,CONT-847,Pedido Shopify #NS-2152,95.04,19.96,115.0
+HLD-TK-01111,salesreceipt_ticket,T2025-01111,2025-12-04,posted,CONT-42,Pedido Shopify #NS-2153,144.63,30.37,175.0
+HLD-TK-01112,salesreceipt_ticket,T2025-01112,2025-12-04,posted,CONT-848,Pedido Shopify #NS-2154,107.44,22.56,130.0
+HLD-RC-00118,creditnote,R2025-00118,2025-12-17,posted,CONT-848,Abono #NS-2154,-107.44,-22.56,-130.0
+HLD-TK-01113,salesreceipt_ticket,T2025-01113,2025-12-04,posted,CONT-849,Pedido Shopify #NS-2155,107.44,22.56,130.0
+HLD-TK-01114,salesreceipt_ticket,T2025-01114,2025-12-05,posted,CONT-850,Pedido Shopify #NS-2156,107.44,22.56,130.0
+HLD-TK-01115,salesreceipt_ticket,T2025-01115,2025-12-05,posted,CONT-579,Pedido Shopify #NS-2157,95.04,19.96,115.0
+HLD-TK-01116,salesreceipt_ticket,T2025-01116,2025-12-05,posted,CONT-19,Pedido Shopify #NS-2158,95.04,19.96,115.0
+HLD-RC-00119,creditnote,R2025-00119,2025-12-11,posted,CONT-19,Abono #NS-2158,-95.04,-19.96,-115.0
+HLD-TK-01117,salesreceipt_ticket,T2025-01117,2025-12-06,posted,CONT-292,Pedido Shopify #NS-2160,95.04,19.96,115.0
+HLD-TK-01118,salesreceipt_ticket,T2025-01118,2025-12-06,posted,CONT-852,Pedido Shopify #NS-2161,107.44,22.56,130.0
+HLD-TK-01119,salesreceipt_ticket,T2025-01119,2025-12-06,posted,CONT-853,Pedido Shopify #NS-2162,95.04,19.96,115.0
+HLD-TK-01120,salesreceipt_ticket,T2025-01120,2025-12-06,posted,CONT-854,Pedido Shopify #NS-2163,95.04,19.96,115.0
+HLD-TK-01121,salesreceipt_ticket,T2025-01121,2025-12-07,posted,CONT-855,Pedido Shopify #NS-2164,95.04,19.96,115.0
+HLD-RC-00120,creditnote,R2025-00120,2025-12-21,posted,CONT-855,Abono #NS-2164,-95.04,-19.96,-115.0
+HLD-TK-01122,salesreceipt_ticket,T2025-01122,2025-12-07,posted,CONT-856,Pedido Shopify #NS-2165,107.44,22.56,130.0
+HLD-TK-01123,salesreceipt_ticket,T2025-01123,2025-12-07,posted,CONT-396,Pedido Shopify #NS-2166,95.04,19.96,115.0
+HLD-TK-01124,salesreceipt_ticket,T2025-01124,2025-12-07,posted,CONT-857,Pedido Shopify #NS-2167,107.44,22.56,130.0
+HLD-TK-01125,salesreceipt_ticket,T2025-01125,2025-12-07,posted,CONT-859,Pedido Shopify #NS-2169,95.04,19.96,115.0
+HLD-TK-01126,salesreceipt_ticket,T2025-01126,2025-12-07,posted,CONT-860,Pedido Shopify #NS-2170,95.04,19.96,115.0
+HLD-TK-01127,salesreceipt_ticket,T2025-01127,2025-12-08,posted,CONT-861,Pedido Shopify #NS-2171,107.44,22.56,130.0
+HLD-TK-01128,salesreceipt_ticket,T2025-01128,2025-12-08,posted,CONT-607,Pedido Shopify #NS-2172,95.04,19.96,115.0
+HLD-TK-01129,salesreceipt_ticket,T2025-01129,2025-12-08,posted,CONT-862,Pedido Shopify #NS-2173,107.44,22.56,130.0
+HLD-TK-01130,salesreceipt_ticket,T2025-01130,2025-12-08,posted,CONT-863,Pedido Shopify #NS-2174,95.04,19.96,115.0
+HLD-TK-01131,salesreceipt_ticket,T2025-01131,2025-12-08,posted,CONT-864,Pedido Shopify #NS-2175,95.04,19.96,115.0
+HLD-RC-00121,creditnote,R2025-00121,2025-12-15,posted,CONT-864,Abono #NS-2175,-95.04,-19.96,-115.0
+HLD-TK-01132,salesreceipt_ticket,T2025-01132,2025-12-08,posted,CONT-176,Pedido Shopify #NS-2176,107.44,22.56,130.0
+HLD-TK-01133,salesreceipt_ticket,T2025-01133,2025-12-08,posted,CONT-865,Pedido Shopify #NS-2177,95.04,19.96,115.0
+HLD-TK-01134,salesreceipt_ticket,T2025-01134,2025-12-09,posted,CONT-686,Pedido Shopify #NS-2178,132.23,27.77,160.0
+HLD-RC-00122,creditnote,R2025-00122,2025-12-28,posted,CONT-686,Abono #NS-2178,-132.23,-27.77,-160.0
+HLD-TK-01135,salesreceipt_ticket,T2025-01135,2025-12-09,posted,CONT-43,Pedido Shopify #NS-2179,95.04,19.96,115.0
+HLD-TK-01136,salesreceipt_ticket,T2025-01136,2025-12-09,posted,CONT-866,Pedido Shopify #NS-2180,132.23,27.77,160.0
+HLD-TK-01137,salesreceipt_ticket,T2025-01137,2025-12-09,posted,CONT-867,Pedido Shopify #NS-2181,107.44,22.56,130.0
+HLD-TK-01138,salesreceipt_ticket,T2025-01138,2025-12-09,posted,CONT-868,Pedido Shopify #NS-2182,86.78,18.22,105.0
+HLD-TK-01139,salesreceipt_ticket,T2025-01139,2025-12-09,posted,CONT-659,Pedido Shopify #NS-2183,95.04,19.96,115.0
+HLD-TK-01140,salesreceipt_ticket,T2025-01140,2025-12-09,posted,CONT-846,Pedido Shopify #NS-2184,107.44,22.56,130.0
+HLD-TK-01141,salesreceipt_ticket,T2025-01141,2025-12-09,posted,CONT-869,Pedido Shopify #NS-2185,95.04,19.96,115.0
+HLD-TK-01142,salesreceipt_ticket,T2025-01142,2025-12-09,posted,CONT-342,Pedido Shopify #NS-2186,95.04,19.96,115.0
+HLD-TK-01143,salesreceipt_ticket,T2025-01143,2025-12-09,posted,CONT-870,Pedido Shopify #NS-2187,95.04,19.96,115.0
+HLD-TK-01144,salesreceipt_ticket,T2025-01144,2025-12-10,posted,CONT-160,Pedido Shopify #NS-2188,132.23,27.77,160.0
+HLD-TK-01145,salesreceipt_ticket,T2025-01145,2025-12-10,posted,CONT-871,Pedido Shopify #NS-2189,86.78,18.22,105.0
+HLD-RC-00123,creditnote,R2025-00123,2025-12-29,posted,CONT-871,Abono #NS-2189,-86.78,-18.22,-105.0
+HLD-TK-01146,salesreceipt_ticket,T2025-01146,2025-12-10,posted,CONT-872,Pedido Shopify #NS-2190,95.04,19.96,115.0
+HLD-TK-01147,salesreceipt_ticket,T2025-01147,2025-12-10,posted,CONT-873,Pedido Shopify #NS-2191,181.82,38.18,220.0
+HLD-TK-01148,salesreceipt_ticket,T2025-01148,2025-12-10,posted,CONT-874,Pedido Shopify #NS-2192,95.04,19.96,115.0
+HLD-TK-01149,salesreceipt_ticket,T2025-01149,2025-12-10,posted,CONT-70,Pedido Shopify #NS-2193,107.44,22.56,130.0
+HLD-TK-01150,salesreceipt_ticket,T2025-01150,2025-12-11,posted,CONT-720,Pedido Shopify #NS-2195,95.04,19.96,115.0
+HLD-TK-01151,salesreceipt_ticket,T2025-01151,2025-12-11,posted,CONT-875,Pedido Shopify #NS-2196,95.04,19.96,115.0
+HLD-TK-01152,salesreceipt_ticket,T2025-01152,2025-12-11,posted,CONT-876,Pedido Shopify #NS-2197,95.04,19.96,115.0
+HLD-TK-01153,salesreceipt_ticket,T2025-01153,2025-12-11,posted,CONT-877,Pedido Shopify #NS-2198,95.04,19.96,115.0
+HLD-TK-01154,salesreceipt_ticket,T2025-01154,2025-12-12,posted,CONT-845,Pedido Shopify #NS-2199,107.44,22.56,130.0
+HLD-TK-01155,salesreceipt_ticket,T2025-01155,2025-12-12,posted,CONT-878,Pedido Shopify #NS-2200,95.04,19.96,115.0
+HLD-TK-01156,salesreceipt_ticket,T2025-01156,2025-12-12,posted,CONT-879,Pedido Shopify #NS-2201,95.04,19.96,115.0
+HLD-TK-01157,salesreceipt_ticket,T2025-01157,2025-12-12,posted,CONT-880,Pedido Shopify #NS-2202,107.44,22.56,130.0
+HLD-TK-01158,salesreceipt_ticket,T2025-01158,2025-12-12,posted,CONT-881,Pedido Shopify #NS-2203,95.04,19.96,115.0
+HLD-TK-01159,salesreceipt_ticket,T2025-01159,2025-12-12,posted,CONT-344,Pedido Shopify #NS-2204,107.44,22.56,130.0
+HLD-TK-01160,salesreceipt_ticket,T2025-01160,2025-12-13,posted,CONT-882,Pedido Shopify #NS-2205,86.78,18.22,105.0
+HLD-TK-01161,salesreceipt_ticket,T2025-01161,2025-12-13,posted,CONT-883,Pedido Shopify #NS-2206,132.23,27.77,160.0
+HLD-TK-01162,salesreceipt_ticket,T2025-01162,2025-12-13,posted,CONT-884,Pedido Shopify #NS-2207,107.44,22.56,130.0
+HLD-TK-01163,salesreceipt_ticket,T2025-01163,2025-12-13,posted,CONT-885,Pedido Shopify #NS-2208,99.17,20.83,120.0
+HLD-TK-01164,salesreceipt_ticket,T2025-01164,2025-12-13,posted,CONT-886,Pedido Shopify #NS-2209,95.04,19.96,115.0
+HLD-RC-00124,creditnote,R2025-00124,2025-12-29,posted,CONT-886,Abono #NS-2209,-95.04,-19.96,-115.0
+HLD-TK-01165,salesreceipt_ticket,T2025-01165,2025-12-13,posted,CONT-230,Pedido Shopify #NS-2210,107.44,22.56,130.0
+HLD-TK-01166,salesreceipt_ticket,T2025-01166,2025-12-13,posted,CONT-887,Pedido Shopify #NS-2211,95.04,19.96,115.0
+HLD-TK-01167,salesreceipt_ticket,T2025-01167,2025-12-14,posted,CONT-888,Pedido Shopify #NS-2212,95.04,19.96,115.0
+HLD-TK-01168,salesreceipt_ticket,T2025-01168,2025-12-14,posted,CONT-835,Pedido Shopify #NS-2213,95.04,19.96,115.0
+HLD-TK-01169,salesreceipt_ticket,T2025-01169,2025-12-14,posted,CONT-889,Pedido Shopify #NS-2214,95.04,19.96,115.0
+HLD-TK-01170,salesreceipt_ticket,T2025-01170,2025-12-14,posted,CONT-62,Pedido Shopify #NS-2215,95.04,19.96,115.0
+HLD-TK-01171,salesreceipt_ticket,T2025-01171,2025-12-14,posted,CONT-108,Pedido Shopify #NS-2216,95.04,19.96,115.0
+HLD-TK-01172,salesreceipt_ticket,T2025-01172,2025-12-14,posted,CONT-75,Pedido Shopify #NS-2217,107.44,22.56,130.0
+HLD-RC-00125,creditnote,R2025-00125,2025-12-27,posted,CONT-75,Abono #NS-2217,-107.44,-22.56,-130.0
+HLD-TK-01173,salesreceipt_ticket,T2025-01173,2025-12-14,posted,CONT-890,Pedido Shopify #NS-2218,132.23,27.77,160.0
+HLD-TK-01174,salesreceipt_ticket,T2025-01174,2025-12-15,posted,CONT-891,Pedido Shopify #NS-2219,107.44,22.56,130.0
+HLD-TK-01175,salesreceipt_ticket,T2025-01175,2025-12-15,posted,CONT-892,Pedido Shopify #NS-2220,132.23,27.77,160.0
+HLD-TK-01176,salesreceipt_ticket,T2025-01176,2025-12-15,posted,CONT-197,Pedido Shopify #NS-2221,132.23,27.77,160.0
+HLD-TK-01177,salesreceipt_ticket,T2025-01177,2025-12-15,posted,CONT-893,Pedido Shopify #NS-2222,144.63,30.37,175.0
+HLD-TK-01178,salesreceipt_ticket,T2025-01178,2025-12-15,posted,CONT-894,Pedido Shopify #NS-2223,132.23,27.77,160.0
+HLD-TK-01179,salesreceipt_ticket,T2025-01179,2025-12-15,posted,CONT-895,Pedido Shopify #NS-2224,107.44,22.56,130.0
+HLD-TK-01180,salesreceipt_ticket,T2025-01180,2025-12-16,posted,CONT-896,Pedido Shopify #NS-2225,95.04,19.96,115.0
+HLD-TK-01181,salesreceipt_ticket,T2025-01181,2025-12-16,posted,CONT-897,Pedido Shopify #NS-2226,107.44,22.56,130.0
+HLD-TK-01182,salesreceipt_ticket,T2025-01182,2025-12-16,posted,CONT-898,Pedido Shopify #NS-2227,107.44,22.56,130.0
+HLD-TK-01183,salesreceipt_ticket,T2025-01183,2025-12-17,posted,CONT-899,Pedido Shopify #NS-2228,86.78,18.22,105.0
+HLD-TK-01184,salesreceipt_ticket,T2025-01184,2025-12-17,posted,CONT-900,Pedido Shopify #NS-2229,86.78,18.22,105.0
+HLD-TK-01185,salesreceipt_ticket,T2025-01185,2025-12-17,posted,CONT-901,Pedido Shopify #NS-2230,95.04,19.96,115.0
+HLD-TK-01186,salesreceipt_ticket,T2025-01186,2025-12-17,posted,CONT-902,Pedido Shopify #NS-2231,86.78,18.22,105.0
+HLD-TK-01187,salesreceipt_ticket,T2025-01187,2025-12-18,posted,CONT-903,Pedido Shopify #NS-2232,95.04,19.96,115.0
+HLD-TK-01188,salesreceipt_ticket,T2025-01188,2025-12-18,posted,CONT-904,Pedido Shopify #NS-2233,107.44,22.56,130.0
+HLD-TK-01189,salesreceipt_ticket,T2025-01189,2025-12-18,posted,CONT-831,Pedido Shopify #NS-2234,132.23,27.77,160.0
+HLD-TK-01190,salesreceipt_ticket,T2025-01190,2025-12-18,posted,CONT-905,Pedido Shopify #NS-2235,95.04,19.96,115.0
+HLD-TK-01191,salesreceipt_ticket,T2025-01191,2025-12-18,posted,CONT-906,Pedido Shopify #NS-2236,95.04,19.96,115.0
+HLD-TK-01192,salesreceipt_ticket,T2025-01192,2025-12-18,posted,CONT-562,Pedido Shopify #NS-2237,95.04,19.96,115.0
+HLD-TK-01193,salesreceipt_ticket,T2025-01193,2025-12-19,posted,CONT-907,Pedido Shopify #NS-2238,107.44,22.56,130.0
+HLD-TK-01194,salesreceipt_ticket,T2025-01194,2025-12-19,posted,CONT-908,Pedido Shopify #NS-2239,95.04,19.96,115.0
+HLD-RC-00126,creditnote,R2025-00126,2025-12-25,posted,CONT-908,Abono #NS-2239,-95.04,-19.96,-115.0
+HLD-TK-01195,salesreceipt_ticket,T2025-01195,2025-12-19,posted,CONT-909,Pedido Shopify #NS-2240,99.17,20.83,120.0
+HLD-TK-01196,salesreceipt_ticket,T2025-01196,2025-12-20,posted,CONT-910,Pedido Shopify #NS-2241,95.04,19.96,115.0
+HLD-TK-01197,salesreceipt_ticket,T2025-01197,2025-12-20,posted,CONT-911,Pedido Shopify #NS-2242,95.04,19.96,115.0
+HLD-TK-01198,salesreceipt_ticket,T2025-01198,2025-12-20,posted,CONT-912,Pedido Shopify #NS-2243,107.44,22.56,130.0
+HLD-TK-01199,salesreceipt_ticket,T2025-01199,2025-12-20,posted,CONT-913,Pedido Shopify #NS-2244,95.04,19.96,115.0
+HLD-TK-01200,salesreceipt_ticket,T2025-01200,2025-12-20,posted,CONT-551,Pedido Shopify #NS-2245,99.17,20.83,120.0
+HLD-TK-01201,salesreceipt_ticket,T2025-01201,2025-12-20,posted,CONT-914,Pedido Shopify #NS-2246,99.17,20.83,120.0
+HLD-TK-01202,salesreceipt_ticket,T2025-01202,2025-12-20,posted,CONT-915,Pedido Shopify #NS-2247,107.44,22.56,130.0
+HLD-TK-01203,salesreceipt_ticket,T2025-01203,2025-12-21,posted,CONT-916,Pedido Shopify #NS-2248,95.04,19.96,115.0
+HLD-TK-01204,salesreceipt_ticket,T2025-01204,2025-12-21,posted,CONT-917,Pedido Shopify #NS-2249,181.82,38.18,220.0
+HLD-TK-01205,salesreceipt_ticket,T2025-01205,2025-12-21,posted,CONT-309,Pedido Shopify #NS-2250,95.04,19.96,115.0
+HLD-RC-00127,creditnote,R2025-00127,2026-01-04,posted,CONT-309,Abono #NS-2250,-95.04,-19.96,-115.0
+HLD-TK-01206,salesreceipt_ticket,T2025-01206,2025-12-21,posted,CONT-88,Pedido Shopify #NS-2251,86.78,18.22,105.0
+HLD-RC-00128,creditnote,R2025-00128,2025-12-28,posted,CONT-88,Abono #NS-2251,-86.78,-18.22,-105.0
+HLD-TK-01207,salesreceipt_ticket,T2025-01207,2025-12-21,posted,CONT-918,Pedido Shopify #NS-2252,144.63,30.37,175.0
+HLD-TK-01208,salesreceipt_ticket,T2025-01208,2025-12-21,posted,CONT-919,Pedido Shopify #NS-2253,95.04,19.96,115.0
+HLD-TK-01209,salesreceipt_ticket,T2025-01209,2025-12-21,posted,CONT-920,Pedido Shopify #NS-2254,86.78,18.22,105.0
+HLD-RC-00129,creditnote,R2025-00129,2025-12-30,posted,CONT-920,Abono #NS-2254,-86.78,-18.22,-105.0
+HLD-TK-01210,salesreceipt_ticket,T2025-01210,2025-12-21,posted,CONT-1,Pedido Shopify #NS-2255,95.04,19.96,115.0
+HLD-TK-01211,salesreceipt_ticket,T2025-01211,2025-12-21,posted,CONT-417,Pedido Shopify #NS-2256,144.63,30.37,175.0
+HLD-TK-01212,salesreceipt_ticket,T2025-01212,2025-12-22,posted,CONT-2,Pedido Shopify #NS-2257,95.04,19.96,115.0
+HLD-TK-01213,salesreceipt_ticket,T2025-01213,2025-12-22,posted,CONT-3,Pedido Shopify #NS-2258,132.23,27.77,160.0
+HLD-TK-01214,salesreceipt_ticket,T2025-01214,2025-12-22,posted,CONT-358,Pedido Shopify #NS-2259,95.04,19.96,115.0
+HLD-TK-01215,salesreceipt_ticket,T2025-01215,2025-12-22,posted,CONT-4,Pedido Shopify #NS-2260,95.04,19.96,115.0
+HLD-RC-00130,creditnote,R2025-00130,2026-01-08,posted,CONT-4,Abono #NS-2260,-95.04,-19.96,-115.0
+HLD-TK-01216,salesreceipt_ticket,T2025-01216,2025-12-23,posted,CONT-5,Pedido Shopify #NS-2261,95.04,19.96,115.0
+HLD-TK-01217,salesreceipt_ticket,T2025-01217,2025-12-23,posted,CONT-6,Pedido Shopify #NS-2262,95.04,19.96,115.0
+HLD-TK-01218,salesreceipt_ticket,T2025-01218,2025-12-23,posted,CONT-7,Pedido Shopify #NS-2264,107.44,22.56,130.0
+HLD-TK-01219,salesreceipt_ticket,T2025-01219,2025-12-23,posted,CONT-8,Pedido Shopify #NS-2265,95.04,19.96,115.0
+HLD-TK-01220,salesreceipt_ticket,T2025-01220,2025-12-23,posted,CONT-506,Pedido Shopify #NS-2266,107.44,22.56,130.0
+HLD-TK-01221,salesreceipt_ticket,T2025-01221,2025-12-23,posted,CONT-58,Pedido Shopify #NS-2267,107.44,22.56,130.0
+HLD-TK-01222,salesreceipt_ticket,T2025-01222,2025-12-23,posted,CONT-839,Pedido Shopify #NS-2268,95.04,19.96,115.0
+HLD-TK-01223,salesreceipt_ticket,T2025-01223,2025-12-24,posted,CONT-9,Pedido Shopify #NS-2269,181.82,38.18,220.0
+HLD-TK-01224,salesreceipt_ticket,T2025-01224,2025-12-24,posted,CONT-10,Pedido Shopify #NS-2270,95.04,19.96,115.0
+HLD-TK-01225,salesreceipt_ticket,T2025-01225,2025-12-24,posted,CONT-11,Pedido Shopify #NS-2271,95.04,19.96,115.0
+HLD-TK-01226,salesreceipt_ticket,T2025-01226,2025-12-24,posted,CONT-12,Pedido Shopify #NS-2272,95.04,19.96,115.0
+HLD-TK-01227,salesreceipt_ticket,T2025-01227,2025-12-25,posted,CONT-212,Pedido Shopify #NS-2273,107.44,22.56,130.0
+HLD-TK-01228,salesreceipt_ticket,T2025-01228,2025-12-26,posted,CONT-13,Pedido Shopify #NS-2274,99.17,20.83,120.0
+HLD-TK-01229,salesreceipt_ticket,T2025-01229,2025-12-26,posted,CONT-14,Pedido Shopify #NS-2275,95.04,19.96,115.0
+HLD-TK-01230,salesreceipt_ticket,T2025-01230,2025-12-26,posted,CONT-15,Pedido Shopify #NS-2276,86.78,18.22,105.0
+HLD-TK-01231,salesreceipt_ticket,T2025-01231,2025-12-26,posted,CONT-809,Pedido Shopify #NS-2277,95.04,19.96,115.0
+HLD-TK-01232,salesreceipt_ticket,T2025-01232,2025-12-26,posted,CONT-16,Pedido Shopify #NS-2278,107.44,22.56,130.0
+HLD-TK-01233,salesreceipt_ticket,T2025-01233,2025-12-26,posted,CONT-17,Pedido Shopify #NS-2279,95.04,19.96,115.0
+HLD-TK-01234,salesreceipt_ticket,T2025-01234,2025-12-26,posted,CONT-18,Pedido Shopify #NS-2280,107.44,22.56,130.0
+HLD-RC-00131,creditnote,R2025-00131,2026-01-06,posted,CONT-18,Abono #NS-2280,-107.44,-22.56,-130.0
+HLD-TK-01235,salesreceipt_ticket,T2025-01235,2025-12-27,posted,CONT-211,Pedido Shopify #NS-2281,107.44,22.56,130.0
+HLD-RC-00132,creditnote,R2025-00132,2026-01-14,posted,CONT-211,Abono #NS-2281,-107.44,-22.56,-130.0
+HLD-TK-01236,salesreceipt_ticket,T2025-01236,2025-12-27,posted,CONT-19,Pedido Shopify #NS-2282,132.23,27.77,160.0
+HLD-TK-01237,salesreceipt_ticket,T2025-01237,2025-12-27,posted,CONT-20,Pedido Shopify #NS-2283,107.44,22.56,130.0
+HLD-TK-01238,salesreceipt_ticket,T2025-01238,2025-12-27,posted,CONT-163,Pedido Shopify #NS-2284,95.04,19.96,115.0
+HLD-TK-01239,salesreceipt_ticket,T2025-01239,2025-12-27,posted,CONT-21,Pedido Shopify #NS-2285,86.78,18.22,105.0
+HLD-TK-01240,salesreceipt_ticket,T2025-01240,2025-12-28,posted,CONT-22,Pedido Shopify #NS-2286,95.04,19.96,115.0
+HLD-TK-01241,salesreceipt_ticket,T2025-01241,2025-12-28,posted,CONT-23,Pedido Shopify #NS-2287,95.04,19.96,115.0
+HLD-TK-01242,salesreceipt_ticket,T2025-01242,2025-12-28,posted,CONT-24,Pedido Shopify #NS-2288,181.82,38.18,220.0
+HLD-TK-01243,salesreceipt_ticket,T2025-01243,2025-12-28,posted,CONT-25,Pedido Shopify #NS-2289,95.04,19.96,115.0
+HLD-TK-01244,salesreceipt_ticket,T2025-01244,2025-12-28,posted,CONT-26,Pedido Shopify #NS-2290,86.78,18.22,105.0
+HLD-TK-01245,salesreceipt_ticket,T2025-01245,2025-12-28,posted,CONT-792,Pedido Shopify #NS-2291,95.04,19.96,115.0
+HLD-TK-01246,salesreceipt_ticket,T2025-01246,2025-12-28,posted,CONT-27,Pedido Shopify #NS-2292,107.44,22.56,130.0
+HLD-TK-01247,salesreceipt_ticket,T2025-01247,2025-12-28,draft,CONT-28,Pedido Shopify #NS-2293,95.04,19.96,115.0
+HLD-TK-01248,salesreceipt_ticket,T2025-01248,2025-12-29,draft,CONT-70,Pedido Shopify #NS-2294,107.44,22.56,130.0
+HLD-TK-01249,salesreceipt_ticket,T2025-01249,2025-12-29,draft,CONT-29,Pedido Shopify #NS-2295,95.04,19.96,115.0
+HLD-TK-01250,salesreceipt_ticket,T2025-01250,2025-12-29,draft,CONT-30,Pedido Shopify #NS-2296,181.82,38.18,220.0
+HLD-TK-01251,salesreceipt_ticket,T2025-01251,2025-12-30,draft,CONT-31,Pedido Shopify #NS-2297,107.44,22.56,130.0
+HLD-TK-01252,salesreceipt_ticket,T2025-01252,2025-12-30,draft,CONT-32,Pedido Shopify #NS-2298,95.04,19.96,115.0
+HLD-TK-01253,salesreceipt_ticket,T2025-01253,2025-12-31,draft,CONT-33,Pedido Shopify #NS-2299,132.23,27.77,160.0
+HLD-TK-01254,salesreceipt_ticket,T2025-01254,2026-01-01,posted,CONT-34,Pedido Shopify #NS-2300,107.44,22.56,130.0

@@ -1,0 +1,13 @@
+﻿sku,ean13,product_name,category,variant_color,size,unit_base_eur,unit_iva_21_eur,unit_pvp_eur,cogs_h1_2025_eur,cogs_h2_2025_eur,holded_frozen_cost_eur,weight_kg
+URB-01-BLANCO-40,8435001001011,Zapatilla Urban Classic,Calzado,Blanco,40,90.91,19.09,110.0,34.5,34.5,34.5,0.9
+URB-01-BLANCO-42,8435001001028,Zapatilla Urban Classic,Calzado,Blanco,42,90.91,19.09,110.0,34.5,34.5,34.5,0.9
+URB-01-NEGRO-41,8435001001035,Zapatilla Urban Classic,Calzado,Negro,41,90.91,19.09,110.0,28.0,34.5,28.0,0.9
+URB-01-NEGRO-43,8435001001042,Zapatilla Urban Classic,Calzado,Negro,43,90.91,19.09,110.0,34.5,34.5,34.5,0.9
+TER-02-ARENA-38,8435001002018,Zapatilla Terra Runner,Calzado,Arena,38,107.44,22.56,130.0,42.0,42.0,42.0,1.0
+TER-02-ARENA-39,8435001002025,Zapatilla Terra Runner,Calzado,Arena,39,107.44,22.56,130.0,42.0,42.0,42.0,1.0
+TER-02-OLIVA-43,8435001002032,Zapatilla Terra Runner,Calzado,Oliva,43,107.44,22.56,130.0,36.0,42.0,36.0,1.0
+BOT-03-CUERO-42,8435001003015,Bota Trail Impermeable,Calzado,Cuero,42,132.23,27.77,160.0,54.0,54.0,54.0,1.3
+BOT-03-NEGRO-40,8435001003022,Bota Trail Impermeable,Calzado,Negro,40,132.23,27.77,160.0,49.0,55.0,49.0,1.3
+ACC-04-CALC-U,8435001004012,Pack 3 Calcetines Orgánicos,Accesorios,Crudo,Única,16.53,3.47,20.0,5.2,5.2,5.2,0.2
+ACC-05-PROT-U,8435001005019,Spray Impermeabilizante,Accesorios,Neutro,Única,12.4,2.6,15.0,3.8,3.8,3.8,0.3
+ACC-06-CORD-U,8435001006016,Cordones Algodón Orgánico,Accesorios,Blanco,Única,8.26,1.74,10.0,2.1,2.1,2.1,0.1
