@@ -1,6 +1,16 @@
 # Datos de la serie «Análisis de datos en e-commerce con IA»
 
-Datos y fichas de referencia que usan los artículos y cuadernos de [analitica.digital](https://analitica.digital). Este repositorio contiene solo datos; los artículos se publican aparte.
+Datos, fichas de referencia y cuadernos de ejercicio de la serie de [analitica.digital](https://analitica.digital). Los artículos se publican aparte.
+
+## Cuadernos de ejercicio
+
+| # | Ejercicio | Nivel | Abrir |
+| :---: | :--- | :--- | :---: |
+| 006 | [Vendí 10.000 €: ¿cuánto facturé, cuánto cobré y cuánto conservé?](cuadernos/006-conciliar-pedidos-y-dinero/ejercicio_006_conciliar_pedidos_y_dinero.ipynb) | Básico | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuniercordova/analiticad-datos-ecommerce/blob/main/cuadernos/006-conciliar-pedidos-y-dinero/ejercicio_006_conciliar_pedidos_y_dinero.ipynb) |
+
+Los cuadernos descargan los datos solos y no incluyen las soluciones.
+
+## Datos
 
 | Dataset | Carpeta | Tipo | Licencia | ¿Archivos aquí? |
 | :--- | :--- | :--- | :--- | :---: |
@@ -20,7 +30,7 @@ pedidos = pd.read_csv(f"{BASE}/02_shopify_orders.csv")
 
 ## Licencia
 
-El dataset simulado y los textos de este repositorio se publican con licencia [CC BY 4.0](LICENSE): puedes usarlos, también con fines comerciales, si citas la fuente. Los datasets de terceros conservan su propia licencia.
+El dataset simulado, los cuadernos y los textos de este repositorio se publican con licencia [CC BY 4.0](LICENSE): puedes usarlos, también con fines comerciales, si citas la fuente. Los datasets de terceros conservan su propia licencia.
 
 **Cómo citarlo:** Yunier Córdova, analitica.digital (2026). *Dataset simulado de e-commerce 2025*. https://github.com/yuniercordova/analiticad-datos-ecommerce
 
